@@ -1,5 +1,5 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-11-26 21:46:41.980512300 +07:00
+# 2026-11-30 23:40:26.328369 +07:00
 
 class Schemas:
     # Module: rendersystemdx11.dll

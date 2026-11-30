@@ -1,16 +1,16 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-26 21:46:41.980512300 +07:00
+// 2026-11-30 23:40:26.328369 +07:00
 
 package offsets
 
 const (
-    ClientDll_dwEntityList = 0x6775BE0
-    ClientDll_dwGameEntitySystem = 0x6775BE0
+    ClientDll_dwEntityList = 0x6776D60
+    ClientDll_dwGameEntitySystem = 0x6776D60
     ClientDll_dwGameEntitySystem_highestEntityIndex = 0x20C0
-    ClientDll_dwGlobalVars = 0x5CC2518
-    ClientDll_dwLocalPlayerPawn = 0x63E7E58
-    ClientDll_dwPrediction = 0x63E7D70
-    ClientDll_dwViewRender = 0x63EA618
+    ClientDll_dwGlobalVars = 0x5CC3598
+    ClientDll_dwLocalPlayerPawn = 0x63E8FD8
+    ClientDll_dwPrediction = 0x63E8EF0
+    ClientDll_dwViewRender = 0x63EB798
     Engine2Dll_dwBuildNumber = 0x617838
     Engine2Dll_dwNetworkGameClient = 0x90F490
     Engine2Dll_dwNetworkGameClient_clientTickCount = 0x398

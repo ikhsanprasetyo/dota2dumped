@@ -1,12 +1,12 @@
 {
   "client.dll": {
-    "dwEntityList": 108485600,
-    "dwGameEntitySystem": 108485600,
+    "dwEntityList": 108490080,
+    "dwGameEntitySystem": 108490080,
     "dwGameEntitySystem_highestEntityIndex": 8384,
-    "dwGlobalVars": 97264920,
-    "dwLocalPlayerPawn": 104758872,
-    "dwPrediction": 104758640,
-    "dwViewRender": 104769048
+    "dwGlobalVars": 97269144,
+    "dwLocalPlayerPawn": 104763352,
+    "dwPrediction": 104763120,
+    "dwViewRender": 104773528
   },
   "engine2.dll": {
     "dwBuildNumber": 6387768,

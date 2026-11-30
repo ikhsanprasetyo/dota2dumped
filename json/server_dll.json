@@ -29630,6 +29630,11 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_Invoker_GhostWalk_Self": {
         "fields": {
           "apply_ice_wall_debuff": 6924,
@@ -58786,11 +58791,6 @@
         "metadata": [],
         "parent": null
       },
-      "__J___": {
-        "fields": {},
-        "metadata": [],
-        "parent": null
-      },
       "dota_minimap_boundary": {
         "fields": {},
         "metadata": [],
@@ -67664,11 +67664,6 @@
         },
         "type": "uint32"
       },
-      "PQ____": {
-        "alignment": 0,
-        "members": {},
-        "type": "unknown"
-      },
       "PartnerAccountType": {
         "alignment": 4,
         "members": {
@@ -68681,11 +68676,6 @@
           "WORLDTEXT_VERTICAL_ALIGN_TOP": 0
         },
         "type": "uint32"
-      },
-      "_u____": {
-        "alignment": 0,
-        "members": {},
-        "type": "unknown"
       },
       "attackfail": {
         "alignment": 4,

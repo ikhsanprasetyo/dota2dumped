@@ -1,10 +1,10 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-26 21:46:41.980512300 +07:00
+// 2026-11-30 23:40:26.328369 +07:00
 
 namespace Source2Dumper.Schemas {
     // Module: server.dll
     // Class count: 7351
-    // Enum count: 443
+    // Enum count: 441
     public static class ServerDll {
         // Alignment: 4
         // Member count: 4
@@ -52868,6 +52868,10 @@ namespace Source2Dumper.Schemas {
         }
         // Parent: None
         // Field count: 0
+        public static class CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff {
+        }
+        // Parent: None
+        // Field count: 0
         public static class CDOTA_Ability_Alchemist_UnstableConcoction {
         }
         // Parent: None
@@ -57311,10 +57315,6 @@ namespace Source2Dumper.Schemas {
         public static class CNavVolumeSphere {
             public const nint m_vCenter = 0x78; // VectorWS
             public const nint m_flRadius = 0x84; // float32
-        }
-        // Parent: None
-        // Field count: 0
-        public static class __J___ {
         }
     }
 }

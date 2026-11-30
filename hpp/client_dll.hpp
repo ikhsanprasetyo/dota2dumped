@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-26 21:46:41.980512300 +07:00
+// 2026-11-30 23:40:26.328369 +07:00
 
 #pragma once
 
@@ -9,7 +9,7 @@
 namespace source2_dumper {
     namespace schemas {
         // Module: client.dll
-        // Class count: 7012
+        // Class count: 7013
         // Enum count: 118
         namespace client_dll {
             // Alignment: 4
@@ -40942,6 +40942,10 @@ namespace source2_dumper {
             namespace CDOTA_Modifier_Silencer_GlaivesOfWisdom_Debuff_Bonus {
                 constexpr std::ptrdiff_t m_flDamage = 0x1AF8; // float32
                 constexpr std::ptrdiff_t movement_speed = 0x1AFC; // int32
+            }
+            // Parent: None
+            // Field count: 0
+            namespace CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff {
             }
             // Parent: None
             // Field count: 0

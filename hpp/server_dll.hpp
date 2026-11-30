@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-26 21:46:41.980512300 +07:00
+// 2026-11-30 23:40:26.328369 +07:00
 
 #pragma once
 
@@ -10,7 +10,7 @@ namespace source2_dumper {
     namespace schemas {
         // Module: server.dll
         // Class count: 7351
-        // Enum count: 443
+        // Enum count: 441
         namespace server_dll {
             // Alignment: 4
             // Member count: 4
@@ -52874,6 +52874,10 @@ namespace source2_dumper {
             }
             // Parent: None
             // Field count: 0
+            namespace CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff {
+            }
+            // Parent: None
+            // Field count: 0
             namespace CDOTA_Ability_Alchemist_UnstableConcoction {
             }
             // Parent: None
@@ -57317,10 +57321,6 @@ namespace source2_dumper {
             namespace CNavVolumeSphere {
                 constexpr std::ptrdiff_t m_vCenter = 0x78; // VectorWS
                 constexpr std::ptrdiff_t m_flRadius = 0x84; // float32
-            }
-            // Parent: None
-            // Field count: 0
-            namespace __J___ {
             }
         }
     }

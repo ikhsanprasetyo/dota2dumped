@@ -1,10 +1,10 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-26 21:46:41.980512300 +07:00
+// 2026-11-30 23:40:26.328369 +07:00
 
 pub const source2_dumper = struct {
     pub const schemas = struct {
         // Module: client.dll
-        // Class count: 7012
+        // Class count: 7013
         // Enum count: 118
         pub const client_dll = struct {
             // Alignment: 4
@@ -40936,6 +40936,10 @@ pub const source2_dumper = struct {
             pub const CDOTA_Modifier_Silencer_GlaivesOfWisdom_Debuff_Bonus = struct {
                 pub const m_flDamage: usize = 0x1AF8; // float32
                 pub const movement_speed: usize = 0x1AFC; // int32
+            };
+            // Parent: None
+            // Field count: 0
+            pub const CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff = struct {
             };
             // Parent: None
             // Field count: 0

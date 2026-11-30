@@ -1,5 +1,5 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-11-26 21:46:41.980512300 +07:00
+# 2026-11-30 23:40:26.328369 +07:00
 
 class Interfaces:
     # Module: animationsystem.dll
@@ -8,16 +8,16 @@ class Interfaces:
         AnimationSystem_001 = 0x83E098
     # Module: client.dll
     class ClientDll:
-        ClientToolsInfo_001 = 0x5CC6C00
-        DOTA_CLIENT_GCCLIENT = 0x6598B60
-        GameClientExports001 = 0x5CC2940
-        LegacyGameUI001 = 0x5D232E0
-        PanoramaUIClient001 = 0x5D4E560
-        PlayButtonService001 = 0x5D30BF0
-        Source2Client002 = 0x63DDDF0
-        Source2ClientConfig001 = 0x6373F50
-        Source2ClientPrediction001 = 0x63E7D70
-        Source2ClientUI001 = 0x5CE75E8
+        ClientToolsInfo_001 = 0x5CC7C80
+        DOTA_CLIENT_GCCLIENT = 0x6599CE0
+        GameClientExports001 = 0x5CC39C0
+        LegacyGameUI001 = 0x5D24360
+        PanoramaUIClient001 = 0x5D4F5E0
+        PlayButtonService001 = 0x5D31C70
+        Source2Client002 = 0x63DEF70
+        Source2ClientConfig001 = 0x6375100
+        Source2ClientPrediction001 = 0x63E8EF0
+        Source2ClientUI001 = 0x5CE8668
     # Module: engine2.dll
     class Engine2Dll:
         BenchmarkService001 = 0x61D590
@@ -132,14 +132,14 @@ class Interfaces:
         SchemaSystem_001 = 0x76610
     # Module: server.dll
     class ServerDll:
-        EntitySubclassUtilsV001 = 0x4A6D530
-        NavGameTest001 = 0x4CCB9C0
-        ServerToolsInfo_001 = 0x4C5B068
-        Source2GameClients001 = 0x4C59E00
-        Source2GameDirector001 = 0x5349360
-        Source2GameEntities001 = 0x4C5A810
-        Source2Server001 = 0x4C5A660
-        Source2ServerConfig001 = 0x521BFB8
+        EntitySubclassUtilsV001 = 0x4A6E530
+        NavGameTest001 = 0x4CCCA40
+        ServerToolsInfo_001 = 0x4C5C0E8
+        Source2GameClients001 = 0x4C5AE80
+        Source2GameDirector001 = 0x534A460
+        Source2GameEntities001 = 0x4C5B890
+        Source2Server001 = 0x4C5B6E0
+        Source2ServerConfig001 = 0x521D0C8
     # Module: soundsystem.dll
     class SoundsystemDll:
         SoundBugBugService001_Client = 0x530FB0

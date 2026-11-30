@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-26 21:46:41.980512300 +07:00
+// 2026-11-30 23:40:26.328369 +07:00
 
 #pragma once
 
@@ -10,13 +10,13 @@ namespace source2_dumper {
     namespace offsets {
         // Module: client.dll
         namespace client_dll {
-            constexpr std::ptrdiff_t dwEntityList = 0x6775BE0;
-            constexpr std::ptrdiff_t dwGameEntitySystem = 0x6775BE0;
+            constexpr std::ptrdiff_t dwEntityList = 0x6776D60;
+            constexpr std::ptrdiff_t dwGameEntitySystem = 0x6776D60;
             constexpr std::ptrdiff_t dwGameEntitySystem_highestEntityIndex = 0x20C0;
-            constexpr std::ptrdiff_t dwGlobalVars = 0x5CC2518;
-            constexpr std::ptrdiff_t dwLocalPlayerPawn = 0x63E7E58;
-            constexpr std::ptrdiff_t dwPrediction = 0x63E7D70;
-            constexpr std::ptrdiff_t dwViewRender = 0x63EA618;
+            constexpr std::ptrdiff_t dwGlobalVars = 0x5CC3598;
+            constexpr std::ptrdiff_t dwLocalPlayerPawn = 0x63E8FD8;
+            constexpr std::ptrdiff_t dwPrediction = 0x63E8EF0;
+            constexpr std::ptrdiff_t dwViewRender = 0x63EB798;
         }
         // Module: engine2.dll
         namespace engine2_dll {

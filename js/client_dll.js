@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-26 21:46:41.980512300 +07:00
+// 2026-11-30 23:40:26.328369 +07:00
 
 export const Schemas = {
     client_dll: {
@@ -27615,6 +27615,8 @@ export const Schemas = {
         CDOTA_Modifier_Silencer_GlaivesOfWisdom_Debuff_Bonus: {
             m_flDamage: 0x1AF8, // float32
             movement_speed: 0x1AFC, // int32
+        },
+        CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff: {
         },
         CDOTA_Modifier_SpiritBreaker_KnockbackAmpAura: {
         },

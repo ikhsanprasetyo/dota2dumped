@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-26 21:46:41.980512300 +07:00
+// 2026-11-30 23:40:26.328369 +07:00
 
 export const Schemas = {
     server_dll: {
@@ -8676,10 +8676,6 @@ export const Schemas = {
             MOVETYPE_OBSERVER: 0x8,
             MOVETYPE_CUSTOM: 0x9,
             MOVETYPE_LAST: 0xA,
-        },
-        PQ____: {
-        },
-        _u____: {
         },
         CDOTA_Modifier_AghsFort_Arcanist_Potion: {
             m_nCooldownReductionPct: 0x1AF8, // int32
@@ -38437,6 +38433,8 @@ export const Schemas = {
             m_flDamage: 0x1AF8, // float32
             movement_speed: 0x1AFC, // int32
         },
+        CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff: {
+        },
         CDOTA_Ability_Alchemist_UnstableConcoction: {
         },
         CDOTA_Modifier_SpiritBreaker_KnockbackAmpAura: {
@@ -41671,8 +41669,6 @@ export const Schemas = {
         CNavVolumeSphere: {
             m_vCenter: 0x78, // VectorWS
             m_flRadius: 0x84, // float32
-        },
-        __J___: {
         },
     },
 };

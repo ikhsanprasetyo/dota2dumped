@@ -1,21 +1,21 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-26 21:46:41.980512300 +07:00
+// 2026-11-30 23:40:26.328369 +07:00
 
 package interfaces
 
 const (
     AnimationsystemDll_AnimationSystemUtils_001 = 0x846178
     AnimationsystemDll_AnimationSystem_001 = 0x83E098
-    ClientDll_ClientToolsInfo_001 = 0x5CC6C00
-    ClientDll_DOTA_CLIENT_GCCLIENT = 0x6598B60
-    ClientDll_GameClientExports001 = 0x5CC2940
-    ClientDll_LegacyGameUI001 = 0x5D232E0
-    ClientDll_PanoramaUIClient001 = 0x5D4E560
-    ClientDll_PlayButtonService001 = 0x5D30BF0
-    ClientDll_Source2Client002 = 0x63DDDF0
-    ClientDll_Source2ClientConfig001 = 0x6373F50
-    ClientDll_Source2ClientPrediction001 = 0x63E7D70
-    ClientDll_Source2ClientUI001 = 0x5CE75E8
+    ClientDll_ClientToolsInfo_001 = 0x5CC7C80
+    ClientDll_DOTA_CLIENT_GCCLIENT = 0x6599CE0
+    ClientDll_GameClientExports001 = 0x5CC39C0
+    ClientDll_LegacyGameUI001 = 0x5D24360
+    ClientDll_PanoramaUIClient001 = 0x5D4F5E0
+    ClientDll_PlayButtonService001 = 0x5D31C70
+    ClientDll_Source2Client002 = 0x63DEF70
+    ClientDll_Source2ClientConfig001 = 0x6375100
+    ClientDll_Source2ClientPrediction001 = 0x63E8EF0
+    ClientDll_Source2ClientUI001 = 0x5CE8668
     Engine2Dll_BenchmarkService001 = 0x61D590
     Engine2Dll_BugBugService001 = 0x61D690
     Engine2Dll_BugService001 = 0x8CFCB0
@@ -90,14 +90,14 @@ const (
     ScenesystemDll_SceneSystem_002 = 0x92BC70
     ScenesystemDll_SceneUtils_001 = 0x6C0F50
     SchemasystemDll_SchemaSystem_001 = 0x76610
-    ServerDll_EntitySubclassUtilsV001 = 0x4A6D530
-    ServerDll_NavGameTest001 = 0x4CCB9C0
-    ServerDll_ServerToolsInfo_001 = 0x4C5B068
-    ServerDll_Source2GameClients001 = 0x4C59E00
-    ServerDll_Source2GameDirector001 = 0x5349360
-    ServerDll_Source2GameEntities001 = 0x4C5A810
-    ServerDll_Source2Server001 = 0x4C5A660
-    ServerDll_Source2ServerConfig001 = 0x521BFB8
+    ServerDll_EntitySubclassUtilsV001 = 0x4A6E530
+    ServerDll_NavGameTest001 = 0x4CCCA40
+    ServerDll_ServerToolsInfo_001 = 0x4C5C0E8
+    ServerDll_Source2GameClients001 = 0x4C5AE80
+    ServerDll_Source2GameDirector001 = 0x534A460
+    ServerDll_Source2GameEntities001 = 0x4C5B890
+    ServerDll_Source2Server001 = 0x4C5B6E0
+    ServerDll_Source2ServerConfig001 = 0x521D0C8
     SoundsystemDll_SoundBugBugService001_Client = 0x530FB0
     SoundsystemDll_SoundOpSystem001 = 0x530E90
     SoundsystemDll_SoundOpSystemEdit001 = 0x530DA0
