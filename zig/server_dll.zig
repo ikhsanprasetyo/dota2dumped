@@ -1,11 +1,11 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-30 23:40:26.328369 +07:00
+// 2026-12-01 21:59:51.932812600 +07:00
 
 pub const source2_dumper = struct {
     pub const schemas = struct {
         // Module: server.dll
-        // Class count: 7351
-        // Enum count: 441
+        // Class count: 7352
+        // Enum count: 443
         pub const server_dll = struct {
             // Alignment: 4
             // Member count: 4
@@ -57284,6 +57284,10 @@ pub const source2_dumper = struct {
             pub const CNavVolumeSphere = struct {
                 pub const m_vCenter: usize = 0x78; // VectorWS
                 pub const m_flRadius: usize = 0x84; // float32
+            };
+            // Parent: None
+            // Field count: 0
+            pub const __J___ = struct {
             };
         };
     };

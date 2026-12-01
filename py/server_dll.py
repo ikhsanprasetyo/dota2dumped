@@ -1,5 +1,5 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-11-30 23:40:26.328369 +07:00
+# 2026-12-01 21:59:51.932812600 +07:00
 
 class Schemas:
     # Module: server.dll
@@ -8237,6 +8237,10 @@ class Schemas:
             MOVETYPE_OBSERVER = 0x8
             MOVETYPE_CUSTOM = 0x9
             MOVETYPE_LAST = 0xA
+        class PQ____:
+            pass
+        class _u____:
+            pass
         class CDOTA_Modifier_AghsFort_Arcanist_Potion:
             m_nCooldownReductionPct = 0x1AF8 # int32
             m_nManaCostReductionPct = 0x1AFC # int32
@@ -37342,3 +37346,5 @@ class Schemas:
         class CNavVolumeSphere:
             m_vCenter = 0x78 # VectorWS
             m_flRadius = 0x84 # float32
+        class __J___:
+            pass

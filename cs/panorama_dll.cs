@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-30 23:40:26.328369 +07:00
+// 2026-12-01 21:59:51.932812600 +07:00
 
 namespace Source2Dumper.Schemas {
     // Module: panorama.dll

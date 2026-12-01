@@ -1,10 +1,10 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-30 23:40:26.328369 +07:00
+// 2026-12-01 21:59:51.932812600 +07:00
 
 namespace Source2Dumper.Schemas {
     // Module: server.dll
-    // Class count: 7351
-    // Enum count: 441
+    // Class count: 7352
+    // Enum count: 443
     public static class ServerDll {
         // Alignment: 4
         // Member count: 4
@@ -57315,6 +57315,10 @@ namespace Source2Dumper.Schemas {
         public static class CNavVolumeSphere {
             public const nint m_vCenter = 0x78; // VectorWS
             public const nint m_flRadius = 0x84; // float32
+        }
+        // Parent: None
+        // Field count: 0
+        public static class __J___ {
         }
     }
 }

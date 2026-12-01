@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-11-30 23:40:26.328369 +07:00
+// 2026-12-01 21:59:51.932812600 +07:00
 
 #pragma once
 
@@ -9,8 +9,8 @@
 namespace source2_dumper {
     namespace schemas {
         // Module: server.dll
-        // Class count: 7351
-        // Enum count: 441
+        // Class count: 7352
+        // Enum count: 443
         namespace server_dll {
             // Alignment: 4
             // Member count: 4
@@ -57321,6 +57321,10 @@ namespace source2_dumper {
             namespace CNavVolumeSphere {
                 constexpr std::ptrdiff_t m_vCenter = 0x78; // VectorWS
                 constexpr std::ptrdiff_t m_flRadius = 0x84; // float32
+            }
+            // Parent: None
+            // Field count: 0
+            namespace __J___ {
             }
         }
     }
