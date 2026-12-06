@@ -1,13 +1,13 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
 pub mod source2_dumper {
     pub mod schemas {
         // Module: animationsystem.dll
-        // Class count: 89
-        // Enum count: 146
+        // Class count: 88
+        // Enum count: 145
         pub mod animationsystem_dll {
             // Alignment: 4
             // Member count: 2
@@ -1468,7 +1468,7 @@ pub mod source2_dumper {
                 Any = 0x5
             }
             // Alignment: 1
-            // Member count: 10
+            // Member count: 11
             #[repr(u8)]
             pub enum CNmTransitionNode__TransitionOptions_t {
                 None = 0x0,
@@ -1480,7 +1480,8 @@ pub mod source2_dumper {
                 MatchSyncEventPercentage = 0x6,
                 PreferClosestSyncEventID = 0x7,
                 MatchTimeInSeconds = 0x8,
-                OffsetTimeInSeconds = 0x9
+                OffsetTimeInSeconds = 0x9,
+                MaskModeIsSnapToTargetPose = 0xA
             }
             // Alignment: 1
             // Member count: 5
@@ -1697,13 +1698,6 @@ pub mod source2_dumper {
                 ScaleMotion = 0x0,
                 AddCorrectionDelta = 0x1
             }
-            // Alignment: 4
-            // Member count: 2
-            #[repr(u32)]
-            pub enum MoodType_t {
-                eMoodType_Head = 0x0,
-                eMoodType_Body = 0x1
-            }
             // Parent: None
             // Field count: 0
             pub mod CPulse_ResumePoint {
@@ -1824,6 +1818,9 @@ pub mod source2_dumper {
             //
             // Metadata:
             // MGetKV3ClassDefaults
+            // ANIMATION_SNAPSHOT_CLIENT_SIMULATION
+            // ANIMATION_SNAPSHOT_CLIENT_PREDICTION
+            // ANIMATION_SNAPSHOT_CLIENT_INTERPOLATION
             pub mod AnimationDecodeDebugDumpElement_t {
                 pub const m_nEntityIndex: usize = 0x0; // int32
                 pub const m_modelName: usize = 0x8; // CUtlString
@@ -1976,6 +1973,20 @@ pub mod source2_dumper {
                 pub const m_b2D_TRI: usize = 0x5; // bool
             }
             // Parent: None
+            // Field count: 7
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            pub mod CDirectionalBlendInstanceData {
+                pub const m_dampedValue: usize = 0x0; // float32
+                pub const m_flCycle: usize = 0x14; // float32
+                pub const m_flPrevCycle: usize = 0x18; // float32
+                pub const m_flPlaybackRate: usize = 0x1C; // CAnimNetVar<float32>
+                pub const m_flCycleZeroTime: usize = 0x28; // CAnimNetVar<float32>
+                pub const m_resetCycleValue: usize = 0x34; // CAnimNetVar<float32>
+                pub const m_resetCount: usize = 0x40; // CAnimNetVar<float32>
+            }
+            // Parent: None
             // Field count: 2
             //
             // Metadata:
@@ -2070,6 +2081,12 @@ pub mod source2_dumper {
             // MGetKV3ClassDefaults
             // MGetKV3ClassDefaults
             // MGetKV3ClassDefaults
+            // ANIMATION_SNAPSHOT_CLIENT_SIMULATION
+            // ANIMATION_SNAPSHOT_CLIENT_PREDICTION
+            // ANIMATION_SNAPSHOT_CLIENT_INTERPOLATION
+            // ANIMATION_SNAPSHOT_CLIENT_RENDER
+            // ANIMATION_SNAPSHOT_FINAL_COMPOSITE
+            // ANIMATION_SNAPSHOT_MAX
             pub mod AnimationSnapshotBase_t {
                 pub const m_flRealTime: usize = 0x0; // float32
                 pub const m_rootToWorld: usize = 0x10; // matrix3x4a_t
@@ -2207,32 +2224,6 @@ pub mod source2_dumper {
             pub mod CBoneConstraintPoseSpaceMorph__Input_t {
                 pub const m_inputValue: usize = 0x0; // Vector
                 pub const m_outputWeightList: usize = 0x10; // CUtlVector<float32>
-            }
-            // Parent: None
-            // Field count: 12
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MPropertyArrayElementNameKey
-            // MPropertyDescription
-            // MPropertyDescription
-            // MPropertyDescription
-            // MPropertyDescription
-            // MPropertyDescription
-            // MPropertyDescription
-            pub mod MoodAnimationLayer_t {
-                pub const m_sName: usize = 0x0; // CUtlString
-                pub const m_bActiveListening: usize = 0x8; // bool
-                pub const m_bActiveTalking: usize = 0x9; // bool
-                pub const m_layerAnimations: usize = 0x10; // CUtlVector<MoodAnimation_t>
-                pub const m_flIntensity: usize = 0x28; // CRangeFloat
-                pub const m_flDurationScale: usize = 0x30; // CRangeFloat
-                pub const m_bScaleWithInts: usize = 0x38; // bool
-                pub const m_flNextStart: usize = 0x3C; // CRangeFloat
-                pub const m_flStartOffset: usize = 0x44; // CRangeFloat
-                pub const m_flEndOffset: usize = 0x4C; // CRangeFloat
-                pub const m_flFadeIn: usize = 0x54; // float32
-                pub const m_flFadeOut: usize = 0x58; // float32
             }
             // Parent: None
             // Field count: 0
@@ -2452,15 +2443,6 @@ pub mod source2_dumper {
             //
             // Metadata:
             // MGetKV3ClassDefaults
-            pub mod CCycleClipInstanceData {
-                pub const m_flCycle: usize = 0x0; // CAnimNetVar<float32>
-                pub const m_flPrevCycle: usize = 0xC; // CAnimNetVar<float32>
-            }
-            // Parent: None
-            // Field count: 2
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
             pub mod CPoseHandle {
                 pub const m_nIndex: usize = 0x0; // uint16
                 pub const m_eType: usize = 0x2; // PoseType_t
@@ -2516,6 +2498,8 @@ pub mod source2_dumper {
             // Metadata:
             // MGetKV3ClassDefaults
             // MGetKV3ClassDefaults
+            // ANIMATION_SNAPSHOT_CLIENT_SIMULATION
+            // ANIMATION_SNAPSHOT_CLIENT_PREDICTION
             pub mod AnimationDecodeDebugDump_t {
                 pub const m_processingType: usize = 0x0; // AnimationProcessingType_t
                 pub const m_elems: usize = 0x8; // CUtlVector<AnimationDecodeDebugDumpElement_t>

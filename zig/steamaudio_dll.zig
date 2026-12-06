@@ -1,10 +1,10 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 pub const source2_dumper = struct {
     pub const schemas = struct {
         // Module: steamaudio.dll
-        // Class count: 16
+        // Class count: 9
         // Enum count: 0
         pub const steamaudio_dll = struct {
             // Parent: None
@@ -42,20 +42,6 @@ pub const source2_dumper = struct {
                 pub const m_flProbePathRange: usize = 0xC; // float32
             };
             // Parent: None
-            // Field count: 1
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            pub const CSteamAudioAmbisonicsField = struct {
-                pub const m_field: usize = 0x0; // CUtlVector<float32>
-            };
-            // Parent: None
             // Field count: 3
             //
             // Metadata:
@@ -71,18 +57,6 @@ pub const source2_dumper = struct {
                 pub const m_nBands: usize = 0x0; // int32
                 pub const m_probes: usize = 0x8; // CSteamAudioProbeData
                 pub const m_movables: usize = 0x10; // CSteamAudioMovableBakedData<CSteamAudioBakedPathingData>
-            };
-            // Parent: None
-            // Field count: 1
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            pub const CSteamAudioProbeData = struct {
-                pub const m_pProbeBatch: usize = 0x0; // IPLProbeBatch
             };
             // Parent: None
             // Field count: 3
@@ -121,28 +95,6 @@ pub const source2_dumper = struct {
                 pub const m_vecReflectionEnergy: usize = 0x50; // CUtlVector<float32>
                 pub const m_vecDynamicObjects: usize = 0x68; // CUtlVector<CSteamAudioBakedOcclusionDynamicObject>
                 pub const m_vecDynamicObjectPairs: usize = 0x80; // CUtlVector<CSteamAudioBakedOcclusionDynamicObjectPair>
-            };
-            // Parent: None
-            // Field count: 12
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            pub const CSteamAudioBakedReverbData = struct {
-                pub const m_nBands: usize = 0x0; // int32
-                pub const m_scene: usize = 0x8; // CSteamAudioSceneData
-                pub const m_probes: usize = 0x18; // CSteamAudioProbeData
-                pub const m_grid: usize = 0x20; // CSteamAudioProbeGrid
-                pub const m_reverbSettings: usize = 0x78; // SteamAudioReverbSettings_t
-                pub const m_reverbClusteringSettings: usize = 0x8C; // SteamAudioReverbClusteringSettings_t
-                pub const m_reverbCompressionSettings: usize = 0x98; // SteamAudioReverbCompressionSettings_t
-                pub const m_clusteredProbes: usize = 0xA0; // CSteamAudioProbeData
-                pub const m_vecClusterForProbe: usize = 0xA8; // CUtlVector<int16>
-                pub const m_compressedData: usize = 0xC0; // CSteamAudioCompressedReverb
-                pub const m_compressedClusteredData: usize = 0x120; // CSteamAudioCompressedReverb
-                pub const m_movables: usize = 0x180; // CSteamAudioMovableBakedData<CSteamAudioBakedReverbData>
             };
             // Parent: None
             // Field count: 4
@@ -200,22 +152,6 @@ pub const source2_dumper = struct {
                 pub const m_movables: usize = 0x90; // CSteamAudioMovableBakedData<CSteamAudioBakedDimensionsData>
             };
             // Parent: None
-            // Field count: 7
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            pub const CSteamAudioBakedOcclusionDynamicObject = struct {
-                pub const m_sName: usize = 0x0; // CUtlString
-                pub const m_sHammerId: usize = 0x8; // CUtlString
-                pub const m_nHammerIdHash: usize = 0x10; // uint32
-                pub const m_vecPairs: usize = 0x18; // CUtlVector<uint32>
-                pub const m_vecPathingRatioDeltas: usize = 0x30; // CUtlVector<float32>
-                pub const m_vecPathingDeviationDeltas: usize = 0x48; // CUtlVector<float32>
-                pub const m_vecReflectionEnergyDeltas: usize = 0x60; // CUtlVector<float32>
-            };
-            // Parent: None
             // Field count: 2
             //
             // Metadata:
@@ -230,55 +166,6 @@ pub const source2_dumper = struct {
             pub const CSteamAudioSceneData = struct {
                 pub const m_pScene: usize = 0x0; // IPLScene
                 pub const m_pStaticMesh: usize = 0x8; // IPLStaticMesh
-            };
-            // Parent: None
-            // Field count: 7
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            pub const CSteamAudioBakedOcclusionDynamicObjectPair = struct {
-                pub const m_sName: usize = 0x0; // CUtlString
-                pub const m_nHammerIdHashA: usize = 0x8; // uint32
-                pub const m_nHammerIdHashB: usize = 0xC; // uint32
-                pub const m_vecPairs: usize = 0x10; // CUtlVector<uint32>
-                pub const m_vecPathingRatioResiduals: usize = 0x28; // CUtlVector<float32>
-                pub const m_vecPathingDeviationResiduals: usize = 0x40; // CUtlVector<float32>
-                pub const m_vecReflectionEnergyResiduals: usize = 0x58; // CUtlVector<float32>
-            };
-            // Parent: None
-            // Field count: 7
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            pub const CSteamAudioProbeGrid = struct {
-                pub const m_aabb: usize = 0x0; // AABB_t
-                pub const m_flSpacing: usize = 0x18; // float32
-                pub const m_nx: usize = 0x1C; // int32
-                pub const m_ny: usize = 0x20; // int32
-                pub const m_nz: usize = 0x24; // int32
-                pub const m_vecLineSegments: usize = 0x28; // CUtlVector<CSteamAudioProbeLineSegment>
-                pub const m_vecProbes: usize = 0x40; // CUtlVector<Vector>
-            };
-            // Parent: None
-            // Field count: 8
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MGetKV3ClassDefaults
-            pub const CSteamAudioCompressedReverb = struct {
-                pub const m_nChannels: usize = 0x0; // int32
-                pub const m_nBands: usize = 0x4; // int32
-                pub const m_nBins: usize = 0x8; // int32
-                pub const m_nProbes: usize = 0xC; // int32
-                pub const m_vecNumSingularValues: usize = 0x10; // CUtlVector<int32>
-                pub const m_vecDictionary: usize = 0x28; // CUtlVector<float32>
-                pub const m_vecCompressedData: usize = 0x40; // CUtlVector<float32>
-                pub const m_pCompressedData: usize = 0x58; // IPLCompressedEnergyFields
             };
         };
     };

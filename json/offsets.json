@@ -1,31 +1,32 @@
 {
   "client.dll": {
-    "dwEntityList": 108490080,
-    "dwGameEntitySystem": 108490080,
+    "dwEntityList": 118972208,
+    "dwGameEntitySystem": 118972208,
     "dwGameEntitySystem_highestEntityIndex": 8384,
-    "dwGlobalVars": 97269144,
-    "dwLocalPlayerPawn": 104763352,
-    "dwPrediction": 104763120,
-    "dwViewRender": 104773528
+    "dwGlobalVars": 106538176,
+    "dwLocalPlayerPawn": 115203576,
+    "dwPrediction": 115203344,
+    "dwViewRender": 115230520
   },
   "engine2.dll": {
-    "dwBuildNumber": 6387768,
-    "dwNetworkGameClient": 9499792,
-    "dwNetworkGameClient_clientTickCount": 920,
-    "dwNetworkGameClient_deltaTick": 588,
-    "dwNetworkGameClient_isBackgroundMap": 2888767,
+    "dwBuildNumber": 6432892,
+    "dwNetworkGameClient": 9544672,
+    "dwNetworkGameClient_clientTickCount": 928,
+    "dwNetworkGameClient_deltaTick": 596,
+    "dwNetworkGameClient_isBackgroundMap": 2888775,
     "dwNetworkGameClient_localPlayer": 248,
     "dwNetworkGameClient_maxClients": 576,
-    "dwNetworkGameClient_serverTickCount": 588,
-    "dwNetworkGameClient_signOnState": 560,
-    "dwWindowHeight": 9518012,
-    "dwWindowWidth": 9518008
+    "dwNetworkGameClient_serverTickCount": 596,
+    "dwNetworkGameClient_signOnState": 568,
+    "dwWindowHeight": 9563012,
+    "dwWindowWidth": 9563008
   },
   "inputsystem.dll": {
-    "dwInputSystem": 290112
+    "dwInputSystem": 290128
   },
   "panorama.dll": {},
   "soundsystem.dll": {
+    "dwSoundSystem": 6697696,
     "dwSoundSystem_engineViewData": 108
   }
 }

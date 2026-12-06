@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 #pragma once
 
@@ -9,8 +9,8 @@
 namespace source2_dumper {
     namespace schemas {
         // Module: animationsystem.dll
-        // Class count: 89
-        // Enum count: 146
+        // Class count: 88
+        // Enum count: 145
         namespace animationsystem_dll {
             // Alignment: 4
             // Member count: 2
@@ -1348,7 +1348,7 @@ namespace source2_dumper {
                 Any = 0x5
             };
             // Alignment: 1
-            // Member count: 10
+            // Member count: 11
             enum class CNmTransitionNode__TransitionOptions_t : uint8_t {
                 None = 0x0,
                 ClampDuration = 0x1,
@@ -1359,7 +1359,8 @@ namespace source2_dumper {
                 MatchSyncEventPercentage = 0x6,
                 PreferClosestSyncEventID = 0x7,
                 MatchTimeInSeconds = 0x8,
-                OffsetTimeInSeconds = 0x9
+                OffsetTimeInSeconds = 0x9,
+                MaskModeIsSnapToTargetPose = 0xA
             };
             // Alignment: 1
             // Member count: 5
@@ -1555,12 +1556,6 @@ namespace source2_dumper {
                 ScaleMotion = 0x0,
                 AddCorrectionDelta = 0x1
             };
-            // Alignment: 4
-            // Member count: 2
-            enum class MoodType_t : uint32_t {
-                eMoodType_Head = 0x0,
-                eMoodType_Body = 0x1
-            };
             // Parent: None
             // Field count: 0
             namespace CPulse_ResumePoint {
@@ -1681,6 +1676,9 @@ namespace source2_dumper {
             //
             // Metadata:
             // MGetKV3ClassDefaults
+            // ANIMATION_SNAPSHOT_CLIENT_SIMULATION
+            // ANIMATION_SNAPSHOT_CLIENT_PREDICTION
+            // ANIMATION_SNAPSHOT_CLIENT_INTERPOLATION
             namespace AnimationDecodeDebugDumpElement_t {
                 constexpr std::ptrdiff_t m_nEntityIndex = 0x0; // int32
                 constexpr std::ptrdiff_t m_modelName = 0x8; // CUtlString
@@ -1833,6 +1831,20 @@ namespace source2_dumper {
                 constexpr std::ptrdiff_t m_b2D_TRI = 0x5; // bool
             }
             // Parent: None
+            // Field count: 7
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            namespace CDirectionalBlendInstanceData {
+                constexpr std::ptrdiff_t m_dampedValue = 0x0; // float32
+                constexpr std::ptrdiff_t m_flCycle = 0x14; // float32
+                constexpr std::ptrdiff_t m_flPrevCycle = 0x18; // float32
+                constexpr std::ptrdiff_t m_flPlaybackRate = 0x1C; // CAnimNetVar<float32>
+                constexpr std::ptrdiff_t m_flCycleZeroTime = 0x28; // CAnimNetVar<float32>
+                constexpr std::ptrdiff_t m_resetCycleValue = 0x34; // CAnimNetVar<float32>
+                constexpr std::ptrdiff_t m_resetCount = 0x40; // CAnimNetVar<float32>
+            }
+            // Parent: None
             // Field count: 2
             //
             // Metadata:
@@ -1927,6 +1939,12 @@ namespace source2_dumper {
             // MGetKV3ClassDefaults
             // MGetKV3ClassDefaults
             // MGetKV3ClassDefaults
+            // ANIMATION_SNAPSHOT_CLIENT_SIMULATION
+            // ANIMATION_SNAPSHOT_CLIENT_PREDICTION
+            // ANIMATION_SNAPSHOT_CLIENT_INTERPOLATION
+            // ANIMATION_SNAPSHOT_CLIENT_RENDER
+            // ANIMATION_SNAPSHOT_FINAL_COMPOSITE
+            // ANIMATION_SNAPSHOT_MAX
             namespace AnimationSnapshotBase_t {
                 constexpr std::ptrdiff_t m_flRealTime = 0x0; // float32
                 constexpr std::ptrdiff_t m_rootToWorld = 0x10; // matrix3x4a_t
@@ -2064,32 +2082,6 @@ namespace source2_dumper {
             namespace CBoneConstraintPoseSpaceMorph__Input_t {
                 constexpr std::ptrdiff_t m_inputValue = 0x0; // Vector
                 constexpr std::ptrdiff_t m_outputWeightList = 0x10; // CUtlVector<float32>
-            }
-            // Parent: None
-            // Field count: 12
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            // MPropertyArrayElementNameKey
-            // MPropertyDescription
-            // MPropertyDescription
-            // MPropertyDescription
-            // MPropertyDescription
-            // MPropertyDescription
-            // MPropertyDescription
-            namespace MoodAnimationLayer_t {
-                constexpr std::ptrdiff_t m_sName = 0x0; // CUtlString
-                constexpr std::ptrdiff_t m_bActiveListening = 0x8; // bool
-                constexpr std::ptrdiff_t m_bActiveTalking = 0x9; // bool
-                constexpr std::ptrdiff_t m_layerAnimations = 0x10; // CUtlVector<MoodAnimation_t>
-                constexpr std::ptrdiff_t m_flIntensity = 0x28; // CRangeFloat
-                constexpr std::ptrdiff_t m_flDurationScale = 0x30; // CRangeFloat
-                constexpr std::ptrdiff_t m_bScaleWithInts = 0x38; // bool
-                constexpr std::ptrdiff_t m_flNextStart = 0x3C; // CRangeFloat
-                constexpr std::ptrdiff_t m_flStartOffset = 0x44; // CRangeFloat
-                constexpr std::ptrdiff_t m_flEndOffset = 0x4C; // CRangeFloat
-                constexpr std::ptrdiff_t m_flFadeIn = 0x54; // float32
-                constexpr std::ptrdiff_t m_flFadeOut = 0x58; // float32
             }
             // Parent: None
             // Field count: 0
@@ -2309,15 +2301,6 @@ namespace source2_dumper {
             //
             // Metadata:
             // MGetKV3ClassDefaults
-            namespace CCycleClipInstanceData {
-                constexpr std::ptrdiff_t m_flCycle = 0x0; // CAnimNetVar<float32>
-                constexpr std::ptrdiff_t m_flPrevCycle = 0xC; // CAnimNetVar<float32>
-            }
-            // Parent: None
-            // Field count: 2
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
             namespace CPoseHandle {
                 constexpr std::ptrdiff_t m_nIndex = 0x0; // uint16
                 constexpr std::ptrdiff_t m_eType = 0x2; // PoseType_t
@@ -2373,6 +2356,8 @@ namespace source2_dumper {
             // Metadata:
             // MGetKV3ClassDefaults
             // MGetKV3ClassDefaults
+            // ANIMATION_SNAPSHOT_CLIENT_SIMULATION
+            // ANIMATION_SNAPSHOT_CLIENT_PREDICTION
             namespace AnimationDecodeDebugDump_t {
                 constexpr std::ptrdiff_t m_processingType = 0x0; // AnimationProcessingType_t
                 constexpr std::ptrdiff_t m_elems = 0x8; // CUtlVector<AnimationDecodeDebugDumpElement_t>

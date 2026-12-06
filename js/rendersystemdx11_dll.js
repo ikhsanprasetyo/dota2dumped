@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 export const Schemas = {
     rendersystemdx11_dll: {
@@ -34,6 +34,7 @@ export const Schemas = {
             RENDER_BUFFER_USAGE_CONDITIONAL_RENDERING: 0x1000,
             RENDER_BUFFER_IMMOVABLE_ALLOCATION: 0x2000,
             RENDER_BUFFER_DYNAMIC_ZERO_COPY: 0x4000,
+            RENDER_BUFFER_SPARSE_RESIDENCY: 0x8000,
         },
         RsCullMode_t: {
             RS_CULL_NONE: 0x0,

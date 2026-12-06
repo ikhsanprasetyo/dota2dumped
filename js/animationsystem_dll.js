@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 export const Schemas = {
     animationsystem_dll: {
@@ -1103,6 +1103,7 @@ export const Schemas = {
             PreferClosestSyncEventID: 0x7,
             MatchTimeInSeconds: 0x8,
             OffsetTimeInSeconds: 0x9,
+            MaskModeIsSnapToTargetPose: 0xA,
         },
         CNmFloatComparisonNode__Comparison_t: {
             GreaterThanEqual: 0x0,
@@ -1256,10 +1257,6 @@ export const Schemas = {
             ScaleMotion: 0x0,
             AddCorrectionDelta: 0x1,
         },
-        MoodType_t: {
-            eMoodType_Head: 0x0,
-            eMoodType_Body: 0x1,
-        },
         CPulse_ResumePoint: {
         },
         CParticleBindingRealPulse: {
@@ -1403,6 +1400,15 @@ export const Schemas = {
             m_b2D: 0x4, // bool
             m_b2D_TRI: 0x5, // bool
         },
+        CDirectionalBlendInstanceData: {
+            m_dampedValue: 0x0, // float32
+            m_flCycle: 0x14, // float32
+            m_flPrevCycle: 0x18, // float32
+            m_flPlaybackRate: 0x1C, // CAnimNetVar<float32>
+            m_flCycleZeroTime: 0x28, // CAnimNetVar<float32>
+            m_resetCycleValue: 0x34, // CAnimNetVar<float32>
+            m_resetCount: 0x40, // CAnimNetVar<float32>
+        },
         CSolveIKTargetHandle_t: {
             m_positionHandle: 0x0, // CAnimParamHandle
             m_orientationHandle: 0x2, // CAnimParamHandle
@@ -1531,20 +1537,6 @@ export const Schemas = {
             m_inputValue: 0x0, // Vector
             m_outputWeightList: 0x10, // CUtlVector<float32>
         },
-        MoodAnimationLayer_t: {
-            m_sName: 0x0, // CUtlString
-            m_bActiveListening: 0x8, // bool
-            m_bActiveTalking: 0x9, // bool
-            m_layerAnimations: 0x10, // CUtlVector<MoodAnimation_t>
-            m_flIntensity: 0x28, // CRangeFloat
-            m_flDurationScale: 0x30, // CRangeFloat
-            m_bScaleWithInts: 0x38, // bool
-            m_flNextStart: 0x3C, // CRangeFloat
-            m_flStartOffset: 0x44, // CRangeFloat
-            m_flEndOffset: 0x4C, // CRangeFloat
-            m_flFadeIn: 0x54, // float32
-            m_flFadeOut: 0x58, // float32
-        },
         CNmBoolValueNode__CDefinition: {
         },
         IParticleEffect: {
@@ -1651,10 +1643,6 @@ export const Schemas = {
         CNmFollowBoneTask: {
         },
         CNmTargetValueNode__CDefinition: {
-        },
-        CCycleClipInstanceData: {
-            m_flCycle: 0x0, // CAnimNetVar<float32>
-            m_flPrevCycle: 0xC, // CAnimNetVar<float32>
         },
         CPoseHandle: {
             m_nIndex: 0x0, // uint16

@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 package schemas
 
@@ -18,11 +18,9 @@ const (
     SteamaudioDll_SteamAudioPathSettings_t_m_flProbeVisRadius = 0x4 // float32
     SteamaudioDll_SteamAudioPathSettings_t_m_flProbeVisThreshold = 0x8 // float32
     SteamaudioDll_SteamAudioPathSettings_t_m_flProbePathRange = 0xC // float32
-    SteamaudioDll_CSteamAudioAmbisonicsField_m_field = 0x0 // CUtlVector<float32>
     SteamaudioDll_CSteamAudioBakedPathingData_m_nBands = 0x0 // int32
     SteamaudioDll_CSteamAudioBakedPathingData_m_probes = 0x8 // CSteamAudioProbeData
     SteamaudioDll_CSteamAudioBakedPathingData_m_movables = 0x10 // CSteamAudioMovableBakedData<CSteamAudioBakedPathingData>
-    SteamaudioDll_CSteamAudioProbeData_m_pProbeBatch = 0x0 // IPLProbeBatch
     SteamaudioDll_CSteamAudioBakedMaterialsData_m_probes = 0x0 // CSteamAudioProbeData
     SteamaudioDll_CSteamAudioBakedMaterialsData_m_vecMaterialTokens = 0x8 // CUtlVector<uint32>
     SteamaudioDll_CSteamAudioBakedMaterialsData_m_vecMaterialWeights = 0x20 // CUtlVector<float32>
@@ -33,18 +31,6 @@ const (
     SteamaudioDll_CSteamAudioBakedOcclusionData_m_vecReflectionEnergy = 0x50 // CUtlVector<float32>
     SteamaudioDll_CSteamAudioBakedOcclusionData_m_vecDynamicObjects = 0x68 // CUtlVector<CSteamAudioBakedOcclusionDynamicObject>
     SteamaudioDll_CSteamAudioBakedOcclusionData_m_vecDynamicObjectPairs = 0x80 // CUtlVector<CSteamAudioBakedOcclusionDynamicObjectPair>
-    SteamaudioDll_CSteamAudioBakedReverbData_m_nBands = 0x0 // int32
-    SteamaudioDll_CSteamAudioBakedReverbData_m_scene = 0x8 // CSteamAudioSceneData
-    SteamaudioDll_CSteamAudioBakedReverbData_m_probes = 0x18 // CSteamAudioProbeData
-    SteamaudioDll_CSteamAudioBakedReverbData_m_grid = 0x20 // CSteamAudioProbeGrid
-    SteamaudioDll_CSteamAudioBakedReverbData_m_reverbSettings = 0x78 // SteamAudioReverbSettings_t
-    SteamaudioDll_CSteamAudioBakedReverbData_m_reverbClusteringSettings = 0x8C // SteamAudioReverbClusteringSettings_t
-    SteamaudioDll_CSteamAudioBakedReverbData_m_reverbCompressionSettings = 0x98 // SteamAudioReverbCompressionSettings_t
-    SteamaudioDll_CSteamAudioBakedReverbData_m_clusteredProbes = 0xA0 // CSteamAudioProbeData
-    SteamaudioDll_CSteamAudioBakedReverbData_m_vecClusterForProbe = 0xA8 // CUtlVector<int16>
-    SteamaudioDll_CSteamAudioBakedReverbData_m_compressedData = 0xC0 // CSteamAudioCompressedReverb
-    SteamaudioDll_CSteamAudioBakedReverbData_m_compressedClusteredData = 0x120 // CSteamAudioCompressedReverb
-    SteamaudioDll_CSteamAudioBakedReverbData_m_movables = 0x180 // CSteamAudioMovableBakedData<CSteamAudioBakedReverbData>
     SteamaudioDll_CSteamAudioProbeLineSegment_m_vStart = 0x0 // Vector
     SteamaudioDll_CSteamAudioProbeLineSegment_m_vEnd = 0xC // Vector
     SteamaudioDll_CSteamAudioProbeLineSegment_m_vecIntervals = 0x18 // CUtlVector<float32>
@@ -62,35 +48,6 @@ const (
     SteamaudioDll_CSteamAudioBakedDimensionsData_m_vecOutsideField = 0x60 // CUtlVector<CSteamAudioAmbisonicsField>
     SteamaudioDll_CSteamAudioBakedDimensionsData_m_vecInsideSmallSizeField = 0x78 // CUtlVector<CSteamAudioAmbisonicsField>
     SteamaudioDll_CSteamAudioBakedDimensionsData_m_movables = 0x90 // CSteamAudioMovableBakedData<CSteamAudioBakedDimensionsData>
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObject_m_sName = 0x0 // CUtlString
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObject_m_sHammerId = 0x8 // CUtlString
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObject_m_nHammerIdHash = 0x10 // uint32
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObject_m_vecPairs = 0x18 // CUtlVector<uint32>
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObject_m_vecPathingRatioDeltas = 0x30 // CUtlVector<float32>
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObject_m_vecPathingDeviationDeltas = 0x48 // CUtlVector<float32>
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObject_m_vecReflectionEnergyDeltas = 0x60 // CUtlVector<float32>
     SteamaudioDll_CSteamAudioSceneData_m_pScene = 0x0 // IPLScene
     SteamaudioDll_CSteamAudioSceneData_m_pStaticMesh = 0x8 // IPLStaticMesh
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObjectPair_m_sName = 0x0 // CUtlString
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObjectPair_m_nHammerIdHashA = 0x8 // uint32
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObjectPair_m_nHammerIdHashB = 0xC // uint32
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObjectPair_m_vecPairs = 0x10 // CUtlVector<uint32>
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObjectPair_m_vecPathingRatioResiduals = 0x28 // CUtlVector<float32>
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObjectPair_m_vecPathingDeviationResiduals = 0x40 // CUtlVector<float32>
-    SteamaudioDll_CSteamAudioBakedOcclusionDynamicObjectPair_m_vecReflectionEnergyResiduals = 0x58 // CUtlVector<float32>
-    SteamaudioDll_CSteamAudioProbeGrid_m_aabb = 0x0 // AABB_t
-    SteamaudioDll_CSteamAudioProbeGrid_m_flSpacing = 0x18 // float32
-    SteamaudioDll_CSteamAudioProbeGrid_m_nx = 0x1C // int32
-    SteamaudioDll_CSteamAudioProbeGrid_m_ny = 0x20 // int32
-    SteamaudioDll_CSteamAudioProbeGrid_m_nz = 0x24 // int32
-    SteamaudioDll_CSteamAudioProbeGrid_m_vecLineSegments = 0x28 // CUtlVector<CSteamAudioProbeLineSegment>
-    SteamaudioDll_CSteamAudioProbeGrid_m_vecProbes = 0x40 // CUtlVector<Vector>
-    SteamaudioDll_CSteamAudioCompressedReverb_m_nChannels = 0x0 // int32
-    SteamaudioDll_CSteamAudioCompressedReverb_m_nBands = 0x4 // int32
-    SteamaudioDll_CSteamAudioCompressedReverb_m_nBins = 0x8 // int32
-    SteamaudioDll_CSteamAudioCompressedReverb_m_nProbes = 0xC // int32
-    SteamaudioDll_CSteamAudioCompressedReverb_m_vecNumSingularValues = 0x10 // CUtlVector<int32>
-    SteamaudioDll_CSteamAudioCompressedReverb_m_vecDictionary = 0x28 // CUtlVector<float32>
-    SteamaudioDll_CSteamAudioCompressedReverb_m_vecCompressedData = 0x40 // CUtlVector<float32>
-    SteamaudioDll_CSteamAudioCompressedReverb_m_pCompressedData = 0x58 // IPLCompressedEnergyFields
 )

@@ -1,12 +1,12 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
 pub mod source2_dumper {
     pub mod schemas {
         // Module: soundsystem.dll
-        // Class count: 15
+        // Class count: 18
         // Enum count: 36
         pub mod soundsystem_dll {
             // Alignment: 1
@@ -112,13 +112,6 @@ pub mod source2_dumper {
                 LFO_SHAPE_TRI = 0x2,
                 LFO_SHAPE_SAW = 0x3,
                 LFO_SHAPE_NOISE = 0x4
-            }
-            // Alignment: 1
-            // Member count: 2
-            #[repr(u8)]
-            pub enum VMixCompressorType_t {
-                MixBus = 0x0,
-                Smooth = 0x1
             }
             // Alignment: 4
             // Member count: 13
@@ -354,6 +347,14 @@ pub mod source2_dumper {
                 ADPCM = 0x3
             }
             // Alignment: 1
+            // Member count: 3
+            #[repr(u8)]
+            pub enum VMixCompressorMode_t {
+                Standard = 0x0,
+                SmoothSingle = 0x1,
+                SmoothDual = 0x2
+            }
+            // Alignment: 1
             // Member count: 9
             #[repr(u8)]
             pub enum VMixFilterSlope_t {
@@ -473,8 +474,9 @@ pub mod source2_dumper {
             // MPropertyReadonlyExpr
             // MPropertySuppressExpr
             // MPropertyStartGroup
-            // MPropertyStartGroup
             // MPropertySuppressExpr
+            // MPropertyAttributeEditor
+            // MPropertyStartGroup
             pub mod CSosSoundEventGroupSchema {
                 pub const m_nGroupType: usize = 0x8; // SosGroupType_t
                 pub const m_bBlocksEvents: usize = 0xC; // bool
@@ -515,12 +517,37 @@ pub mod source2_dumper {
                 pub const m_flTailVolume: usize = 0x1C; // float32
             }
             // Parent: None
+            // Field count: 7
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            pub mod VMixDelayDesc_t {
+                pub const m_feedbackFilter: usize = 0x0; // VMixFilterDesc_t
+                pub const m_bEnableFilter: usize = 0x10; // bool
+                pub const m_flDelay: usize = 0x14; // float32
+                pub const m_flDirectGain: usize = 0x18; // float32
+                pub const m_flDelayGain: usize = 0x1C; // float32
+                pub const m_flFeedbackGain: usize = 0x20; // float32
+                pub const m_flWidth: usize = 0x24; // float32
+            }
+            // Parent: None
             // Field count: 1
             //
             // Metadata:
             // MGetKV3ClassDefaults
-            pub mod CVMixParameterFloat {
-                pub const m_offset: usize = 0x0; // CVMixDataOffset
+            pub mod VMixEQ8Desc_t {
+                pub const m_stages: usize = 0x0; // VMixEQFilterDesc_t[8]
+            }
+            // Parent: None
+            // Field count: 4
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            pub mod VMixPitchShiftDesc_t {
+                pub const m_nGrainSampleCount: usize = 0x0; // int32
+                pub const m_flPitchShift: usize = 0x4; // float32
+                pub const m_nQuality: usize = 0x8; // int32
+                pub const m_nProcType: usize = 0xC; // int32
             }
             // Parent: None
             // Field count: 5
@@ -579,34 +606,31 @@ pub mod source2_dumper {
                 pub const pSamples: usize = 0x4; // uint32[4]
             }
             // Parent: None
-            // Field count: 17
+            // Field count: 6
             //
             // Metadata:
-            // MPropertyArrayElementNameKey
-            // MVDataOutlinerNameExpr
             // MGetKV3ClassDefaults
-            // MPropertySuppressExpr
+            // MGetKV3ClassDefaults
+            pub mod VMixUtilityDesc_t {
+                pub const m_nOp: usize = 0x0; // VMixChannelOperation_t
+                pub const m_flInputPan: usize = 0x4; // float32
+                pub const m_flOutputBalance: usize = 0x8; // float32
+                pub const m_fldbOutputGain: usize = 0xC; // float32
+                pub const m_bBassMono: usize = 0x10; // bool
+                pub const m_flBassFreq: usize = 0x14; // float32
+            }
+            // Parent: None
+            // Field count: 1
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            // MVDataNodeType
+            // MGetKV3ClassDefaults
             // MPropertyFriendlyName
-            // MPropertySuppressExpr
-            // MPropertyStartGroup
-            pub mod CSndBeatPattern {
-                pub const m_name: usize = 0x0; // CUtlString
-                pub const m_flSyncPriority: usize = 0xC; // float32
-                pub const m_syncStartType: usize = 0x10; // SndBeatSyncStartType_t
-                pub const m_syncType: usize = 0x14; // SndBeatSyncType_t
-                pub const m_timeSignature: usize = 0x18; // SndBeatTimeSignature_t
-                pub const m_flLength: usize = 0x20; // float32
-                pub const m_bLooping: usize = 0x24; // bool
-                pub const m_playEventType: usize = 0x28; // SndBeatEventType_t
-                pub const m_flPlayBeatMult: usize = 0x2C; // float32
-                pub const m_playKeyType: usize = 0x30; // SndBeatKeyType_t
-                pub const m_vecPatternKeys: usize = 0x38; // CUtlVector<SndBeatEventKeys_t>
-                pub const m_vecPatternFloats: usize = 0x50; // CUtlVector<SndBeatEventKeyedFloats_t>
-                pub const m_vecPatternSndEvts: usize = 0x68; // CUtlVector<SndBeatEventKeyedSndEvts_t>
-                pub const m_vecPatternMidi: usize = 0x80; // CUtlVector<SndBeatEventKeyedMidiNotes_t>
-                pub const m_syncEventType: usize = 0x98; // SndBeatEventType_t
-                pub const m_flSyncBeatMult: usize = 0x9C; // float32
-                pub const m_vecSyncPatternKeys: usize = 0xA0; // CUtlVector<SndBeatEventKeys_t>
+            // MPropertyFriendlyName
+            // SndSeqMidiStatusNoteOff
+            pub mod SndBeatEventKeys_t {
+                pub const m_flKey: usize = 0x8; // float32
             }
             // Parent: None
             // Field count: 0

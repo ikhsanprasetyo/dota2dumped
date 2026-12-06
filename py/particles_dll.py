@@ -1,5 +1,5 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-12-01 21:59:51.932812600 +07:00
+# 2026-12-06 12:15:00.941372200 +07:00
 
 class Schemas:
     # Module: particles.dll
@@ -314,9 +314,6 @@ class Schemas:
             PARTICLE_EVENT_TYPE_MASK_USER_2 = 0x80
             PARTICLE_EVENT_TYPE_MASK_USER_3 = 0x100
             PARTICLE_EVENT_TYPE_MASK_USER_4 = 0x200
-        class ParticleMassMode_t:
-            PARTICLE_MASSMODE_RADIUS_CUBED = 0x0
-            PARTICLE_MASSMODE_RADIUS_SQUARED = 0x2
         class ParticleHitboxBiasType_t:
             PARTICLE_HITBOX_BIAS_ENTITY = 0x0
             PARTICLE_HITBOX_BIAS_HITBOX = 0x1
@@ -459,6 +456,9 @@ class Schemas:
             PARTICLE_MULTISEGMENT_SPECIAL_DECIMAL = 0x0
             PARTICLE_MULTISEGMENT_SPECIAL_COLON = 0x1
             PARTICLE_MULTISEGMENT_SPECIAL_DEGREES = 0x2
+        class BeamNoisePathPosition_t:
+            BEAM_NOISE_PATH_POSITION_PARTICLE_ORDER = 0x0
+            BEAM_NOISE_PATH_POSITION_CLOSEST_POINT = 0x1
         class ParticleOmni2LighOrientationChoiceList_t:
             PARTICLE_OMNI2_LIGHT_ORIENTATION_ROTATIONS = 0x0
             PARTICLE_OMNI2_LIGHT_ORIENTATION_NORMAL = 0x1
@@ -660,12 +660,42 @@ class Schemas:
         class C_OP_FadeOutSimple:
             m_flFadeOutTime = 0x1E0 # float32
             m_nFieldOutput = 0x1E4 # ParticleAttributeIndex_t
-        class C_OP_SpringToVectorConstraint:
-            m_flRestLength = 0x1E0 # CPerParticleFloatInput
-            m_flMinDistance = 0x358 # CPerParticleFloatInput
-            m_flMaxDistance = 0x4D0 # CPerParticleFloatInput
-            m_flRestingLength = 0x648 # CPerParticleFloatInput
-            m_vecAnchorVector = 0x7C0 # CPerParticleVecInput
+        class C_OP_RenderRopes:
+            m_bEnableFadingAndClamping = 0x2ED0 # bool
+            m_flMinSize = 0x2ED4 # float32
+            m_flMaxSize = 0x2ED8 # float32
+            m_flStartFadeSize = 0x2EDC # float32
+            m_flEndFadeSize = 0x2EE0 # float32
+            m_flStartFadeDot = 0x2EE4 # float32
+            m_flEndFadeDot = 0x2EE8 # float32
+            m_flSubPixelAAScale = 0x2EF0 # CParticleCollectionRendererFloatInput
+            m_nCameraUpOffsetField = 0x3068 # ParticleAttributeIndex_t
+            m_nCameraRightOffsetField = 0x306C # ParticleAttributeIndex_t
+            m_flRadiusTaper = 0x3070 # float32
+            m_nMinTesselation = 0x3074 # int32
+            m_nMaxTesselation = 0x3078 # int32
+            m_flTessScale = 0x307C # float32
+            m_flTextureVWorldSize = 0x3080 # CParticleCollectionRendererFloatInput
+            m_flTextureVScrollRate = 0x31F8 # CParticleCollectionRendererFloatInput
+            m_flTextureVOffset = 0x3370 # CParticleCollectionRendererFloatInput
+            m_nTextureVParamsCP = 0x34E8 # int32
+            m_bClampV = 0x34EC # bool
+            m_nScaleCP1 = 0x34F0 # int32
+            m_nScaleCP2 = 0x34F4 # int32
+            m_flScaleVSizeByControlPointDistance = 0x34F8 # float32
+            m_flScaleVScrollByControlPointDistance = 0x34FC # float32
+            m_flScaleVOffsetByControlPointDistance = 0x3500 # float32
+            m_bUseScalarForTextureCoordinate = 0x3505 # bool
+            m_nScalarFieldForTextureCoordinate = 0x3508 # ParticleAttributeIndex_t
+            m_flScalarAttributeTextureCoordScale = 0x350C # float32
+            m_bReverseOrder = 0x3510 # bool
+            m_bClosedLoop = 0x3511 # bool
+            m_nSplitField = 0x3514 # ParticleAttributeIndex_t
+            m_bSortBySegmentID = 0x3518 # bool
+            m_nOrientationType = 0x351C # ParticleOrientationChoiceList_t
+            m_nVectorFieldForOrientation = 0x3520 # ParticleAttributeIndex_t
+            m_bDrawAsOpaque = 0x3524 # bool
+            m_bGenerateNormals = 0x3525 # bool
         class C_INIT_StatusEffectCitadel:
             m_flSFXColorWarpAmount = 0x1E8 # float32
             m_flSFXNormalAmount = 0x1EC # float32
@@ -718,15 +748,6 @@ class Schemas:
             m_flRadiusScaleMin = 0x38 # float32
             m_flRadiusScaleMax = 0x3C # float32
             m_bRightEye = 0x40 # bool
-        class C_OP_SetControlPointsToParticle:
-            m_nChildGroupID = 0x1E0 # int32
-            m_nFirstControlPoint = 0x1E4 # int32
-            m_nNumControlPoints = 0x1E8 # int32
-            m_nFirstSourcePoint = 0x1EC # int32
-            m_bReverse = 0x1F0 # bool
-            m_bSetOrientation = 0x1F1 # bool
-            m_nOrientationMode = 0x1F4 # ParticleOrientationSetMode_t
-            m_nSetParent = 0x1F8 # ParticleParentSetMode_t
         class C_OP_RemapCPVelocityToVector:
             m_nControlPoint = 0x1E0 # int32
             m_nFieldOutput = 0x1E4 # ParticleAttributeIndex_t
@@ -739,6 +760,12 @@ class Schemas:
         class ParticlePreviewBodyGroup_t:
             m_bodyGroupName = 0x0 # CUtlString
             m_nValue = 0x8 # int32
+        class C_OP_OscillateScalarSimple:
+            m_Rate = 0x1E0 # float32
+            m_Frequency = 0x1E4 # float32
+            m_nField = 0x1E8 # ParticleAttributeIndex_t
+            m_flOscMult = 0x1EC # float32
+            m_flOscAdd = 0x1F0 # float32
         class C_INIT_StatusEffect:
             m_nDetail2Combo = 0x1E8 # Detail2Combo_t
             m_flDetail2Rotation = 0x1EC # float32
@@ -758,12 +785,15 @@ class Schemas:
             m_flReflectionsTintByBaseBlendToNone = 0x224 # float32
             m_flMetalnessBlendToFull = 0x228 # float32
             m_flSelfIllumBlendToFull = 0x22C # float32
-        class C_OP_ConstrainDistance:
-            m_fMinDistance = 0x1E0 # CParticleCollectionFloatInput
-            m_fMaxDistance = 0x358 # CParticleCollectionFloatInput
-            m_nControlPointNumber = 0x4D0 # CParticleTransformInput
-            m_CenterOffset = 0x538 # CParticleCollectionVecInput
-            m_bGlobalCenter = 0xC10 # bool
+        class C_INIT_RtEnvCull:
+            m_vecTestDir = 0x1E8 # Vector
+            m_vecTestNormal = 0x1F4 # Vector
+            m_bUseVelocity = 0x200 # bool
+            m_bCullOnMiss = 0x201 # bool
+            m_bLifeAdjust = 0x202 # bool
+            m_RtEnvName = 0x203 # char[128]
+            m_nRTEnvCP = 0x284 # int32
+            m_nComponent = 0x288 # int32
         class C_INIT_RandomVector:
             m_vecMin = 0x1E8 # Vector
             m_vecMax = 0x1F4 # Vector
@@ -780,15 +810,6 @@ class Schemas:
             m_flNoiseScaleLoc = 0x1978 # CPerParticleFloatInput
             m_TransformInput = 0x1AF0 # CParticleTransformInput
             m_bIgnoreDt = 0x1B58 # bool
-        class C_OP_RemapScalarOnceTimed:
-            m_bProportional = 0x1E0 # bool
-            m_nFieldInput = 0x1E4 # ParticleAttributeIndex_t
-            m_nFieldOutput = 0x1E8 # ParticleAttributeIndex_t
-            m_flInputMin = 0x1EC # float32
-            m_flInputMax = 0x1F0 # float32
-            m_flOutputMin = 0x1F4 # float32
-            m_flOutputMax = 0x1F8 # float32
-            m_flRemapTime = 0x1FC # float32
         class C_INIT_RandomNamedModelSequence:
             pass
         class C_OP_PlaneCull:
@@ -796,14 +817,6 @@ class Schemas:
             m_vecPlaneDirection = 0x1E8 # CParticleCollectionVecInput
             m_bLocalSpace = 0x8C0 # bool
             m_flPlaneOffset = 0x8C4 # float32
-        class C_OP_ModelDampenMovement:
-            m_nControlPointNumber = 0x1E0 # int32
-            m_bBoundBox = 0x1E4 # bool
-            m_bOutside = 0x1E5 # bool
-            m_bUseBones = 0x1E6 # bool
-            m_HitboxSetName = 0x1E7 # char[128]
-            m_vecPosOffset = 0x268 # CPerParticleVecInput
-            m_fDrag = 0x940 # float32
         class C_OP_TwistAroundAxis:
             m_fForceAmount = 0x1F0 # float32
             m_TwistAxis = 0x1F4 # Vector
@@ -811,11 +824,6 @@ class Schemas:
             m_nControlPointNumber = 0x204 # int32
         class CSpinUpdateBase:
             pass
-        class C_OP_OrientTo2dDirection:
-            m_vecInput = 0x1E0 # CPerParticleVecInput
-            m_flRotOffset = 0x8B8 # float32
-            m_flSpinStrength = 0x8BC # float32
-            m_nFieldOutput = 0x8C0 # ParticleAttributeIndex_t
         class C_OP_RemapDotProductToCP:
             m_nInputCP1 = 0x1E8 # int32
             m_nInputCP2 = 0x1EC # int32
@@ -995,6 +1003,12 @@ class Schemas:
             m_flSFXAnimationTimeOffset = 0x238 # float32
             m_flSFXSUseModelUVs = 0x23C # float32
             m_flSFXEnvMapAmount = 0x240 # float32
+            m_flSFXDetailFresnelAmount = 0x244 # float32
+            m_flSFXDetailFresnelExponent = 0x248 # float32
+            m_flSFXDetailFresnelBias = 0x24C # float32
+            m_flSFXDetailFresnelScale = 0x250 # float32
+            m_flSFXDetailFadeStart = 0x254 # float32
+            m_flSFXDetailFadeDistance = 0x258 # float32
         class C_OP_SetUserEvent:
             m_flInput = 0x1E0 # CPerParticleFloatInput
             m_flRisingEdge = 0x358 # CPerParticleFloatInput
@@ -1091,23 +1105,6 @@ class Schemas:
             m_flSpinStrength = 0x1E4 # float32
             m_nCP = 0x1E8 # int32
             m_nFieldOutput = 0x1EC # ParticleAttributeIndex_t
-        class TextureControls_t:
-            m_flFinalTextureScaleU = 0x0 # CParticleCollectionRendererFloatInput
-            m_flFinalTextureScaleV = 0x178 # CParticleCollectionRendererFloatInput
-            m_flFinalTextureOffsetU = 0x2F0 # CParticleCollectionRendererFloatInput
-            m_flFinalTextureOffsetV = 0x468 # CParticleCollectionRendererFloatInput
-            m_flFinalTextureUVRotation = 0x5E0 # CParticleCollectionRendererFloatInput
-            m_flZoomScale = 0x758 # CParticleCollectionRendererFloatInput
-            m_flDistortion = 0x8D0 # CParticleCollectionRendererFloatInput
-            m_bRandomizeOffsets = 0xA48 # bool
-            m_bClampUVs = 0xA49 # bool
-            m_nPerParticleBlend = 0xA4C # SpriteCardPerParticleScale_t
-            m_nPerParticleScale = 0xA50 # SpriteCardPerParticleScale_t
-            m_nPerParticleOffsetU = 0xA54 # SpriteCardPerParticleScale_t
-            m_nPerParticleOffsetV = 0xA58 # SpriteCardPerParticleScale_t
-            m_nPerParticleRotation = 0xA5C # SpriteCardPerParticleScale_t
-            m_nPerParticleZoom = 0xA60 # SpriteCardPerParticleScale_t
-            m_nPerParticleDistortion = 0xA64 # SpriteCardPerParticleScale_t
         class ControlPointReference_t:
             m_controlPointNameString = 0x0 # int32
             m_vOffsetFromControlPoint = 0x4 # Vector
@@ -1156,6 +1153,11 @@ class Schemas:
             m_flMax = 0x1EC # float32
             m_nFieldOutput = 0x1F0 # ParticleAttributeIndex_t
             m_nComponent = 0x1F4 # int32
+        class C_OP_InheritFromParentParticles:
+            m_flScale = 0x1E0 # float32
+            m_nFieldOutput = 0x1E4 # ParticleAttributeIndex_t
+            m_nIncrement = 0x1E8 # int32
+            m_bRandomDistribution = 0x1EC # bool
         class C_INIT_SetVectorAttributeToVectorExpression:
             m_nExpression = 0x1E8 # VectorExpressionType_t
             m_vInput1 = 0x1F0 # CPerParticleVecInput
@@ -1205,6 +1207,13 @@ class Schemas:
             m_vStartPointOffset = 0x18 # Vector
             m_vMidPointOffset = 0x24 # Vector
             m_vEndOffset = 0x30 # Vector
+        class C_OP_RemapScalarEndCap:
+            m_nFieldInput = 0x1E0 # ParticleAttributeIndex_t
+            m_nFieldOutput = 0x1E4 # ParticleAttributeIndex_t
+            m_flInputMin = 0x1E8 # float32
+            m_flInputMax = 0x1EC # float32
+            m_flOutputMin = 0x1F0 # float32
+            m_flOutputMax = 0x1F4 # float32
         class C_INIT_CreateFromPlaneCache:
             m_vecOffsetMin = 0x1E8 # Vector
             m_vecOffsetMax = 0x1F4 # Vector
@@ -1219,14 +1228,21 @@ class Schemas:
             m_nCPOut = 0x1F8 # int32
             m_nCPOutField = 0x1FC # int32
             m_nCPSSPosOut = 0x200 # int32
-        class C_OP_SpinUpdate:
-            pass
         class C_INIT_NormalOffset:
             m_OffsetMin = 0x1E8 # Vector
             m_OffsetMax = 0x1F4 # Vector
             m_nControlPointNumber = 0x200 # int32
             m_bLocalCoords = 0x204 # bool
             m_bNormalize = 0x205 # bool
+        class C_OP_RenderAsModels:
+            m_ModelList = 0x228 # CUtlVector<ModelReference_t>
+            m_flModelScale = 0x244 # float32
+            m_bFitToModelSize = 0x248 # bool
+            m_bNonUniformScaling = 0x249 # bool
+            m_nXAxisScalingAttribute = 0x24C # ParticleAttributeIndex_t
+            m_nYAxisScalingAttribute = 0x250 # ParticleAttributeIndex_t
+            m_nZAxisScalingAttribute = 0x254 # ParticleAttributeIndex_t
+            m_nSizeCullBloat = 0x258 # int32
         class C_INIT_CreationNoise:
             m_nFieldOutput = 0x1E8 # ParticleAttributeIndex_t
             m_bAbsVal = 0x1EC # bool
@@ -1238,17 +1254,12 @@ class Schemas:
             m_flNoiseScaleLoc = 0x200 # float32
             m_vecOffsetLoc = 0x204 # Vector
             m_flWorldTimeScale = 0x210 # float32
-        class C_OP_Spin:
-            pass
         class C_OP_GameLiquidSpill:
             m_flLiquidContentsField = 0x228 # CParticleCollectionFloatInput
             m_flExpirationTime = 0x3A0 # CParticleCollectionFloatInput
             m_flRadius = 0x518 # CParticleCollectionFloatInput
             m_bCheckExposedToSky = 0x690 # bool
             m_nAmountAttribute = 0x694 # ParticleAttributeIndex_t
-        class C_OP_ConstrainLineLength:
-            m_flMinDistance = 0x1E0 # float32
-            m_flMaxDistance = 0x1E4 # float32
         class C_INIT_LifespanFromVelocity:
             m_vecComponentScale = 0x1E8 # Vector
             m_flTraceOffset = 0x1F4 # float32
@@ -1258,6 +1269,15 @@ class Schemas:
             m_CollisionGroupName = 0x208 # char[128]
             m_nTraceSet = 0x288 # ParticleTraceSet_t
             m_bIncludeWater = 0x298 # bool
+        class CBaseTrailRenderer:
+            m_nOrientationType = 0x2ED0 # ParticleOrientationChoiceList_t
+            m_nOrientationControlPoint = 0x2ED4 # int32
+            m_flMinSize = 0x2ED8 # float32
+            m_flMaxSize = 0x2EDC # float32
+            m_flStartFadeSize = 0x2EE0 # CParticleCollectionRendererFloatInput
+            m_flEndFadeSize = 0x3058 # CParticleCollectionRendererFloatInput
+            m_flSubPixelAAScale = 0x31D0 # CParticleCollectionRendererFloatInput
+            m_bClampV = 0x3348 # bool
         class C_INIT_VelocityFromCP:
             m_velocityInput = 0x1E8 # CParticleCollectionVecInput
             m_transformInput = 0x8C0 # CParticleTransformInput
@@ -1276,6 +1296,22 @@ class Schemas:
             m_nFullLoopIncrement = 0x4E8 # CParticleCollectionFloatInput
             m_nSnapShotStartPoint = 0x660 # CParticleCollectionFloatInput
             m_flInterpolation = 0x7D8 # CPerParticleFloatInput
+        class C_OP_OscillateVector:
+            m_RateMin = 0x1E0 # Vector
+            m_RateMax = 0x1EC # Vector
+            m_FrequencyMin = 0x1F8 # Vector
+            m_FrequencyMax = 0x204 # Vector
+            m_nField = 0x210 # ParticleAttributeIndex_t
+            m_bProportional = 0x214 # bool
+            m_bProportionalOp = 0x215 # bool
+            m_bOffset = 0x216 # bool
+            m_flStartTime_min = 0x218 # float32
+            m_flStartTime_max = 0x21C # float32
+            m_flEndTime_min = 0x220 # float32
+            m_flEndTime_max = 0x224 # float32
+            m_flOscMult = 0x228 # CPerParticleFloatInput
+            m_flOscAdd = 0x3A0 # CPerParticleFloatInput
+            m_flRateScale = 0x518 # CPerParticleFloatInput
         class C_OP_PositionLock:
             m_TransformInput = 0x1E0 # CParticleTransformInput
             m_flStartTime_min = 0x248 # float32
@@ -1317,7 +1353,10 @@ class Schemas:
             m_flEndScale = 0x1EC # float32
             m_bEaseInAndOut = 0x1F0 # bool
             m_flBias = 0x1F4 # float32
+        class C_OP_ReinitializeScalarEndCap:
             m_nFieldOutput = 0x1E0 # ParticleAttributeIndex_t
+            m_flOutputMin = 0x1E4 # float32
+            m_flOutputMax = 0x1E8 # float32
         class C_OP_TurbulenceForce:
             m_flNoiseCoordScale0 = 0x1F0 # float32
             m_flNoiseCoordScale1 = 0x1F4 # float32
@@ -1371,6 +1410,15 @@ class Schemas:
             m_flKillRadius = 0x1E20 # CPerParticleFloatInput
             m_flKillDensityScale = 0x1F98 # CPerParticleFloatInput
             m_flFalloff = 0x2110 # CPerParticleFloatInput
+        class C_OP_RemapTransformVisibilityToScalar:
+            m_nSetMethod = 0x1E0 # ParticleSetMethod_t
+            m_TransformInput = 0x1E8 # CParticleTransformInput
+            m_nFieldOutput = 0x250 # ParticleAttributeIndex_t
+            m_flInputMin = 0x254 # float32
+            m_flInputMax = 0x258 # float32
+            m_flOutputMin = 0x25C # float32
+            m_flOutputMax = 0x260 # float32
+            m_flRadius = 0x264 # float32
         class C_OP_RemapControlPointDirectionToVector:
             m_nFieldOutput = 0x1E0 # ParticleAttributeIndex_t
             m_flScale = 0x1E4 # float32
@@ -1442,7 +1490,6 @@ class Schemas:
             m_nControlPointNumber = 0xF98 # int32
             m_bLocalSpace = 0xF9C # bool
             m_randomnessParameters = 0xFA0 # CRandomNumberGeneratorParameters
-            m_bUseNewCode = 0xFA8 # bool
         class C_OP_ChooseRandomChildrenInGroup:
             m_nChildGroupID = 0x1E8 # int32
             m_flNumberOfChildren = 0x1F0 # CParticleCollectionFloatInput
@@ -1511,16 +1558,6 @@ class Schemas:
             m_flPostProcessStrength = 0x228 # CPerParticleFloatInput
             m_hPostTexture = 0x3A0 # CStrongHandle<InfoForResourceTypeCPostProcessingResource>
             m_nPriority = 0x3A8 # ParticlePostProcessPriorityGroup_t
-        class C_OP_RenderBlobs:
-            m_bUseParticleColorForVertColor = 0x228 # bool
-            m_cubeWidth = 0x230 # CParticleCollectionRendererFloatInput
-            m_cutoffRadius = 0x3A8 # CParticleCollectionRendererFloatInput
-            m_renderRadius = 0x520 # CParticleCollectionRendererFloatInput
-            m_nVertexCountKb = 0x698 # uint32
-            m_nIndexCountKb = 0x69C # uint32
-            m_nScaleCP = 0x6A0 # int32
-            m_MaterialVars = 0x6A8 # CUtlVector<MaterialVariable_t>
-            m_hMaterial = 0x6D8 # CStrongHandle<InfoForResourceTypeIMaterial2>
         class C_OP_OscillateScalar:
             m_RateMin = 0x1E0 # float32
             m_RateMax = 0x1E4 # float32
@@ -1567,6 +1604,7 @@ class Schemas:
             m_nControlPoint = 0x1E8 # int32
             m_flDistance = 0x1F0 # CParticleCollectionFloatInput
             m_bCullInside = 0x368 # bool
+            m_nControlPoint2 = 0x36C # int32
         class C_INIT_InitFromVectorFieldSnapshot:
             m_nControlPointNumber = 0x1E8 # int32
             m_nLocalSpaceCP = 0x1EC # int32
@@ -1637,6 +1675,7 @@ class Schemas:
             m_bSequenceNameIsAnimClipPath = 0x55 # bool
             m_vecPreviewGravity = 0x58 # Vector
             m_vecPreviewWind = 0x64 # Vector
+            m_bIsGroundplaneWater = 0x70 # bool
         class C_OP_LocalAccelerationForce:
             m_nCP = 0x1F0 # int32
             m_nScaleCP = 0x1F4 # int32
@@ -1666,6 +1705,11 @@ class Schemas:
             m_bOffset = 0x2FC # bool
             m_bAccelerate = 0x2FD # bool
             m_flRemapBias = 0x300 # float32
+        class C_OP_ScreenSpaceDistanceToEdge:
+            m_nFieldOutput = 0x1E0 # ParticleAttributeIndex_t
+            m_flMaxDistFromEdge = 0x1E8 # CPerParticleFloatInput
+            m_flOutputRemap = 0x360 # CParticleRemapFloatInput
+            m_nSetMethod = 0x4D8 # ParticleSetMethod_t
         class C_OP_RenderStatusEffectTf:
             m_pTextureColorWarp = 0x228 # CStrongHandle<InfoForResourceTypeCTextureBase>
             m_pTextureNormal = 0x230 # CStrongHandle<InfoForResourceTypeCTextureBase>
@@ -1815,6 +1859,16 @@ class Schemas:
             m_nCPField = 0x1EC # int32
             m_nChildGroupID = 0x1F0 # int32
             m_bOnlyChildren = 0x1F4 # bool
+        class C_OP_RenderClothForce:
+            m_sDecalGroupName = 0x228 # CGlobalSymbol
+        class C_OP_RemapVisibilityScalar:
+            m_nFieldInput = 0x1E0 # ParticleAttributeIndex_t
+            m_nFieldOutput = 0x1E4 # ParticleAttributeIndex_t
+            m_flInputMin = 0x1E8 # float32
+            m_flInputMax = 0x1EC # float32
+            m_flOutputMin = 0x1F0 # float32
+            m_flOutputMax = 0x1F4 # float32
+            m_flRadiusScale = 0x1F8 # float32
         class VecInputMaterialVariable_t:
             m_strVariable = 0x0 # CUtlString
             m_vecInput = 0x8 # CParticleCollectionVecInput
@@ -1825,6 +1879,11 @@ class Schemas:
             m_flOffsetRot = 0x258 # float32
             m_vecOffsetAxis = 0x25C # Vector
             m_bNormalize = 0x268 # bool
+        class C_OP_LockToSavedSequentialPathV2:
+            m_flFadeStart = 0x1E0 # float32
+            m_flFadeEnd = 0x1E4 # float32
+            m_bCPPairs = 0x1E8 # bool
+            m_PathParams = 0x1F0 # CPathParameters
         class C_OP_NormalLock:
             m_nControlPointNumber = 0x1E0 # int32
         class C_INIT_RemapTransformOrientationToRotations:
@@ -1842,6 +1901,12 @@ class Schemas:
         class SequenceWeightedList_t:
             m_nSequence = 0x0 # int32
             m_flRelativeWeight = 0x4 # float32
+        class C_OP_ReadFromNeighboringParticle:
+            m_nFieldInput = 0x1E0 # ParticleAttributeIndex_t
+            m_nFieldOutput = 0x1E4 # ParticleAttributeIndex_t
+            m_nIncrement = 0x1E8 # int32
+            m_DistanceCheck = 0x1F0 # CPerParticleFloatInput
+            m_flInterpolation = 0x368 # CPerParticleFloatInput
         class C_OP_RenderText:
             m_OutlineColor = 0x228 # Color
             m_DefaultText = 0x230 # CUtlString
@@ -1853,6 +1918,10 @@ class Schemas:
             m_vecScale = 0x4E0 # CParticleCollectionVecInput
         class C_INIT_RandomRotation:
             pass
+        class C_OP_LerpEndCapVector:
+            m_nFieldOutput = 0x1E0 # ParticleAttributeIndex_t
+            m_vecOutput = 0x1E4 # Vector
+            m_flLerpTime = 0x1F0 # float32
         class C_OP_VelocityDecay:
             m_flMinVelocity = 0x1E0 # float32
         class C_OP_SetCPOrientationToPointAtCP:
@@ -1961,22 +2030,6 @@ class Schemas:
             m_nControlPointNumber = 0x1E0 # int32
             m_flRange = 0x1E4 # float32
             m_flScale = 0x1E8 # float32
-        class C_OP_LockToBone:
-            m_modelInput = 0x1E0 # CParticleModelInput
-            m_transformInput = 0x240 # CParticleTransformInput
-            m_flLifeTimeFadeStart = 0x2A8 # float32
-            m_flLifeTimeFadeEnd = 0x2AC # float32
-            m_flJumpThreshold = 0x2B0 # float32
-            m_flPrevPosScale = 0x2B4 # float32
-            m_HitboxSetName = 0x2B8 # char[128]
-            m_bRigid = 0x338 # bool
-            m_bUseBones = 0x339 # bool
-            m_nFieldOutput = 0x33C # ParticleAttributeIndex_t
-            m_nFieldOutputPrev = 0x340 # ParticleAttributeIndex_t
-            m_nRotationSetType = 0x344 # ParticleRotationLockType_t
-            m_bRigidRotationLock = 0x348 # bool
-            m_vecRotation = 0x350 # CPerParticleVecInput
-            m_flRotLerp = 0xA28 # CPerParticleFloatInput
         class C_OP_RemapNamedModelBodyPartOnceTimed:
             pass
         class C_OP_ScreenSpaceRotateTowardTarget:
@@ -2057,9 +2110,6 @@ class Schemas:
             m_nLatencyCP = 0x1E4 # int32
             m_nLatencyCPField = 0x1E8 # int32
             m_nDesiredVelocityCPField = 0x1EC # int32
-        class C_OP_CollideWithSelf:
-            m_flRadiusScale = 0x1E0 # CPerParticleFloatInput
-            m_flMinimumSpeed = 0x358 # CPerParticleFloatInput
         class C_OP_Noise:
             m_nFieldOutput = 0x1E0 # ParticleAttributeIndex_t
             m_flOutputMin = 0x1E4 # float32
@@ -2074,11 +2124,6 @@ class Schemas:
             m_flEndFadeOutTime = 0x1EC # float32
             m_flStartAlpha = 0x1F0 # float32
             m_flEndAlpha = 0x1F4 # float32
-        class CParticleMassCalculationParameters:
-            m_nMassMode = 0x0 # ParticleMassMode_t
-            m_flRadius = 0x8 # CPerParticleFloatInput
-            m_flNominalRadius = 0x180 # CPerParticleFloatInput
-            m_flScale = 0x2F8 # CPerParticleFloatInput
         class C_OP_SequenceFromModel:
             m_nControlPointNumber = 0x1E0 # int32
             m_nFieldOutput = 0x1E4 # ParticleAttributeIndex_t
@@ -2090,13 +2135,6 @@ class Schemas:
             m_nSetMethod = 0x1FC # ParticleSetMethod_t
         class C_OP_AlphaDecay:
             m_flMinAlpha = 0x1E0 # float32
-        class C_INIT_InitVec:
-            m_InputValue = 0x1E8 # CPerParticleVecInput
-            m_nOutputField = 0x8C0 # ParticleAttributeIndex_t
-            m_nSetMethod = 0x8C4 # ParticleSetMethod_t
-            m_bNormalizedOutput = 0x8C8 # bool
-            m_bWritePreviousPosition = 0x8C9 # bool
-            m_vecWarpMin = 0x1E8 # CParticleCollectionVecInput
         class C_INIT_SetHitboxToModel:
             m_nControlPointNumber = 0x1E8 # int32
             m_nForceInModel = 0x1EC # int32
@@ -2182,38 +2220,9 @@ class Schemas:
             m_nManualSnapshotIndex = 0x388 # CPerParticleFloatInput
             m_nRandomSeed = 0x500 # int32
             m_bLocalSpaceAngles = 0x504 # bool
-        class C_OP_RenderCables:
-            m_flRadiusScale = 0x228 # CParticleCollectionFloatInput
-            m_flAlphaScale = 0x3A0 # CParticleCollectionFloatInput
-            m_vecColorScale = 0x518 # CParticleCollectionVecInput
-            m_nColorBlendType = 0xBF0 # ParticleColorBlendType_t
-            m_hMaterial = 0xBF8 # CStrongHandle<InfoForResourceTypeIMaterial2>
-            m_nTextureRepetitionMode = 0xC00 # TextureRepetitionMode_t
-            m_flTextureRepeatsPerSegment = 0xC08 # CParticleCollectionFloatInput
-            m_flTextureRepeatsCircumference = 0xD80 # CParticleCollectionFloatInput
-            m_flColorMapOffsetV = 0xEF8 # CParticleCollectionFloatInput
-            m_flColorMapOffsetU = 0x1070 # CParticleCollectionFloatInput
-            m_flNormalMapOffsetV = 0x11E8 # CParticleCollectionFloatInput
-            m_flNormalMapOffsetU = 0x1360 # CParticleCollectionFloatInput
-            m_bDrawCableCaps = 0x14D8 # bool
-            m_flCapRoundness = 0x14DC # float32
-            m_flCapOffsetAmount = 0x14E0 # float32
-            m_flTessScale = 0x14E4 # float32
-            m_nMinTesselation = 0x14E8 # int32
-            m_nMaxTesselation = 0x14EC # int32
-            m_nRoundness = 0x14F0 # int32
-            m_nForceRoundnessFixed = 0x14F4 # bool
-            m_bOnlyRenderInEffectsBloomPass = 0x14F5 # bool
-            m_LightingTransform = 0x14F8 # CParticleTransformInput
-            m_MaterialFloatVars = 0x1560 # CUtlLeanVector<FloatInputMaterialVariable_t>
-            m_MaterialVecVars = 0x1580 # CUtlLeanVector<VecInputMaterialVariable_t>
-        class C_INIT_PositionOffset:
-            m_OffsetMin = 0x1E8 # CPerParticleVecInput
-            m_OffsetMax = 0x8C0 # CPerParticleVecInput
-            m_TransformInput = 0xF98 # CParticleTransformInput
-            m_bLocalCoords = 0x1000 # bool
-            m_bProportional = 0x1001 # bool
-            m_randomnessParameters = 0x1004 # CRandomNumberGeneratorParameters
+        class C_INIT_InheritVelocity:
+            m_nControlPointNumber = 0x1E8 # int32
+            m_flVelocityScale = 0x1EC # float32
         class C_OP_SetChildControlPoints:
             m_nChildGroupID = 0x1E0 # int32
             m_nFirstControlPoint = 0x1E4 # int32
@@ -2256,14 +2265,6 @@ class Schemas:
             m_bOututBehindness = 0x8C0 # bool
             m_nBehindFieldOutput = 0x8C4 # ParticleAttributeIndex_t
             m_flBehindOutputRemap = 0x8C8 # CParticleRemapFloatInput
-        class C_OP_RtEnvCull:
-            m_vecTestDir = 0x1E0 # Vector
-            m_vecTestNormal = 0x1EC # Vector
-            m_bCullOnMiss = 0x1F8 # bool
-            m_bStickInsteadOfCull = 0x1F9 # bool
-            m_RtEnvName = 0x1FA # char[128]
-            m_nRTEnvCP = 0x27C # int32
-            m_nComponent = 0x280 # int32
         class C_OP_PinParticleToCP:
             m_nControlPointNumber = 0x1E0 # int32
             m_vecOffset = 0x1E8 # CParticleCollectionVecInput
@@ -2341,6 +2342,11 @@ class Schemas:
             m_flRepulsionMaxDistance = 0x200 # float32
             m_flRepulsionMaxStrength = 0x204 # float32
             m_bUseAABB = 0x208 # bool
+        class C_INIT_InitFloat:
+            m_InputValue = 0x1E8 # CPerParticleFloatInput
+            m_nOutputField = 0x360 # ParticleAttributeIndex_t
+            m_nSetMethod = 0x364 # ParticleSetMethod_t
+            m_InputStrength = 0x368 # CPerParticleFloatInput
         class C_OP_InheritFromPeerSystem:
             m_nFieldOutput = 0x1E0 # ParticleAttributeIndex_t
             m_nFieldInput = 0x1E4 # ParticleAttributeIndex_t
@@ -2350,6 +2356,25 @@ class Schemas:
             m_flForceScale = 0x1F0 # CPerParticleFloatInput
             m_vForce = 0x368 # CPerParticleVecInput
             m_nCP = 0xA40 # int32
+        class C_OP_RenderProjected:
+            m_bProjectCharacter = 0x228 # bool
+            m_bProjectWorld = 0x229 # bool
+            m_bProjectWater = 0x22A # bool
+            m_bFlipHorizontal = 0x22B # bool
+            m_bEnableProjectedDepthControls = 0x22C # bool
+            m_flMinProjectionDepth = 0x230 # float32
+            m_flMaxProjectionDepth = 0x234 # float32
+            m_vecProjectedMaterials = 0x238 # CUtlVector<RenderProjectedMaterial_t>
+            m_flMaterialSelection = 0x250 # CPerParticleFloatInput
+            m_flAnimationTimeScale = 0x3C8 # float32
+            m_bOrientToNormal = 0x3CC # bool
+            m_MaterialVars = 0x3D0 # CUtlVector<MaterialVariable_t>
+            m_flRadiusScale = 0x3E8 # CParticleCollectionFloatInput
+            m_flAlphaScale = 0x560 # CParticleCollectionFloatInput
+            m_flRollScale = 0x6D8 # CParticleCollectionFloatInput
+            m_nAlpha2Field = 0x850 # ParticleAttributeIndex_t
+            m_vecColorScale = 0x858 # CParticleCollectionVecInput
+            m_nColorBlendType = 0xF30 # ParticleColorBlendType_t
         class C_OP_MaxVelocity:
             m_flMaxVelocity = 0x1E0 # CPerParticleFloatInput
             m_flMinVelocity = 0x358 # CPerParticleFloatInput
@@ -2391,6 +2416,8 @@ class Schemas:
             m_nField = 0x220 # ParticleAttributeIndex_t
             m_bProportionalOp = 0x224 # bool
             m_bEaseOut = 0x225 # bool
+        class C_OP_RemapNamedModelSequenceOnceTimed:
+            pass
         class C_OP_SetControlPointFromRenderAttribute:
             m_nCPInput = 0x1E8 # int32
             m_nCPOutput = 0x1EC # int32
@@ -2415,11 +2442,6 @@ class Schemas:
             m_nSpinRateDegrees = 0x1E0 # int32
             m_nSpinRateMinDegrees = 0x1E4 # int32
             m_fSpinRateStopTime = 0x1EC # float32
-        class C_OP_LockToSavedSequentialPath:
-            m_flFadeStart = 0x1E4 # float32
-            m_flFadeEnd = 0x1E8 # float32
-            m_bCPPairs = 0x1EC # bool
-            m_PathParams = 0x1F0 # CPathParameters
         class C_INIT_RemapNamedModelElementToScalar:
             m_hModel = 0x1E8 # CStrongHandle<InfoForResourceTypeCModel>
             m_names = 0x1F0 # CUtlVector<CUtlString>
@@ -2458,7 +2480,7 @@ class Schemas:
             m_flZeroPercentFalloff = 0x14E8 # CParticleCollectionFloatInput
             m_bRenderDiffuse = 0x1660 # bool
             m_bRenderSpecular = 0x1661 # bool
-            m_lightCookie = 0x1668 # CUtlString
+            m_hLightCookie = 0x1668 # CStrongHandle<InfoForResourceTypeCTextureBase>
             m_nPriority = 0x1670 # int32
             m_nFogLightingMode = 0x1674 # ParticleLightFogLightingMode_t
             m_flFogContribution = 0x1678 # CParticleCollectionRendererFloatInput
@@ -2473,6 +2495,11 @@ class Schemas:
             m_flConstrainRadiusToLengthRatio = 0x180C # float32
             m_flLengthScale = 0x1810 # float32
             m_flLengthFadeInTime = 0x1814 # float32
+        class C_OP_RemapControlPointOrientationToRotation:
+            m_nCP = 0x1E0 # int32
+            m_nFieldOutput = 0x1E4 # ParticleAttributeIndex_t
+            m_flOffsetRot = 0x1E8 # float32
+            m_nComponent = 0x1EC # int32
         class C_OP_SetControlPointToCenter:
             m_nCP1 = 0x1E8 # int32
             m_vecCP1Pos = 0x1EC # Vector
@@ -2502,6 +2529,14 @@ class Schemas:
             m_flRotRate = 0x8C0 # CParticleCollectionFloatInput
             m_nCP = 0xA38 # int32
             m_nLocalCP = 0xA3C # int32
+        class C_OP_CurlNoiseForce:
+            m_nNoiseType = 0x1F0 # ParticleDirectionNoiseType_t
+            m_vecNoiseFreq = 0x1F8 # CPerParticleVecInput
+            m_vecNoiseScale = 0x8D0 # CPerParticleVecInput
+            m_vecOffset = 0xFA8 # CPerParticleVecInput
+            m_vecOffsetRate = 0x1680 # CPerParticleVecInput
+            m_flWorleySeed = 0x1D58 # CPerParticleFloatInput
+            m_flWorleyJitter = 0x1ED0 # CPerParticleFloatInput
         class C_INIT_Orient2DRelToCP:
             m_nCP = 0x1E8 # int32
             m_nFieldOutput = 0x1EC # ParticleAttributeIndex_t
@@ -2564,14 +2599,6 @@ class Schemas:
             m_nInputCP = 0x274 # int32
             m_nOutputCP = 0x278 # int32
             m_bIncludeWater = 0x288 # bool
-        class C_OP_SnapshotSkinToBones:
-            m_bTransformNormals = 0x1E0 # bool
-            m_bTransformRadii = 0x1E1 # bool
-            m_nControlPointNumber = 0x1E4 # int32
-            m_flLifeTimeFadeStart = 0x1E8 # float32
-            m_flLifeTimeFadeEnd = 0x1EC # float32
-            m_flJumpThreshold = 0x1F0 # float32
-            m_flPrevPosScale = 0x1F4 # float32
         class C_INIT_CreateWithinSphereTransform:
             m_fRadiusMin = 0x1E8 # CPerParticleFloatInput
             m_fRadiusMax = 0x360 # CPerParticleFloatInput
@@ -2636,14 +2663,6 @@ class Schemas:
         class C_OP_CPVelocityForce:
             m_nControlPointNumber = 0x1F0 # int32
             m_flScale = 0x1F8 # CPerParticleFloatInput
-        class C_OP_RemapNamedModelElementEndCap:
-            m_hModel = 0x1E0 # CStrongHandle<InfoForResourceTypeCModel>
-            m_inNames = 0x1E8 # CUtlVector<CUtlString>
-            m_outNames = 0x200 # CUtlVector<CUtlString>
-            m_fallbackNames = 0x218 # CUtlVector<CUtlString>
-            m_bModelFromRenderer = 0x230 # bool
-            m_nFieldInput = 0x234 # ParticleAttributeIndex_t
-            m_nFieldOutput = 0x238 # ParticleAttributeIndex_t
         class C_INIT_ScaleVelocity:
             m_vecScale = 0x1E8 # CPerParticleVecInput
         class C_OP_MoveToHitbox:
@@ -2693,11 +2712,31 @@ class Schemas:
             m_nFieldInput = 0x1EC # ParticleAttributeIndex_t
             m_nFieldOutput = 0x1F0 # ParticleAttributeIndex_t
             m_bOffsetLocal = 0x1F4 # bool
-        class C_INIT_SkyVisCull:
-            m_vecTestPosition = 0x1E8 # CPerParticleVecInput
-            m_vecTestDir = 0x8C0 # CParticleCollectionVecInput
-            m_nTraceSet = 0xF98 # ParticleTraceSet_t
-            m_bCullOnSky = 0xF9C # bool
+        class C_OP_RenderFlattenGrass:
+            m_flFlattenStrength = 0x228 # float32
+            m_nStrengthFieldOverride = 0x22C # ParticleAttributeIndex_t
+            m_flRadiusScale = 0x230 # float32
+        class C_OP_RenderLightBeam:
+            m_nMaxAllowed = 0x228 # uint16
+            m_vColorBlend = 0x230 # CParticleCollectionVecInput
+            m_nColorBlendType = 0x908 # ParticleColorBlendType_t
+            m_strLightStyle = 0x910 # CUtlString
+            m_flLightStyleTime = 0x918 # CPerParticleFloatInput
+            m_flBrightnessLumensPerMeter = 0xA90 # CParticleCollectionFloatInput
+            m_flNumberOfLightsToCreate = 0xC08 # CParticleCollectionFloatInput
+            m_bCastShadows = 0xD80 # bool
+            m_bDynamicBounce = 0xD81 # bool
+            m_flBounceScale = 0xD88 # CParticleCollectionFloatInput
+            m_flSkirt = 0xF00 # CParticleCollectionFloatInput
+            m_flRange = 0x1078 # CParticleCollectionFloatInput
+            m_flThickness = 0x11F0 # CParticleCollectionFloatInput
+            m_flInnerConeAngle = 0x1368 # CParticleCollectionFloatInput
+            m_flOuterConeAngle = 0x14E0 # CParticleCollectionFloatInput
+            m_vecConeRotationOffset = 0x1658 # CParticleCollectionVecInput
+            m_nFogLightingMode = 0x1D30 # ParticleLightFogLightingMode_t
+            m_flFogContribution = 0x1D38 # CParticleCollectionRendererFloatInput
+            m_flRenderFilter = 0x1EB0 # CPerParticleFloatInput
+            m_bDebugOrientation = 0x2028 # bool
         class C_INIT_DistanceToCPInit:
             m_nFieldOutput = 0x1E8 # ParticleAttributeIndex_t
             m_flInputMin = 0x1F0 # CPerParticleFloatInput
@@ -2762,9 +2801,10 @@ class Schemas:
             m_ModelList = 0x230 # CUtlVector<ModelReference_t>
             m_nBodyGroupField = 0x248 # ParticleAttributeIndex_t
             m_nSubModelField = 0x24C # ParticleAttributeIndex_t
-            m_bIgnoreNormal = 0x250 # bool
-            m_bOrientZ = 0x251 # bool
-            m_bCenterOffset = 0x252 # bool
+            m_nNormalField = 0x250 # ParticleAttributeIndex_t
+            m_bIgnoreNormal = 0x254 # bool
+            m_bOrientZ = 0x255 # bool
+            m_bCenterOffset = 0x256 # bool
             m_vecLocalOffset = 0x258 # CPerParticleVecInput
             m_vecLocalRotation = 0x930 # CPerParticleVecInput
             m_bIgnoreRadius = 0x1008 # bool
@@ -2813,14 +2853,12 @@ class Schemas:
             m_nColorBlendType = 0x2D18 # ParticleColorBlendType_t
             m_strLightStyle = 0x2D20 # CUtlString
             m_flLightStyleTime = 0x2D28 # CPerParticleFloatInput
+        class C_OP_RenderClientPhysicsImpulse:
+            m_flRadius = 0x228 # CPerParticleFloatInput
+            m_flMagnitude = 0x3A0 # CPerParticleFloatInput
+            m_nSimIdFilter = 0x518 # int32
         class C_INIT_RemapNamedModelMeshGroupToScalar:
             pass
-        class C_OP_RopeSpringConstraint:
-            m_flRestLength = 0x1E0 # CParticleCollectionFloatInput
-            m_flMinDistance = 0x358 # CParticleCollectionFloatInput
-            m_flMaxDistance = 0x4D0 # CParticleCollectionFloatInput
-            m_flAdjustmentScale = 0x648 # float32
-            m_flInitialRestingLength = 0x650 # CParticleCollectionFloatInput
         class C_INIT_PositionWarpScalar:
             m_vecWarpMin = 0x1E8 # Vector
             m_vecWarpMax = 0x1F4 # Vector
@@ -2860,6 +2898,17 @@ class Schemas:
             m_vecOffset = 0x20 # Vector
             m_angOffset = 0x2C # QAngle
             m_entityName = 0x38 # CUtlString
+        class C_OP_BeamNoise:
+            m_PathParams = 0x1E0 # CPathParameters
+            m_nPathPosition = 0x220 # BeamNoisePathPosition_t
+            m_nFieldOutputUp = 0x224 # ParticleAttributeIndex_t
+            m_nFieldOutputRight = 0x228 # ParticleAttributeIndex_t
+            m_bSineNoise = 0x22C # bool
+            m_flAmplitude = 0x230 # CParticleCollectionFloatInput
+            m_flRebuildInterval = 0x3A8 # CParticleCollectionFloatInput
+            m_flPhaseRate = 0x520 # CParticleCollectionFloatInput
+            m_nCPRenderCount = 0x698 # int32
+            m_nCPField = 0x69C # int32
         class C_OP_ParentVortices:
             m_flForceScale = 0x1F0 # float32
             m_vecTwistAxis = 0x1F4 # Vector
@@ -2871,6 +2920,22 @@ class Schemas:
             m_nCPOutputMag = 0x1F4 # int32
             m_nCPField = 0x1F8 # int32
             m_vecComparisonVelocity = 0x200 # CParticleCollectionVecInput
+        class C_OP_ClientPhysics:
+            m_strPhysicsType = 0x228 # CUtlString
+            m_bStartAsleep = 0x230 # bool
+            m_flPlayerWakeRadius = 0x238 # CParticleCollectionFloatInput
+            m_flVehicleWakeRadius = 0x3B0 # CParticleCollectionFloatInput
+            m_bUseHighQualitySimulation = 0x528 # bool
+            m_nMaxParticleCount = 0x52C # int32
+            m_bRespectExclusionVolumes = 0x530 # bool
+            m_bKillParticles = 0x531 # bool
+            m_bDeleteSim = 0x532 # bool
+            m_nControlPoint = 0x534 # int32
+            m_nForcedSimId = 0x538 # int32
+            m_nColorBlendType = 0x53C # ParticleColorBlendType_t
+            m_nForcedStatusEffects = 0x540 # ParticleAttrBoxFlags_t
+            m_nNoCollisionAttribute = 0x544 # ParticleAttributeIndex_t
+            m_nZeroGravityAttribute = 0x548 # ParticleAttributeIndex_t
         class C_OP_SpinYaw:
             pass
         class RenderProjectedMaterial_t:
@@ -2901,17 +2966,6 @@ class Schemas:
             m_nSetMethod = 0x2D0 # ParticleSetMethod_t
             m_bActiveRange = 0x2D4 # bool
             m_bRadialCheck = 0x2D5 # bool
-        class C_OP_SetPerChildControlPoint:
-            m_nChildGroupID = 0x1E0 # int32
-            m_nFirstControlPoint = 0x1E4 # int32
-            m_nNumControlPoints = 0x1E8 # int32
-            m_nParticleIncrement = 0x1F0 # CParticleCollectionFloatInput
-            m_nFirstSourcePoint = 0x368 # CParticleCollectionFloatInput
-            m_bSetOrientation = 0x4E0 # bool
-            m_nOrientationField = 0x4E4 # ParticleAttributeIndex_t
-            m_bNumBasedOnParticleCount = 0x4E8 # bool
-        class C_OP_WorldCollideConstraint:
-            pass
         class C_OP_SetAttributeToScalarExpression:
             m_nExpression = 0x1E0 # ScalarExpressionType_t
             m_flInput1 = 0x1E8 # CPerParticleFloatInput
@@ -2970,7 +3024,3 @@ class Schemas:
             m_bRadialCheck = 0x200 # bool
             m_bScaleOffset = 0x201 # bool
             m_vecOffset = 0x204 # Vector
-        class C_OP_LerpEndCapScalar:
-            m_nFieldOutput = 0x1E0 # ParticleAttributeIndex_t
-            m_flOutput = 0x1E4 # float32
-            m_flLerpTime = 0x1E8 # float32

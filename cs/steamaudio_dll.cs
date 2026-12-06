@@ -1,9 +1,9 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 namespace Source2Dumper.Schemas {
     // Module: steamaudio.dll
-    // Class count: 16
+    // Class count: 9
     // Enum count: 0
     public static class SteamaudioDll {
         // Parent: None
@@ -41,20 +41,6 @@ namespace Source2Dumper.Schemas {
             public const nint m_flProbePathRange = 0xC; // float32
         }
         // Parent: None
-        // Field count: 1
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        public static class CSteamAudioAmbisonicsField {
-            public const nint m_field = 0x0; // CUtlVector<float32>
-        }
-        // Parent: None
         // Field count: 3
         //
         // Metadata:
@@ -70,18 +56,6 @@ namespace Source2Dumper.Schemas {
             public const nint m_nBands = 0x0; // int32
             public const nint m_probes = 0x8; // CSteamAudioProbeData
             public const nint m_movables = 0x10; // CSteamAudioMovableBakedData<CSteamAudioBakedPathingData>
-        }
-        // Parent: None
-        // Field count: 1
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        public static class CSteamAudioProbeData {
-            public const nint m_pProbeBatch = 0x0; // IPLProbeBatch
         }
         // Parent: None
         // Field count: 3
@@ -120,28 +94,6 @@ namespace Source2Dumper.Schemas {
             public const nint m_vecReflectionEnergy = 0x50; // CUtlVector<float32>
             public const nint m_vecDynamicObjects = 0x68; // CUtlVector<CSteamAudioBakedOcclusionDynamicObject>
             public const nint m_vecDynamicObjectPairs = 0x80; // CUtlVector<CSteamAudioBakedOcclusionDynamicObjectPair>
-        }
-        // Parent: None
-        // Field count: 12
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        public static class CSteamAudioBakedReverbData {
-            public const nint m_nBands = 0x0; // int32
-            public const nint m_scene = 0x8; // CSteamAudioSceneData
-            public const nint m_probes = 0x18; // CSteamAudioProbeData
-            public const nint m_grid = 0x20; // CSteamAudioProbeGrid
-            public const nint m_reverbSettings = 0x78; // SteamAudioReverbSettings_t
-            public const nint m_reverbClusteringSettings = 0x8C; // SteamAudioReverbClusteringSettings_t
-            public const nint m_reverbCompressionSettings = 0x98; // SteamAudioReverbCompressionSettings_t
-            public const nint m_clusteredProbes = 0xA0; // CSteamAudioProbeData
-            public const nint m_vecClusterForProbe = 0xA8; // CUtlVector<int16>
-            public const nint m_compressedData = 0xC0; // CSteamAudioCompressedReverb
-            public const nint m_compressedClusteredData = 0x120; // CSteamAudioCompressedReverb
-            public const nint m_movables = 0x180; // CSteamAudioMovableBakedData<CSteamAudioBakedReverbData>
         }
         // Parent: None
         // Field count: 4
@@ -199,22 +151,6 @@ namespace Source2Dumper.Schemas {
             public const nint m_movables = 0x90; // CSteamAudioMovableBakedData<CSteamAudioBakedDimensionsData>
         }
         // Parent: None
-        // Field count: 7
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        public static class CSteamAudioBakedOcclusionDynamicObject {
-            public const nint m_sName = 0x0; // CUtlString
-            public const nint m_sHammerId = 0x8; // CUtlString
-            public const nint m_nHammerIdHash = 0x10; // uint32
-            public const nint m_vecPairs = 0x18; // CUtlVector<uint32>
-            public const nint m_vecPathingRatioDeltas = 0x30; // CUtlVector<float32>
-            public const nint m_vecPathingDeviationDeltas = 0x48; // CUtlVector<float32>
-            public const nint m_vecReflectionEnergyDeltas = 0x60; // CUtlVector<float32>
-        }
-        // Parent: None
         // Field count: 2
         //
         // Metadata:
@@ -229,55 +165,6 @@ namespace Source2Dumper.Schemas {
         public static class CSteamAudioSceneData {
             public const nint m_pScene = 0x0; // IPLScene
             public const nint m_pStaticMesh = 0x8; // IPLStaticMesh
-        }
-        // Parent: None
-        // Field count: 7
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        public static class CSteamAudioBakedOcclusionDynamicObjectPair {
-            public const nint m_sName = 0x0; // CUtlString
-            public const nint m_nHammerIdHashA = 0x8; // uint32
-            public const nint m_nHammerIdHashB = 0xC; // uint32
-            public const nint m_vecPairs = 0x10; // CUtlVector<uint32>
-            public const nint m_vecPathingRatioResiduals = 0x28; // CUtlVector<float32>
-            public const nint m_vecPathingDeviationResiduals = 0x40; // CUtlVector<float32>
-            public const nint m_vecReflectionEnergyResiduals = 0x58; // CUtlVector<float32>
-        }
-        // Parent: None
-        // Field count: 7
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        public static class CSteamAudioProbeGrid {
-            public const nint m_aabb = 0x0; // AABB_t
-            public const nint m_flSpacing = 0x18; // float32
-            public const nint m_nx = 0x1C; // int32
-            public const nint m_ny = 0x20; // int32
-            public const nint m_nz = 0x24; // int32
-            public const nint m_vecLineSegments = 0x28; // CUtlVector<CSteamAudioProbeLineSegment>
-            public const nint m_vecProbes = 0x40; // CUtlVector<Vector>
-        }
-        // Parent: None
-        // Field count: 8
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        // MGetKV3ClassDefaults
-        public static class CSteamAudioCompressedReverb {
-            public const nint m_nChannels = 0x0; // int32
-            public const nint m_nBands = 0x4; // int32
-            public const nint m_nBins = 0x8; // int32
-            public const nint m_nProbes = 0xC; // int32
-            public const nint m_vecNumSingularValues = 0x10; // CUtlVector<int32>
-            public const nint m_vecDictionary = 0x28; // CUtlVector<float32>
-            public const nint m_vecCompressedData = 0x40; // CUtlVector<float32>
-            public const nint m_pCompressedData = 0x58; // IPLCompressedEnergyFields
         }
     }
 }

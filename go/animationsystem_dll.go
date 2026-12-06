@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 package schemas
 
@@ -857,6 +857,7 @@ const (
     AnimationsystemDll_CNmTransitionNode__TransitionOptions_t_PreferClosestSyncEventID = 0x7
     AnimationsystemDll_CNmTransitionNode__TransitionOptions_t_MatchTimeInSeconds = 0x8
     AnimationsystemDll_CNmTransitionNode__TransitionOptions_t_OffsetTimeInSeconds = 0x9
+    AnimationsystemDll_CNmTransitionNode__TransitionOptions_t_MaskModeIsSnapToTargetPose = 0xA
     AnimationsystemDll_CNmFloatComparisonNode__Comparison_t_GreaterThanEqual = 0x0
     AnimationsystemDll_CNmFloatComparisonNode__Comparison_t_LessThanEqual = 0x1
     AnimationsystemDll_CNmFloatComparisonNode__Comparison_t_NearEqual = 0x2
@@ -967,8 +968,6 @@ const (
     AnimationsystemDll_NPCPhysicsHullType_t_eCenteredCylinder = 0x6
     AnimationsystemDll_JumpCorrectionMethod_ScaleMotion = 0x0
     AnimationsystemDll_JumpCorrectionMethod_AddCorrectionDelta = 0x1
-    AnimationsystemDll_MoodType_t_eMoodType_Head = 0x0
-    AnimationsystemDll_MoodType_t_eMoodType_Body = 0x1
     AnimationsystemDll_CPulse_OutflowConnection_m_SourceOutflowName = 0x0 // PulseSymbol_t
     AnimationsystemDll_CPulse_OutflowConnection_m_nDestChunk = 0x10 // PulseRuntimeChunkIndex_t
     AnimationsystemDll_CPulse_OutflowConnection_m_nInstruction = 0x14 // int32
@@ -1046,6 +1045,13 @@ const (
     AnimationsystemDll_CSeqMultiFetchFlag_m_b1D = 0x3 // bool
     AnimationsystemDll_CSeqMultiFetchFlag_m_b2D = 0x4 // bool
     AnimationsystemDll_CSeqMultiFetchFlag_m_b2D_TRI = 0x5 // bool
+    AnimationsystemDll_CDirectionalBlendInstanceData_m_dampedValue = 0x0 // float32
+    AnimationsystemDll_CDirectionalBlendInstanceData_m_flCycle = 0x14 // float32
+    AnimationsystemDll_CDirectionalBlendInstanceData_m_flPrevCycle = 0x18 // float32
+    AnimationsystemDll_CDirectionalBlendInstanceData_m_flPlaybackRate = 0x1C // CAnimNetVar<float32>
+    AnimationsystemDll_CDirectionalBlendInstanceData_m_flCycleZeroTime = 0x28 // CAnimNetVar<float32>
+    AnimationsystemDll_CDirectionalBlendInstanceData_m_resetCycleValue = 0x34 // CAnimNetVar<float32>
+    AnimationsystemDll_CDirectionalBlendInstanceData_m_resetCount = 0x40 // CAnimNetVar<float32>
     AnimationsystemDll_CSolveIKTargetHandle_t_m_positionHandle = 0x0 // CAnimParamHandle
     AnimationsystemDll_CSolveIKTargetHandle_t_m_orientationHandle = 0x2 // CAnimParamHandle
     AnimationsystemDll_CNewParticleEffect_m_pNext = 0x10 // CNewParticleEffect*
@@ -1136,18 +1142,6 @@ const (
     AnimationsystemDll_CAnimEventDefinition_m_sEventName = 0x38 // CGlobalSymbol
     AnimationsystemDll_CBoneConstraintPoseSpaceMorph__Input_t_m_inputValue = 0x0 // Vector
     AnimationsystemDll_CBoneConstraintPoseSpaceMorph__Input_t_m_outputWeightList = 0x10 // CUtlVector<float32>
-    AnimationsystemDll_MoodAnimationLayer_t_m_sName = 0x0 // CUtlString
-    AnimationsystemDll_MoodAnimationLayer_t_m_bActiveListening = 0x8 // bool
-    AnimationsystemDll_MoodAnimationLayer_t_m_bActiveTalking = 0x9 // bool
-    AnimationsystemDll_MoodAnimationLayer_t_m_layerAnimations = 0x10 // CUtlVector<MoodAnimation_t>
-    AnimationsystemDll_MoodAnimationLayer_t_m_flIntensity = 0x28 // CRangeFloat
-    AnimationsystemDll_MoodAnimationLayer_t_m_flDurationScale = 0x30 // CRangeFloat
-    AnimationsystemDll_MoodAnimationLayer_t_m_bScaleWithInts = 0x38 // bool
-    AnimationsystemDll_MoodAnimationLayer_t_m_flNextStart = 0x3C // CRangeFloat
-    AnimationsystemDll_MoodAnimationLayer_t_m_flStartOffset = 0x44 // CRangeFloat
-    AnimationsystemDll_MoodAnimationLayer_t_m_flEndOffset = 0x4C // CRangeFloat
-    AnimationsystemDll_MoodAnimationLayer_t_m_flFadeIn = 0x54 // float32
-    AnimationsystemDll_MoodAnimationLayer_t_m_flFadeOut = 0x58 // float32
     AnimationsystemDll_PARTICLE_EHANDLE___unused = 0x0 // int32
     AnimationsystemDll_CAnimEnum_m_value = 0x0 // uint8
     AnimationsystemDll_CAnimDecoder_m_szName = 0x0 // CBufferString
@@ -1211,8 +1205,6 @@ const (
     AnimationsystemDll_CSeqIKLock_m_flAngleWeight = 0x4 // float32
     AnimationsystemDll_CSeqIKLock_m_nLocalBone = 0x8 // int16
     AnimationsystemDll_CSeqIKLock_m_bBonesOrientedAlongPositiveX = 0xA // bool
-    AnimationsystemDll_CCycleClipInstanceData_m_flCycle = 0x0 // CAnimNetVar<float32>
-    AnimationsystemDll_CCycleClipInstanceData_m_flPrevCycle = 0xC // CAnimNetVar<float32>
     AnimationsystemDll_CPoseHandle_m_nIndex = 0x0 // uint16
     AnimationsystemDll_CPoseHandle_m_eType = 0x2 // PoseType_t
     AnimationsystemDll_CSeqCmdSeqDesc_m_sName = 0x0 // CBufferString

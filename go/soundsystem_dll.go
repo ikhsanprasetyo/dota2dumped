@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 package schemas
 
@@ -68,8 +68,6 @@ const (
     SoundsystemDll_VMixLFOShape_t_LFO_SHAPE_TRI = 0x2
     SoundsystemDll_VMixLFOShape_t_LFO_SHAPE_SAW = 0x3
     SoundsystemDll_VMixLFOShape_t_LFO_SHAPE_NOISE = 0x4
-    SoundsystemDll_VMixCompressorType_t_MixBus = 0x0
-    SoundsystemDll_VMixCompressorType_t_Smooth = 0x1
     SoundsystemDll_VMixOffsetType_t_VO_CHAR = 0x0
     SoundsystemDll_VMixOffsetType_t_VO_ARRAY = 0x1
     SoundsystemDll_VMixOffsetType_t_VO_BOOL = 0x2
@@ -208,6 +206,9 @@ const (
     SoundsystemDll_CVSoundFormat_t_PCM8 = 0x1
     SoundsystemDll_CVSoundFormat_t_MP3 = 0x2
     SoundsystemDll_CVSoundFormat_t_ADPCM = 0x3
+    SoundsystemDll_VMixCompressorMode_t_Standard = 0x0
+    SoundsystemDll_VMixCompressorMode_t_SmoothSingle = 0x1
+    SoundsystemDll_VMixCompressorMode_t_SmoothDual = 0x2
     SoundsystemDll_VMixFilterSlope_t_FILTER_SLOPE_1POLE_6dB = 0x0
     SoundsystemDll_VMixFilterSlope_t_FILTER_SLOPE_1POLE_12dB = 0x1
     SoundsystemDll_VMixFilterSlope_t_FILTER_SLOPE_1POLE_18dB = 0x2
@@ -268,7 +269,18 @@ const (
     SoundsystemDll_CDSPMixgroupModifier_m_flSourceReverbNear = 0x14 // float32
     SoundsystemDll_CDSPMixgroupModifier_m_flListenerReverbModifierWhenSourceReverbIsActive = 0x18 // float32
     SoundsystemDll_CDSPMixgroupModifier_m_flTailVolume = 0x1C // float32
-    SoundsystemDll_CVMixParameterFloat_m_offset = 0x0 // CVMixDataOffset
+    SoundsystemDll_VMixDelayDesc_t_m_feedbackFilter = 0x0 // VMixFilterDesc_t
+    SoundsystemDll_VMixDelayDesc_t_m_bEnableFilter = 0x10 // bool
+    SoundsystemDll_VMixDelayDesc_t_m_flDelay = 0x14 // float32
+    SoundsystemDll_VMixDelayDesc_t_m_flDirectGain = 0x18 // float32
+    SoundsystemDll_VMixDelayDesc_t_m_flDelayGain = 0x1C // float32
+    SoundsystemDll_VMixDelayDesc_t_m_flFeedbackGain = 0x20 // float32
+    SoundsystemDll_VMixDelayDesc_t_m_flWidth = 0x24 // float32
+    SoundsystemDll_VMixEQ8Desc_t_m_stages = 0x0 // VMixEQFilterDesc_t[8]
+    SoundsystemDll_VMixPitchShiftDesc_t_m_nGrainSampleCount = 0x0 // int32
+    SoundsystemDll_VMixPitchShiftDesc_t_m_flPitchShift = 0x4 // float32
+    SoundsystemDll_VMixPitchShiftDesc_t_m_nQuality = 0x8 // int32
+    SoundsystemDll_VMixPitchShiftDesc_t_m_nProcType = 0xC // int32
     SoundsystemDll_CSndBeatTrack_m_name = 0x0 // CUtlString
     SoundsystemDll_CSndBeatTrack_m_playbackType = 0x20 // SndBeatTrackPlaybackType_t
     SoundsystemDll_CSndBeatTrack_m_nTranspose = 0x24 // int32
@@ -286,21 +298,11 @@ const (
     SoundsystemDll_VelocityZone_t_nNextSelection = 0x1 // uint8
     SoundsystemDll_VelocityZone_t_nNumSamples = 0x2 // uint8
     SoundsystemDll_VelocityZone_t_pSamples = 0x4 // uint32[4]
-    SoundsystemDll_CSndBeatPattern_m_name = 0x0 // CUtlString
-    SoundsystemDll_CSndBeatPattern_m_flSyncPriority = 0xC // float32
-    SoundsystemDll_CSndBeatPattern_m_syncStartType = 0x10 // SndBeatSyncStartType_t
-    SoundsystemDll_CSndBeatPattern_m_syncType = 0x14 // SndBeatSyncType_t
-    SoundsystemDll_CSndBeatPattern_m_timeSignature = 0x18 // SndBeatTimeSignature_t
-    SoundsystemDll_CSndBeatPattern_m_flLength = 0x20 // float32
-    SoundsystemDll_CSndBeatPattern_m_bLooping = 0x24 // bool
-    SoundsystemDll_CSndBeatPattern_m_playEventType = 0x28 // SndBeatEventType_t
-    SoundsystemDll_CSndBeatPattern_m_flPlayBeatMult = 0x2C // float32
-    SoundsystemDll_CSndBeatPattern_m_playKeyType = 0x30 // SndBeatKeyType_t
-    SoundsystemDll_CSndBeatPattern_m_vecPatternKeys = 0x38 // CUtlVector<SndBeatEventKeys_t>
-    SoundsystemDll_CSndBeatPattern_m_vecPatternFloats = 0x50 // CUtlVector<SndBeatEventKeyedFloats_t>
-    SoundsystemDll_CSndBeatPattern_m_vecPatternSndEvts = 0x68 // CUtlVector<SndBeatEventKeyedSndEvts_t>
-    SoundsystemDll_CSndBeatPattern_m_vecPatternMidi = 0x80 // CUtlVector<SndBeatEventKeyedMidiNotes_t>
-    SoundsystemDll_CSndBeatPattern_m_syncEventType = 0x98 // SndBeatEventType_t
-    SoundsystemDll_CSndBeatPattern_m_flSyncBeatMult = 0x9C // float32
-    SoundsystemDll_CSndBeatPattern_m_vecSyncPatternKeys = 0xA0 // CUtlVector<SndBeatEventKeys_t>
+    SoundsystemDll_VMixUtilityDesc_t_m_nOp = 0x0 // VMixChannelOperation_t
+    SoundsystemDll_VMixUtilityDesc_t_m_flInputPan = 0x4 // float32
+    SoundsystemDll_VMixUtilityDesc_t_m_flOutputBalance = 0x8 // float32
+    SoundsystemDll_VMixUtilityDesc_t_m_fldbOutputGain = 0xC // float32
+    SoundsystemDll_VMixUtilityDesc_t_m_bBassMono = 0x10 // bool
+    SoundsystemDll_VMixUtilityDesc_t_m_flBassFreq = 0x14 // float32
+    SoundsystemDll_SndBeatEventKeys_t_m_flKey = 0x8 // float32
 )

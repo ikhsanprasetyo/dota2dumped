@@ -1,173 +1,170 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-12-01 21:59:51.932812600 +07:00
+# 2026-12-06 12:15:00.941372200 +07:00
 
 class Interfaces:
     # Module: animationsystem.dll
     class AnimationsystemDll:
-        AnimationSystemUtils_001 = 0x846178
-        AnimationSystem_001 = 0x83E098
+        AnimationSystemUtils_001 = 0x84C0A8
+        AnimationSystem_001 = 0x843FC8
     # Module: client.dll
     class ClientDll:
-        ClientToolsInfo_001 = 0x5CC7C80
-        DOTA_CLIENT_GCCLIENT = 0x6599CE0
-        GameClientExports001 = 0x5CC39C0
-        LegacyGameUI001 = 0x5D24360
-        PanoramaUIClient001 = 0x5D4F5E0
-        PlayButtonService001 = 0x5D31C70
-        Source2Client002 = 0x63DEF70
-        Source2ClientConfig001 = 0x6375100
-        Source2ClientPrediction001 = 0x63E8EF0
-        Source2ClientUI001 = 0x5CE8668
+        ClientToolsInfo_001 = 0x659E870
+        DOTA_CLIENT_GCCLIENT = 0x6F94CE0
+        PanoramaUIClient001 = 0x6626A30
+        PlayButtonService001 = 0x6608CA0
+        Source2Client002 = 0x6DD87B0
+        Source2ClientConfig001 = 0x6D6E720
+        Source2ClientPrediction001 = 0x6DDDD10
+        Source2ClientUI001 = 0x65BD660
     # Module: engine2.dll
     class Engine2Dll:
-        BenchmarkService001 = 0x61D590
-        BugBugService001 = 0x61D690
-        BugService001 = 0x8CFCB0
-        ClientServerEngineLoopService_001 = 0x9116B0
-        ClientServerSharedHandleSystem001 = 0x910C70
-        EngineGameUI001 = 0x61AF90
-        EngineServiceMgr001 = 0x910F20
-        GameEventSystemClientV001 = 0x911210
-        GameEventSystemServerV001 = 0x911340
-        GameResourceServiceClientV001 = 0x61D6D0
-        GameResourceServiceServerV001 = 0x61D730
-        GameUIService_001 = 0x8D0100
-        HostStateMgr001 = 0x61DB70
-        INETSUPPORT_001 = 0x616490
-        InputService_001 = 0x8D03E0
-        KeyValueCache001 = 0x61DC20
-        MapListService_001 = 0x90F250
-        NetworkClientService_001 = 0x90F3F0
-        NetworkP2PService_001 = 0x90F730
-        NetworkServerService_001 = 0x90F8E0
-        NetworkService_001 = 0x61D8A0
-        RenderService_001 = 0x90FB50
-        ScreenshotService001 = 0x90FE20
-        SimpleEngineLoopService_001 = 0x61DCA0
-        SoundService_001 = 0x90FFD0
-        Source2EngineToClient001 = 0x61A900
-        Source2EngineToClientStringTable001 = 0x61A960
-        Source2EngineToServer001 = 0x61A9D8
-        Source2EngineToServerStringTable001 = 0x61AA00
-        SplitScreenService_001 = 0x61D8E0
-        StatsService_001 = 0x9104B0
-        ToolService_001 = 0x61D9E0
-        VENGINE_GAMEUIFUNCS_VERSION005 = 0x61B020
-        VProfService_001 = 0x61DA20
+        BenchmarkService001 = 0x6285A0
+        BugBugService001 = 0x6286A0
+        BugService001 = 0x8DAC00
+        ClientServerEngineLoopService_001 = 0x91C660
+        ClientServerSharedHandleSystem001 = 0x91BBB0
+        EngineGameUI001 = 0x625FD0
+        EngineServiceMgr001 = 0x91BE70
+        GameEventSystemClientV001 = 0x91C150
+        GameEventSystemServerV001 = 0x91C280
+        GameResourceServiceClientV001 = 0x6286E0
+        GameResourceServiceServerV001 = 0x628740
+        GameUIService_001 = 0x8DB050
+        HostStateMgr001 = 0x628B80
+        INETSUPPORT_001 = 0x621490
+        InputService_001 = 0x8DB330
+        KeyValueCache001 = 0x628C30
+        MapListService_001 = 0x91A1A0
+        NetworkClientService_001 = 0x91A340
+        NetworkP2PService_001 = 0x91A680
+        NetworkServerService_001 = 0x91A830
+        NetworkService_001 = 0x6288B0
+        RenderService_001 = 0x91AAA0
+        ScreenshotService001 = 0x91AD60
+        SimpleEngineLoopService_001 = 0x628CC0
+        SoundService_001 = 0x91AF10
+        Source2EngineToClient001 = 0x625940
+        Source2EngineToClientStringTable001 = 0x6259A0
+        Source2EngineToServer001 = 0x625A18
+        Source2EngineToServerStringTable001 = 0x625A40
+        SplitScreenService_001 = 0x6288F0
+        StatsService_001 = 0x91B3F0
+        ToolService_001 = 0x6289F0
+        VProfService_001 = 0x628A30
     # Module: filesystem_stdio.dll
     class FilesystemStdioDll:
         VAsyncFileSystem2_001 = 0x2146F0
         VFileSystem017 = 0x214490
     # Module: host.dll
     class HostDll:
-        DebugDrawQueueManager001 = 0x146090
-        DotaMapUtils001 = 0x146140
-        GameModelInfo001 = 0x1460D0
-        GameSystem2HostHook = 0x146110
-        HostUtils001 = 0x1461A0
-        PredictionDiffManager001 = 0x1463B0
-        SaveRestoreDataVersion001 = 0x1464E0
-        SinglePlayerSharedMemory001 = 0x146510
-        Source2Host001 = 0x146580
+        DebugDrawQueueManager001 = 0x147130
+        DotaMapUtils001 = 0x1471E0
+        GameModelInfo001 = 0x147170
+        GameSystem2HostHook = 0x1471B0
+        HostUtils001 = 0x147240
+        PredictionDiffManager001 = 0x147450
+        SaveRestoreDataVersion001 = 0x147580
+        SinglePlayerSharedMemory001 = 0x1475B0
+        Source2Host001 = 0x147620
     # Module: imemanager.dll
     class ImemanagerDll:
         IMEManager001 = 0x37AA0
     # Module: inputsystem.dll
     class InputsystemDll:
         InputStackSystemVersion001 = 0x45010
-        InputSystemVersion001 = 0x46D40
+        InputSystemVersion001 = 0x46D50
     # Module: localize.dll
     class LocalizeDll:
         Localize_001 = 0x5A120
     # Module: materialsystem2.dll
     class Materialsystem2Dll:
-        FontManager_001 = 0x16A9E0
-        MaterialUtils_001 = 0x152EE0
-        PostProcessingSystem_001 = 0x152E10
-        TextLayout_001 = 0x152E70
-        VMaterialSystem2_001 = 0x16A620
+        FontManager_001 = 0x180D00
+        MaterialUtils_001 = 0x16F3E0
+        PostProcessingSystem_001 = 0x16F310
+        TextLayout_001 = 0x16F370
+        VMaterialSystem2_001 = 0x180940
     # Module: meshsystem.dll
     class MeshsystemDll:
-        MeshSystem001 = 0x18AE70
+        MeshSystem001 = 0x1AEF80
     # Module: navsystem.dll
     class NavsystemDll:
-        NavSystem001 = 0x1302C0
+        NavSystem001 = 0x132380
     # Module: networksystem.dll
     class NetworksystemDll:
-        FlattenedSerializersVersion001 = 0x273BA0
-        NetworkMessagesVersion001 = 0x29FE60
-        NetworkSystemVersion001 = 0x28D5C0
-        SerializedEntitiesVersion001 = 0x28D6A0
+        FlattenedSerializersVersion001 = 0x2710D0
+        NetworkMessagesVersion001 = 0x297190
+        NetworkSystemVersion001 = 0x28AAF0
+        SerializedEntitiesVersion001 = 0x28ABD0
     # Module: panorama.dll
     class PanoramaDll:
-        PanoramaUIEngine001 = 0x5D1030
+        PanoramaUIEngine001 = 0x5D0030
     # Module: panorama_text_pango.dll
     class PanoramaTextPangoDll:
-        PanoramaTextServices001 = 0x2B99D0
+        PanoramaTextServices001 = 0x2BB9B0
     # Module: particles.dll
     class ParticlesDll:
-        ParticleSystemMgr003 = 0x5E84F0
+        ParticleSystemMgr003 = 0x5BFF80
     # Module: pulse_system.dll
     class PulseSystemDll:
-        IPulseSystem_001 = 0x252D40
+        IPulseSystem_001 = 0x255F10
     # Module: rendersystemdx11.dll
     class Rendersystemdx11Dll:
-        RenderDeviceMgr001 = 0x3FCCA0
-        RenderUtils_001 = 0x3FD5B0
-        VRenderDeviceMgrBackdoor001 = 0x3FCD40
+        RenderDeviceMgr001 = 0x3FDCA0
+        RenderUtils_001 = 0x3FE5E0
+        VRenderDeviceMgrBackdoor001 = 0x3FDD40
     # Module: resourcesystem.dll
     class ResourcesystemDll:
-        ResourceSystem013 = 0x96FA0
+        ResourceSystem013 = 0x90400
     # Module: scenefilecache.dll
     class ScenefilecacheDll:
-        ResponseRulesCache001 = 0x13A700
-        SceneFileCache002 = 0x13A828
+        ResponseRulesCache001 = 0x1407D0
+        SceneFileCache002 = 0x1408F8
     # Module: scenesystem.dll
     class ScenesystemDll:
-        RenderingPipelines_001 = 0x6C03B0
-        SceneSystem_002 = 0x92BC70
-        SceneUtils_001 = 0x6C0F50
+        RenderingPipelines_001 = 0x76D650
+        SceneSystem_002 = 0xA22AB0
+        SceneUtils_001 = 0x76E300
     # Module: schemasystem.dll
     class SchemasystemDll:
-        SchemaSystem_001 = 0x76610
+        SchemaSystem_001 = 0x6A920
     # Module: server.dll
     class ServerDll:
-        EntitySubclassUtilsV001 = 0x4A6E530
-        NavGameTest001 = 0x4CCCA40
-        ServerToolsInfo_001 = 0x4C5C0E8
-        Source2GameClients001 = 0x4C5AE80
-        Source2GameDirector001 = 0x534A460
-        Source2GameEntities001 = 0x4C5B890
-        Source2Server001 = 0x4C5B6E0
-        Source2ServerConfig001 = 0x521D0C8
+        EntitySubclassUtilsV001 = 0x55E9050
+        NavGameTest001 = 0x58A6B30
+        ServerToolsInfo_001 = 0x5835CE8
+        Source2GameClients001 = 0x5834810
+        Source2GameDirector001 = 0x6033AF0
+        Source2GameEntities001 = 0x5835490
+        Source2Server001 = 0x58352E0
+        Source2ServerConfig001 = 0x5F053A8
     # Module: soundsystem.dll
     class SoundsystemDll:
-        SoundBugBugService001_Client = 0x530FB0
-        SoundOpSystem001 = 0x530E90
-        SoundOpSystemEdit001 = 0x530DA0
-        SoundSystem001 = 0x646CD0
-        VMixEditTool001 = 0x594287F
+        SoundBugBugService001_Client = 0x5484D0
+        SoundOpSystem001 = 0x5483B0
+        SoundOpSystemEdit001 = 0x5482C0
+        SoundSystem001 = 0x6632E0
+        VMixEditTool001 = 0x594978F
     # Module: steamaudio.dll
     class SteamaudioDll:
-        SteamAudio001 = 0x36FD70
+        SteamAudio001 = 0x372CF0
     # Module: tier0.dll
     class Tier0Dll:
-        TestScriptMgr001 = 0x491BA0
-        VEngineCvar007 = 0x4A1E70
-        VProcessUtils002 = 0x491A60
-        VStringTokenSystem001 = 0x4C8BF0
+        TestScriptMgr001 = 0x4C3B70
+        VEngineCvar007 = 0x4D3DF0
+        VProcessUtils002 = 0x4C3A30
+        VStringTokenSystem001 = 0x4FAB80
     # Module: v8system.dll
     class V8systemDll:
-        Source2V8System001 = 0x2C900
+        Source2V8System001 = 0x2B900
     # Module: vconcomm.dll
     class VconcommDll:
         VConComm001 = 0x3C8D0
     # Module: vphysics2.dll
     class Vphysics2Dll:
-        VPhysics2_Interface_001 = 0x486550
+        VPhysics2_Interface_001 = 0x48D630
     # Module: vscript.dll
     class VscriptDll:
-        VScriptManager010 = 0x13E5B0
+        VScriptManager010 = 0x138AF0
     # Module: worldrenderer.dll
     class WorldrendererDll:
-        WorldRendererMgr001 = 0x2662B0
+        WorldRendererMgr001 = 0x268780

@@ -86,6 +86,18 @@
           {
             "name": "MGetKV3ClassDefaults",
             "type": "Unknown"
+          },
+          {
+            "name": "ANIMATION_SNAPSHOT_CLIENT_SIMULATION",
+            "type": "Unknown"
+          },
+          {
+            "name": "ANIMATION_SNAPSHOT_CLIENT_PREDICTION",
+            "type": "Unknown"
+          },
+          {
+            "name": "ANIMATION_SNAPSHOT_CLIENT_INTERPOLATION",
+            "type": "Unknown"
           }
         ],
         "parent": null
@@ -102,6 +114,14 @@
           },
           {
             "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "ANIMATION_SNAPSHOT_CLIENT_SIMULATION",
+            "type": "Unknown"
+          },
+          {
+            "name": "ANIMATION_SNAPSHOT_CLIENT_PREDICTION",
             "type": "Unknown"
           }
         ],
@@ -130,6 +150,30 @@
           },
           {
             "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "ANIMATION_SNAPSHOT_CLIENT_SIMULATION",
+            "type": "Unknown"
+          },
+          {
+            "name": "ANIMATION_SNAPSHOT_CLIENT_PREDICTION",
+            "type": "Unknown"
+          },
+          {
+            "name": "ANIMATION_SNAPSHOT_CLIENT_INTERPOLATION",
+            "type": "Unknown"
+          },
+          {
+            "name": "ANIMATION_SNAPSHOT_CLIENT_RENDER",
+            "type": "Unknown"
+          },
+          {
+            "name": "ANIMATION_SNAPSHOT_FINAL_COMPOSITE",
+            "type": "Unknown"
+          },
+          {
+            "name": "ANIMATION_SNAPSHOT_MAX",
             "type": "Unknown"
           }
         ],
@@ -483,10 +527,15 @@
         "metadata": [],
         "parent": null
       },
-      "CCycleClipInstanceData": {
+      "CDirectionalBlendInstanceData": {
         "fields": {
-          "m_flCycle": 0,
-          "m_flPrevCycle": 12
+          "m_dampedValue": 0,
+          "m_flCycle": 20,
+          "m_flCycleZeroTime": 40,
+          "m_flPlaybackRate": 28,
+          "m_flPrevCycle": 24,
+          "m_resetCount": 64,
+          "m_resetCycleValue": 52
         },
         "metadata": [
           {
@@ -1428,57 +1477,6 @@
         ],
         "parent": null
       },
-      "MoodAnimationLayer_t": {
-        "fields": {
-          "m_bActiveListening": 8,
-          "m_bActiveTalking": 9,
-          "m_bScaleWithInts": 56,
-          "m_flDurationScale": 48,
-          "m_flEndOffset": 76,
-          "m_flFadeIn": 84,
-          "m_flFadeOut": 88,
-          "m_flIntensity": 40,
-          "m_flNextStart": 60,
-          "m_flStartOffset": 68,
-          "m_layerAnimations": 16,
-          "m_sName": 0
-        },
-        "metadata": [
-          {
-            "name": "MGetKV3ClassDefaults",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertyArrayElementNameKey",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertyDescription",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertyDescription",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertyDescription",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertyDescription",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertyDescription",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertyDescription",
-            "type": "Unknown"
-          }
-        ],
-        "parent": null
-      },
       "PARTICLE_EHANDLE__": {
         "fields": {
           "unused": 0
@@ -1946,6 +1944,7 @@
         "alignment": 1,
         "members": {
           "ClampDuration": 1,
+          "MaskModeIsSnapToTargetPose": 10,
           "MatchSourceTime": 3,
           "MatchSyncEventID": 5,
           "MatchSyncEventIndex": 4,
@@ -2324,14 +2323,6 @@
           "FLAG_PHYSICS": 16,
           "FLAG_PROCEDURAL": 4194304,
           "FLAG_RIGIDLENGTH": 2097152
-        },
-        "type": "uint32"
-      },
-      "MoodType_t": {
-        "alignment": 4,
-        "members": {
-          "eMoodType_Body": 1,
-          "eMoodType_Head": 0
         },
         "type": "uint32"
       },

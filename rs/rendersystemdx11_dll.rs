@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
@@ -29,7 +29,7 @@ pub mod source2_dumper {
                 RENDER_PRIM_TYPE_COUNT = 0xD
             }
             // Alignment: 4
-            // Member count: 14
+            // Member count: 15
             #[repr(u32)]
             pub enum RenderBufferFlags_t {
                 RENDER_BUFFER_USAGE_NONE = 0x0,
@@ -45,7 +45,8 @@ pub mod source2_dumper {
                 RENDER_BUFFER_POOL_ALLOCATED = 0x800,
                 RENDER_BUFFER_USAGE_CONDITIONAL_RENDERING = 0x1000,
                 RENDER_BUFFER_IMMOVABLE_ALLOCATION = 0x2000,
-                RENDER_BUFFER_DYNAMIC_ZERO_COPY = 0x4000
+                RENDER_BUFFER_DYNAMIC_ZERO_COPY = 0x4000,
+                RENDER_BUFFER_SPARSE_RESIDENCY = 0x8000
             }
             // Alignment: 1
             // Member count: 3

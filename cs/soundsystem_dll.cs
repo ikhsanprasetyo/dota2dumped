@@ -1,9 +1,9 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 namespace Source2Dumper.Schemas {
     // Module: soundsystem.dll
-    // Class count: 15
+    // Class count: 18
     // Enum count: 36
     public static class SoundsystemDll {
         // Alignment: 1
@@ -101,12 +101,6 @@ namespace Source2Dumper.Schemas {
             LFO_SHAPE_TRI = 0x2,
             LFO_SHAPE_SAW = 0x3,
             LFO_SHAPE_NOISE = 0x4
-        }
-        // Alignment: 1
-        // Member count: 2
-        public enum VMixCompressorType_t : byte {
-            MixBus = 0x0,
-            Smooth = 0x1
         }
         // Alignment: 4
         // Member count: 13
@@ -327,6 +321,13 @@ namespace Source2Dumper.Schemas {
             ADPCM = 0x3
         }
         // Alignment: 1
+        // Member count: 3
+        public enum VMixCompressorMode_t : byte {
+            Standard = 0x0,
+            SmoothSingle = 0x1,
+            SmoothDual = 0x2
+        }
+        // Alignment: 1
         // Member count: 9
         public enum VMixFilterSlope_t : byte {
             FILTER_SLOPE_1POLE_6dB = 0x0,
@@ -439,8 +440,9 @@ namespace Source2Dumper.Schemas {
         // MPropertyReadonlyExpr
         // MPropertySuppressExpr
         // MPropertyStartGroup
-        // MPropertyStartGroup
         // MPropertySuppressExpr
+        // MPropertyAttributeEditor
+        // MPropertyStartGroup
         public static class CSosSoundEventGroupSchema {
             public const nint m_nGroupType = 0x8; // SosGroupType_t
             public const nint m_bBlocksEvents = 0xC; // bool
@@ -481,12 +483,37 @@ namespace Source2Dumper.Schemas {
             public const nint m_flTailVolume = 0x1C; // float32
         }
         // Parent: None
+        // Field count: 7
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        public static class VMixDelayDesc_t {
+            public const nint m_feedbackFilter = 0x0; // VMixFilterDesc_t
+            public const nint m_bEnableFilter = 0x10; // bool
+            public const nint m_flDelay = 0x14; // float32
+            public const nint m_flDirectGain = 0x18; // float32
+            public const nint m_flDelayGain = 0x1C; // float32
+            public const nint m_flFeedbackGain = 0x20; // float32
+            public const nint m_flWidth = 0x24; // float32
+        }
+        // Parent: None
         // Field count: 1
         //
         // Metadata:
         // MGetKV3ClassDefaults
-        public static class CVMixParameterFloat {
-            public const nint m_offset = 0x0; // CVMixDataOffset
+        public static class VMixEQ8Desc_t {
+            public const nint m_stages = 0x0; // VMixEQFilterDesc_t[8]
+        }
+        // Parent: None
+        // Field count: 4
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        public static class VMixPitchShiftDesc_t {
+            public const nint m_nGrainSampleCount = 0x0; // int32
+            public const nint m_flPitchShift = 0x4; // float32
+            public const nint m_nQuality = 0x8; // int32
+            public const nint m_nProcType = 0xC; // int32
         }
         // Parent: None
         // Field count: 5
@@ -545,34 +572,31 @@ namespace Source2Dumper.Schemas {
             public const nint pSamples = 0x4; // uint32[4]
         }
         // Parent: None
-        // Field count: 17
+        // Field count: 6
         //
         // Metadata:
-        // MPropertyArrayElementNameKey
-        // MVDataOutlinerNameExpr
         // MGetKV3ClassDefaults
-        // MPropertySuppressExpr
+        // MGetKV3ClassDefaults
+        public static class VMixUtilityDesc_t {
+            public const nint m_nOp = 0x0; // VMixChannelOperation_t
+            public const nint m_flInputPan = 0x4; // float32
+            public const nint m_flOutputBalance = 0x8; // float32
+            public const nint m_fldbOutputGain = 0xC; // float32
+            public const nint m_bBassMono = 0x10; // bool
+            public const nint m_flBassFreq = 0x14; // float32
+        }
+        // Parent: None
+        // Field count: 1
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        // MVDataNodeType
+        // MGetKV3ClassDefaults
         // MPropertyFriendlyName
-        // MPropertySuppressExpr
-        // MPropertyStartGroup
-        public static class CSndBeatPattern {
-            public const nint m_name = 0x0; // CUtlString
-            public const nint m_flSyncPriority = 0xC; // float32
-            public const nint m_syncStartType = 0x10; // SndBeatSyncStartType_t
-            public const nint m_syncType = 0x14; // SndBeatSyncType_t
-            public const nint m_timeSignature = 0x18; // SndBeatTimeSignature_t
-            public const nint m_flLength = 0x20; // float32
-            public const nint m_bLooping = 0x24; // bool
-            public const nint m_playEventType = 0x28; // SndBeatEventType_t
-            public const nint m_flPlayBeatMult = 0x2C; // float32
-            public const nint m_playKeyType = 0x30; // SndBeatKeyType_t
-            public const nint m_vecPatternKeys = 0x38; // CUtlVector<SndBeatEventKeys_t>
-            public const nint m_vecPatternFloats = 0x50; // CUtlVector<SndBeatEventKeyedFloats_t>
-            public const nint m_vecPatternSndEvts = 0x68; // CUtlVector<SndBeatEventKeyedSndEvts_t>
-            public const nint m_vecPatternMidi = 0x80; // CUtlVector<SndBeatEventKeyedMidiNotes_t>
-            public const nint m_syncEventType = 0x98; // SndBeatEventType_t
-            public const nint m_flSyncBeatMult = 0x9C; // float32
-            public const nint m_vecSyncPatternKeys = 0xA0; // CUtlVector<SndBeatEventKeys_t>
+        // MPropertyFriendlyName
+        // SndSeqMidiStatusNoteOff
+        public static class SndBeatEventKeys_t {
+            public const nint m_flKey = 0x8; // float32
         }
         // Parent: None
         // Field count: 0

@@ -1,10 +1,10 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 namespace Source2Dumper.Schemas {
     // Module: animationsystem.dll
-    // Class count: 89
-    // Enum count: 146
+    // Class count: 88
+    // Enum count: 145
     public static class AnimationsystemDll {
         // Alignment: 4
         // Member count: 2
@@ -1342,7 +1342,7 @@ namespace Source2Dumper.Schemas {
             Any = 0x5
         }
         // Alignment: 1
-        // Member count: 10
+        // Member count: 11
         public enum CNmTransitionNode__TransitionOptions_t : byte {
             None = 0x0,
             ClampDuration = 0x1,
@@ -1353,7 +1353,8 @@ namespace Source2Dumper.Schemas {
             MatchSyncEventPercentage = 0x6,
             PreferClosestSyncEventID = 0x7,
             MatchTimeInSeconds = 0x8,
-            OffsetTimeInSeconds = 0x9
+            OffsetTimeInSeconds = 0x9,
+            MaskModeIsSnapToTargetPose = 0xA
         }
         // Alignment: 1
         // Member count: 5
@@ -1549,12 +1550,6 @@ namespace Source2Dumper.Schemas {
             ScaleMotion = 0x0,
             AddCorrectionDelta = 0x1
         }
-        // Alignment: 4
-        // Member count: 2
-        public enum MoodType_t : uint {
-            eMoodType_Head = 0x0,
-            eMoodType_Body = 0x1
-        }
         // Parent: None
         // Field count: 0
         public static class CPulse_ResumePoint {
@@ -1675,6 +1670,9 @@ namespace Source2Dumper.Schemas {
         //
         // Metadata:
         // MGetKV3ClassDefaults
+        // ANIMATION_SNAPSHOT_CLIENT_SIMULATION
+        // ANIMATION_SNAPSHOT_CLIENT_PREDICTION
+        // ANIMATION_SNAPSHOT_CLIENT_INTERPOLATION
         public static class AnimationDecodeDebugDumpElement_t {
             public const nint m_nEntityIndex = 0x0; // int32
             public const nint m_modelName = 0x8; // CUtlString
@@ -1827,6 +1825,20 @@ namespace Source2Dumper.Schemas {
             public const nint m_b2D_TRI = 0x5; // bool
         }
         // Parent: None
+        // Field count: 7
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        public static class CDirectionalBlendInstanceData {
+            public const nint m_dampedValue = 0x0; // float32
+            public const nint m_flCycle = 0x14; // float32
+            public const nint m_flPrevCycle = 0x18; // float32
+            public const nint m_flPlaybackRate = 0x1C; // CAnimNetVar<float32>
+            public const nint m_flCycleZeroTime = 0x28; // CAnimNetVar<float32>
+            public const nint m_resetCycleValue = 0x34; // CAnimNetVar<float32>
+            public const nint m_resetCount = 0x40; // CAnimNetVar<float32>
+        }
+        // Parent: None
         // Field count: 2
         //
         // Metadata:
@@ -1921,6 +1933,12 @@ namespace Source2Dumper.Schemas {
         // MGetKV3ClassDefaults
         // MGetKV3ClassDefaults
         // MGetKV3ClassDefaults
+        // ANIMATION_SNAPSHOT_CLIENT_SIMULATION
+        // ANIMATION_SNAPSHOT_CLIENT_PREDICTION
+        // ANIMATION_SNAPSHOT_CLIENT_INTERPOLATION
+        // ANIMATION_SNAPSHOT_CLIENT_RENDER
+        // ANIMATION_SNAPSHOT_FINAL_COMPOSITE
+        // ANIMATION_SNAPSHOT_MAX
         public static class AnimationSnapshotBase_t {
             public const nint m_flRealTime = 0x0; // float32
             public const nint m_rootToWorld = 0x10; // matrix3x4a_t
@@ -2058,32 +2076,6 @@ namespace Source2Dumper.Schemas {
         public static class CBoneConstraintPoseSpaceMorph__Input_t {
             public const nint m_inputValue = 0x0; // Vector
             public const nint m_outputWeightList = 0x10; // CUtlVector<float32>
-        }
-        // Parent: None
-        // Field count: 12
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        // MPropertyArrayElementNameKey
-        // MPropertyDescription
-        // MPropertyDescription
-        // MPropertyDescription
-        // MPropertyDescription
-        // MPropertyDescription
-        // MPropertyDescription
-        public static class MoodAnimationLayer_t {
-            public const nint m_sName = 0x0; // CUtlString
-            public const nint m_bActiveListening = 0x8; // bool
-            public const nint m_bActiveTalking = 0x9; // bool
-            public const nint m_layerAnimations = 0x10; // CUtlVector<MoodAnimation_t>
-            public const nint m_flIntensity = 0x28; // CRangeFloat
-            public const nint m_flDurationScale = 0x30; // CRangeFloat
-            public const nint m_bScaleWithInts = 0x38; // bool
-            public const nint m_flNextStart = 0x3C; // CRangeFloat
-            public const nint m_flStartOffset = 0x44; // CRangeFloat
-            public const nint m_flEndOffset = 0x4C; // CRangeFloat
-            public const nint m_flFadeIn = 0x54; // float32
-            public const nint m_flFadeOut = 0x58; // float32
         }
         // Parent: None
         // Field count: 0
@@ -2303,15 +2295,6 @@ namespace Source2Dumper.Schemas {
         //
         // Metadata:
         // MGetKV3ClassDefaults
-        public static class CCycleClipInstanceData {
-            public const nint m_flCycle = 0x0; // CAnimNetVar<float32>
-            public const nint m_flPrevCycle = 0xC; // CAnimNetVar<float32>
-        }
-        // Parent: None
-        // Field count: 2
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
         public static class CPoseHandle {
             public const nint m_nIndex = 0x0; // uint16
             public const nint m_eType = 0x2; // PoseType_t
@@ -2367,6 +2350,8 @@ namespace Source2Dumper.Schemas {
         // Metadata:
         // MGetKV3ClassDefaults
         // MGetKV3ClassDefaults
+        // ANIMATION_SNAPSHOT_CLIENT_SIMULATION
+        // ANIMATION_SNAPSHOT_CLIENT_PREDICTION
         public static class AnimationDecodeDebugDump_t {
             public const nint m_processingType = 0x0; // AnimationProcessingType_t
             public const nint m_elems = 0x8; // CUtlVector<AnimationDecodeDebugDumpElement_t>

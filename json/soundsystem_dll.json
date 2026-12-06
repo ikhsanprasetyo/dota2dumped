@@ -83,58 +83,6 @@
         ],
         "parent": null
       },
-      "CSndBeatPattern": {
-        "fields": {
-          "m_bLooping": 36,
-          "m_flLength": 32,
-          "m_flPlayBeatMult": 44,
-          "m_flSyncBeatMult": 156,
-          "m_flSyncPriority": 12,
-          "m_name": 0,
-          "m_playEventType": 40,
-          "m_playKeyType": 48,
-          "m_syncEventType": 152,
-          "m_syncStartType": 16,
-          "m_syncType": 20,
-          "m_timeSignature": 24,
-          "m_vecPatternFloats": 80,
-          "m_vecPatternKeys": 56,
-          "m_vecPatternMidi": 128,
-          "m_vecPatternSndEvts": 104,
-          "m_vecSyncPatternKeys": 160
-        },
-        "metadata": [
-          {
-            "name": "MPropertyArrayElementNameKey",
-            "type": "Unknown"
-          },
-          {
-            "name": "MVDataOutlinerNameExpr",
-            "type": "Unknown"
-          },
-          {
-            "name": "MGetKV3ClassDefaults",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertySuppressExpr",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertyFriendlyName",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertySuppressExpr",
-            "type": "Unknown"
-          },
-          {
-            "name": "MPropertyStartGroup",
-            "type": "Unknown"
-          }
-        ],
-        "parent": null
-      },
       "CSndBeatTrack": {
         "fields": {
           "m_bSyncToVoice": 40,
@@ -217,11 +165,15 @@
             "type": "Unknown"
           },
           {
-            "name": "MPropertyStartGroup",
+            "name": "MPropertySuppressExpr",
             "type": "Unknown"
           },
           {
-            "name": "MPropertySuppressExpr",
+            "name": "MPropertyAttributeEditor",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyStartGroup",
             "type": "Unknown"
           }
         ],
@@ -242,18 +194,6 @@
           "m_nOffset": 0
         },
         "metadata": [],
-        "parent": null
-      },
-      "CVMixParameterFloat": {
-        "fields": {
-          "m_offset": 0
-        },
-        "metadata": [
-          {
-            "name": "MGetKV3ClassDefaults",
-            "type": "Unknown"
-          }
-        ],
         "parent": null
       },
       "CVsndTriggerSlot": {
@@ -327,12 +267,110 @@
         "metadata": [],
         "parent": null
       },
+      "SndBeatEventKeys_t": {
+        "fields": {
+          "m_flKey": 8
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MVDataNodeType",
+            "type": "Unknown"
+          },
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyFriendlyName",
+            "type": "Unknown"
+          },
+          {
+            "name": "MPropertyFriendlyName",
+            "type": "Unknown"
+          },
+          {
+            "name": "SndSeqMidiStatusNoteOff",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
       "SndBeatTimeSignature_t": {
         "fields": {
           "nDenominator": 1,
           "nNumerator": 0
         },
         "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "VMixDelayDesc_t": {
+        "fields": {
+          "m_bEnableFilter": 16,
+          "m_feedbackFilter": 0,
+          "m_flDelay": 20,
+          "m_flDelayGain": 28,
+          "m_flDirectGain": 24,
+          "m_flFeedbackGain": 32,
+          "m_flWidth": 36
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "VMixEQ8Desc_t": {
+        "fields": {
+          "m_stages": 0
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "VMixPitchShiftDesc_t": {
+        "fields": {
+          "m_flPitchShift": 4,
+          "m_nGrainSampleCount": 0,
+          "m_nProcType": 12,
+          "m_nQuality": 8
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
+      "VMixUtilityDesc_t": {
+        "fields": {
+          "m_bBassMono": 16,
+          "m_flBassFreq": 20,
+          "m_flInputPan": 4,
+          "m_flOutputBalance": 8,
+          "m_fldbOutputGain": 12,
+          "m_nOp": 0
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
           {
             "name": "MGetKV3ClassDefaults",
             "type": "Unknown"
@@ -584,11 +622,12 @@
         },
         "type": "uint32"
       },
-      "VMixCompressorType_t": {
+      "VMixCompressorMode_t": {
         "alignment": 1,
         "members": {
-          "MixBus": 0,
-          "Smooth": 1
+          "SmoothDual": 2,
+          "SmoothSingle": 1,
+          "Standard": 0
         },
         "type": "uint8"
       },

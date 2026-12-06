@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 export const Schemas = {
     soundsystem_dll: {
@@ -82,10 +82,6 @@ export const Schemas = {
             LFO_SHAPE_TRI: 0x2,
             LFO_SHAPE_SAW: 0x3,
             LFO_SHAPE_NOISE: 0x4,
-        },
-        VMixCompressorType_t: {
-            MixBus: 0x0,
-            Smooth: 0x1,
         },
         VMixOffsetType_t: {
             VO_CHAR: 0x0,
@@ -263,6 +259,11 @@ export const Schemas = {
             MP3: 0x2,
             ADPCM: 0x3,
         },
+        VMixCompressorMode_t: {
+            Standard: 0x0,
+            SmoothSingle: 0x1,
+            SmoothDual: 0x2,
+        },
         VMixFilterSlope_t: {
             FILTER_SLOPE_1POLE_6dB: 0x0,
             FILTER_SLOPE_1POLE_12dB: 0x1,
@@ -351,8 +352,23 @@ export const Schemas = {
             m_flListenerReverbModifierWhenSourceReverbIsActive: 0x18, // float32
             m_flTailVolume: 0x1C, // float32
         },
-        CVMixParameterFloat: {
-            m_offset: 0x0, // CVMixDataOffset
+        VMixDelayDesc_t: {
+            m_feedbackFilter: 0x0, // VMixFilterDesc_t
+            m_bEnableFilter: 0x10, // bool
+            m_flDelay: 0x14, // float32
+            m_flDirectGain: 0x18, // float32
+            m_flDelayGain: 0x1C, // float32
+            m_flFeedbackGain: 0x20, // float32
+            m_flWidth: 0x24, // float32
+        },
+        VMixEQ8Desc_t: {
+            m_stages: 0x0, // VMixEQFilterDesc_t[8]
+        },
+        VMixPitchShiftDesc_t: {
+            m_nGrainSampleCount: 0x0, // int32
+            m_flPitchShift: 0x4, // float32
+            m_nQuality: 0x8, // int32
+            m_nProcType: 0xC, // int32
         },
         CSndBeatTrack: {
             m_name: 0x0, // CUtlString
@@ -383,24 +399,16 @@ export const Schemas = {
             nNumSamples: 0x2, // uint8
             pSamples: 0x4, // uint32[4]
         },
-        CSndBeatPattern: {
-            m_name: 0x0, // CUtlString
-            m_flSyncPriority: 0xC, // float32
-            m_syncStartType: 0x10, // SndBeatSyncStartType_t
-            m_syncType: 0x14, // SndBeatSyncType_t
-            m_timeSignature: 0x18, // SndBeatTimeSignature_t
-            m_flLength: 0x20, // float32
-            m_bLooping: 0x24, // bool
-            m_playEventType: 0x28, // SndBeatEventType_t
-            m_flPlayBeatMult: 0x2C, // float32
-            m_playKeyType: 0x30, // SndBeatKeyType_t
-            m_vecPatternKeys: 0x38, // CUtlVector<SndBeatEventKeys_t>
-            m_vecPatternFloats: 0x50, // CUtlVector<SndBeatEventKeyedFloats_t>
-            m_vecPatternSndEvts: 0x68, // CUtlVector<SndBeatEventKeyedSndEvts_t>
-            m_vecPatternMidi: 0x80, // CUtlVector<SndBeatEventKeyedMidiNotes_t>
-            m_syncEventType: 0x98, // SndBeatEventType_t
-            m_flSyncBeatMult: 0x9C, // float32
-            m_vecSyncPatternKeys: 0xA0, // CUtlVector<SndBeatEventKeys_t>
+        VMixUtilityDesc_t: {
+            m_nOp: 0x0, // VMixChannelOperation_t
+            m_flInputPan: 0x4, // float32
+            m_flOutputBalance: 0x8, // float32
+            m_fldbOutputGain: 0xC, // float32
+            m_bBassMono: 0x10, // bool
+            m_flBassFreq: 0x14, // float32
+        },
+        SndBeatEventKeys_t: {
+            m_flKey: 0x8, // float32
         },
         ISndSeqInstruments: {
         },

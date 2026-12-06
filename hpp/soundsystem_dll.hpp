@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 #pragma once
 
@@ -9,7 +9,7 @@
 namespace source2_dumper {
     namespace schemas {
         // Module: soundsystem.dll
-        // Class count: 15
+        // Class count: 18
         // Enum count: 36
         namespace soundsystem_dll {
             // Alignment: 1
@@ -107,12 +107,6 @@ namespace source2_dumper {
                 LFO_SHAPE_TRI = 0x2,
                 LFO_SHAPE_SAW = 0x3,
                 LFO_SHAPE_NOISE = 0x4
-            };
-            // Alignment: 1
-            // Member count: 2
-            enum class VMixCompressorType_t : uint8_t {
-                MixBus = 0x0,
-                Smooth = 0x1
             };
             // Alignment: 4
             // Member count: 13
@@ -333,6 +327,13 @@ namespace source2_dumper {
                 ADPCM = 0x3
             };
             // Alignment: 1
+            // Member count: 3
+            enum class VMixCompressorMode_t : uint8_t {
+                Standard = 0x0,
+                SmoothSingle = 0x1,
+                SmoothDual = 0x2
+            };
+            // Alignment: 1
             // Member count: 9
             enum class VMixFilterSlope_t : uint8_t {
                 FILTER_SLOPE_1POLE_6dB = 0x0,
@@ -445,8 +446,9 @@ namespace source2_dumper {
             // MPropertyReadonlyExpr
             // MPropertySuppressExpr
             // MPropertyStartGroup
-            // MPropertyStartGroup
             // MPropertySuppressExpr
+            // MPropertyAttributeEditor
+            // MPropertyStartGroup
             namespace CSosSoundEventGroupSchema {
                 constexpr std::ptrdiff_t m_nGroupType = 0x8; // SosGroupType_t
                 constexpr std::ptrdiff_t m_bBlocksEvents = 0xC; // bool
@@ -487,12 +489,37 @@ namespace source2_dumper {
                 constexpr std::ptrdiff_t m_flTailVolume = 0x1C; // float32
             }
             // Parent: None
+            // Field count: 7
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            namespace VMixDelayDesc_t {
+                constexpr std::ptrdiff_t m_feedbackFilter = 0x0; // VMixFilterDesc_t
+                constexpr std::ptrdiff_t m_bEnableFilter = 0x10; // bool
+                constexpr std::ptrdiff_t m_flDelay = 0x14; // float32
+                constexpr std::ptrdiff_t m_flDirectGain = 0x18; // float32
+                constexpr std::ptrdiff_t m_flDelayGain = 0x1C; // float32
+                constexpr std::ptrdiff_t m_flFeedbackGain = 0x20; // float32
+                constexpr std::ptrdiff_t m_flWidth = 0x24; // float32
+            }
+            // Parent: None
             // Field count: 1
             //
             // Metadata:
             // MGetKV3ClassDefaults
-            namespace CVMixParameterFloat {
-                constexpr std::ptrdiff_t m_offset = 0x0; // CVMixDataOffset
+            namespace VMixEQ8Desc_t {
+                constexpr std::ptrdiff_t m_stages = 0x0; // VMixEQFilterDesc_t[8]
+            }
+            // Parent: None
+            // Field count: 4
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            namespace VMixPitchShiftDesc_t {
+                constexpr std::ptrdiff_t m_nGrainSampleCount = 0x0; // int32
+                constexpr std::ptrdiff_t m_flPitchShift = 0x4; // float32
+                constexpr std::ptrdiff_t m_nQuality = 0x8; // int32
+                constexpr std::ptrdiff_t m_nProcType = 0xC; // int32
             }
             // Parent: None
             // Field count: 5
@@ -551,34 +578,31 @@ namespace source2_dumper {
                 constexpr std::ptrdiff_t pSamples = 0x4; // uint32[4]
             }
             // Parent: None
-            // Field count: 17
+            // Field count: 6
             //
             // Metadata:
-            // MPropertyArrayElementNameKey
-            // MVDataOutlinerNameExpr
             // MGetKV3ClassDefaults
-            // MPropertySuppressExpr
+            // MGetKV3ClassDefaults
+            namespace VMixUtilityDesc_t {
+                constexpr std::ptrdiff_t m_nOp = 0x0; // VMixChannelOperation_t
+                constexpr std::ptrdiff_t m_flInputPan = 0x4; // float32
+                constexpr std::ptrdiff_t m_flOutputBalance = 0x8; // float32
+                constexpr std::ptrdiff_t m_fldbOutputGain = 0xC; // float32
+                constexpr std::ptrdiff_t m_bBassMono = 0x10; // bool
+                constexpr std::ptrdiff_t m_flBassFreq = 0x14; // float32
+            }
+            // Parent: None
+            // Field count: 1
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            // MVDataNodeType
+            // MGetKV3ClassDefaults
             // MPropertyFriendlyName
-            // MPropertySuppressExpr
-            // MPropertyStartGroup
-            namespace CSndBeatPattern {
-                constexpr std::ptrdiff_t m_name = 0x0; // CUtlString
-                constexpr std::ptrdiff_t m_flSyncPriority = 0xC; // float32
-                constexpr std::ptrdiff_t m_syncStartType = 0x10; // SndBeatSyncStartType_t
-                constexpr std::ptrdiff_t m_syncType = 0x14; // SndBeatSyncType_t
-                constexpr std::ptrdiff_t m_timeSignature = 0x18; // SndBeatTimeSignature_t
-                constexpr std::ptrdiff_t m_flLength = 0x20; // float32
-                constexpr std::ptrdiff_t m_bLooping = 0x24; // bool
-                constexpr std::ptrdiff_t m_playEventType = 0x28; // SndBeatEventType_t
-                constexpr std::ptrdiff_t m_flPlayBeatMult = 0x2C; // float32
-                constexpr std::ptrdiff_t m_playKeyType = 0x30; // SndBeatKeyType_t
-                constexpr std::ptrdiff_t m_vecPatternKeys = 0x38; // CUtlVector<SndBeatEventKeys_t>
-                constexpr std::ptrdiff_t m_vecPatternFloats = 0x50; // CUtlVector<SndBeatEventKeyedFloats_t>
-                constexpr std::ptrdiff_t m_vecPatternSndEvts = 0x68; // CUtlVector<SndBeatEventKeyedSndEvts_t>
-                constexpr std::ptrdiff_t m_vecPatternMidi = 0x80; // CUtlVector<SndBeatEventKeyedMidiNotes_t>
-                constexpr std::ptrdiff_t m_syncEventType = 0x98; // SndBeatEventType_t
-                constexpr std::ptrdiff_t m_flSyncBeatMult = 0x9C; // float32
-                constexpr std::ptrdiff_t m_vecSyncPatternKeys = 0xA0; // CUtlVector<SndBeatEventKeys_t>
+            // MPropertyFriendlyName
+            // SndSeqMidiStatusNoteOff
+            namespace SndBeatEventKeys_t {
+                constexpr std::ptrdiff_t m_flKey = 0x8; // float32
             }
             // Parent: None
             // Field count: 0

@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-01 21:59:51.932812600 +07:00
+// 2026-12-06 12:15:00.941372200 +07:00
 
 package schemas
 
@@ -32,6 +32,7 @@ const (
     Rendersystemdx11Dll_RenderBufferFlags_t_RENDER_BUFFER_USAGE_CONDITIONAL_RENDERING = 0x1000
     Rendersystemdx11Dll_RenderBufferFlags_t_RENDER_BUFFER_IMMOVABLE_ALLOCATION = 0x2000
     Rendersystemdx11Dll_RenderBufferFlags_t_RENDER_BUFFER_DYNAMIC_ZERO_COPY = 0x4000
+    Rendersystemdx11Dll_RenderBufferFlags_t_RENDER_BUFFER_SPARSE_RESIDENCY = 0x8000
     Rendersystemdx11Dll_RsCullMode_t_RS_CULL_NONE = 0x0
     Rendersystemdx11Dll_RsCullMode_t_RS_CULL_BACK = 0x1
     Rendersystemdx11Dll_RsCullMode_t_RS_CULL_FRONT = 0x2
