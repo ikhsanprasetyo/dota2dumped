@@ -1,15 +1,15 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-06 12:15:00.941372200 +07:00
+// 2026-12-07 23:58:31.972661800 +07:00
 
 export const Offsets = {
     client_dll: {
-        dwEntityList: 0x7175F30,
-        dwGameEntitySystem: 0x7175F30,
+        dwEntityList: 0x7176FB0,
+        dwGameEntitySystem: 0x7176FB0,
         dwGameEntitySystem_highestEntityIndex: 0x20C0,
-        dwGlobalVars: 0x659A4C0,
-        dwLocalPlayerPawn: 0x6DDDDF8,
-        dwPrediction: 0x6DDDD10,
-        dwViewRender: 0x6DE4738,
+        dwGlobalVars: 0x659B540,
+        dwLocalPlayerPawn: 0x6DDEE78,
+        dwPrediction: 0x6DDED90,
+        dwViewRender: 0x6DE57B8,
     },
     engine2_dll: {
         dwBuildNumber: 0x62287C,

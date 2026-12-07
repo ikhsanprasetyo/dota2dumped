@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-06 12:15:00.941372200 +07:00
+// 2026-12-07 23:58:31.972661800 +07:00
 
 package schemas
 
@@ -6160,10 +6160,11 @@ const (
     ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_radius = 0x1B18 // float32
     ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_jump_count = 0x1B1C // int32
     ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_jump_delay = 0x1B20 // float32
-    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_int_damage_multiplier = 0x1B24 // float32
-    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_flArcDamage = 0x1B28 // float32
-    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_iCurJumpCount = 0x1B2C // int32
-    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_vCurTargetLoc = 0x1B30 // VectorWS
+    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_base_damage = 0x1B24 // float32
+    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_int_damage_pct = 0x1B28 // float32
+    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_flArcDamage = 0x1B2C // float32
+    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_iCurJumpCount = 0x1B30 // int32
+    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_vCurTargetLoc = 0x1B34 // VectorWS
     ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_hHitEntities = 0x1B40 // CUtlVector<CHandle<C_BaseEntity>>
     ClientDll_C_DOTA_Unit_Hero_Oracle_m_nFXDeath = 0x1F10 // ParticleIndex_t
     ClientDll_PingConfirmationState_t_m_nInitiatingPlayerID = 0x30 // int32
@@ -16589,7 +16590,6 @@ const (
     ClientDll_C_DOTA_Ability_Tinker_MarchOfTheMachines_damage = 0x6AC // int32
     ClientDll_C_DOTA_Ability_Tinker_MarchOfTheMachines_heal_duration = 0x6B0 // int32
     ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind_duration = 0x1B18 // float32
-    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind_max_stacks = 0x1B1C // int32
     ClientDll_CDOTA_Modifier_Magnifying_Monocle_bonus_attack_range = 0x1B18 // float32
     ClientDll_CDOTA_Modifier_Magnifying_Monocle_bonus_cast_range = 0x1B1C // float32
     ClientDll_CDOTA_Modifier_Magnifying_Monocle_damage_threshold = 0x1B20 // float32

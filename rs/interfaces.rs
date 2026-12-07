@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-06 12:15:00.941372200 +07:00
+// 2026-12-07 23:58:31.972661800 +07:00
 
 #![allow(non_upper_case_globals, unused)]
 
@@ -12,14 +12,14 @@ pub mod source2_dumper {
         }
         // Module: client.dll
         pub mod client_dll {
-            pub const ClientToolsInfo_001: usize = 0x659E870;
-            pub const DOTA_CLIENT_GCCLIENT: usize = 0x6F94CE0;
-            pub const PanoramaUIClient001: usize = 0x6626A30;
-            pub const PlayButtonService001: usize = 0x6608CA0;
-            pub const Source2Client002: usize = 0x6DD87B0;
-            pub const Source2ClientConfig001: usize = 0x6D6E720;
-            pub const Source2ClientPrediction001: usize = 0x6DDDD10;
-            pub const Source2ClientUI001: usize = 0x65BD660;
+            pub const ClientToolsInfo_001: usize = 0x659F8F0;
+            pub const DOTA_CLIENT_GCCLIENT: usize = 0x6F95D60;
+            pub const PanoramaUIClient001: usize = 0x6627AB0;
+            pub const PlayButtonService001: usize = 0x6609D20;
+            pub const Source2Client002: usize = 0x6DD9830;
+            pub const Source2ClientConfig001: usize = 0x6D6F7C0;
+            pub const Source2ClientPrediction001: usize = 0x6DDED90;
+            pub const Source2ClientUI001: usize = 0x65BE6E0;
         }
         // Module: engine2.dll
         pub mod engine2_dll {
@@ -153,14 +153,14 @@ pub mod source2_dumper {
         }
         // Module: server.dll
         pub mod server_dll {
-            pub const EntitySubclassUtilsV001: usize = 0x55E9050;
-            pub const NavGameTest001: usize = 0x58A6B30;
-            pub const ServerToolsInfo_001: usize = 0x5835CE8;
-            pub const Source2GameClients001: usize = 0x5834810;
-            pub const Source2GameDirector001: usize = 0x6033AF0;
-            pub const Source2GameEntities001: usize = 0x5835490;
-            pub const Source2Server001: usize = 0x58352E0;
-            pub const Source2ServerConfig001: usize = 0x5F053A8;
+            pub const EntitySubclassUtilsV001: usize = 0x55EC050;
+            pub const NavGameTest001: usize = 0x58A9BB0;
+            pub const ServerToolsInfo_001: usize = 0x5838D68;
+            pub const Source2GameClients001: usize = 0x5837890;
+            pub const Source2GameDirector001: usize = 0x6036B70;
+            pub const Source2GameEntities001: usize = 0x5838510;
+            pub const Source2Server001: usize = 0x5838360;
+            pub const Source2ServerConfig001: usize = 0x5F08448;
         }
         // Module: soundsystem.dll
         pub mod soundsystem_dll {

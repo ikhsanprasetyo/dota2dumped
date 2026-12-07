@@ -1,10 +1,10 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-06 12:15:00.941372200 +07:00
+// 2026-12-07 23:58:31.972661800 +07:00
 
 namespace Source2Dumper.Schemas {
     // Module: server.dll
-    // Class count: 8992
-    // Enum count: 464
+    // Class count: 8993
+    // Enum count: 465
     public static class ServerDll {
         // Alignment: 4
         // Member count: 4
@@ -20534,6 +20534,10 @@ namespace Source2Dumper.Schemas {
         public static class CDOTA_Item_Recipe_Pirate_Hat {
         }
         // Parent: None
+        // Field count: 0
+        public static class CDOTA_Modifier_Item_Necronomicon_Summon_Scale {
+        }
+        // Parent: None
         // Field count: 2
         public static class CDOTA_Modifier_Item_Headdress {
             public const nint health_regen = 0x1B18; // float32
@@ -27098,15 +27102,16 @@ namespace Source2Dumper.Schemas {
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash_Invulnerability {
         }
         // Parent: None
-        // Field count: 8
+        // Field count: 9
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc {
             public const nint radius = 0x1B18; // float32
             public const nint jump_count = 0x1B1C; // int32
             public const nint jump_delay = 0x1B20; // float32
-            public const nint int_damage_multiplier = 0x1B24; // float32
-            public const nint m_flArcDamage = 0x1B28; // float32
-            public const nint m_iCurJumpCount = 0x1B2C; // int32
-            public const nint m_vCurTargetLoc = 0x1B30; // VectorWS
+            public const nint base_damage = 0x1B24; // float32
+            public const nint int_damage_pct = 0x1B28; // float32
+            public const nint m_flArcDamage = 0x1B2C; // float32
+            public const nint m_iCurJumpCount = 0x1B30; // int32
+            public const nint m_vCurTargetLoc = 0x1B34; // VectorWS
             public const nint m_hHitEntities = 0x1B40; // CUtlVector<CHandle<CBaseEntity>>
         }
         // Parent: None
@@ -61776,10 +61781,9 @@ namespace Source2Dumper.Schemas {
         public static class CDOTA_Ability_Invoker_SunStrike_DC {
         }
         // Parent: None
-        // Field count: 2
+        // Field count: 1
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind {
             public const nint duration = 0x1B20; // float32
-            public const nint max_stacks = 0x1B24; // int32
         }
         // Parent: CBaseTrigger
         // Field count: 14
@@ -67459,6 +67463,16 @@ namespace Source2Dumper.Schemas {
             public const nint m_flInterval = 0xC; // float32
         }
         // Parent: None
+        // Field count: 3
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        public static class DarkCarnivalRewardSplit_t {
+            public const nint m_nEndOfRoundPct = 0x0; // int32
+            public const nint m_nKillsPct = 0x4; // int32
+            public const nint m_nStarsPct = 0x8; // int32
+        }
+        // Parent: None
         // Field count: 2
         public static class CFailableAchievement {
             public const nint m_bActivated = 0xC0; // bool
@@ -67567,19 +67581,6 @@ namespace Source2Dumper.Schemas {
             public const nint m_bStatusEffect = 0x9; // bool
             public const nint m_bHeroEffect = 0xA; // bool
             public const nint m_bOverheadEffectOffset = 0xB; // bool
-        }
-        // Parent: None
-        // Field count: 6
-        //
-        // Metadata:
-        // MGetKV3ClassDefaults
-        public static class CDOTADarkCarnivalMapPieceDoorway {
-            public const nint m_nX = 0x0; // int32
-            public const nint m_nY = 0x4; // int32
-            public const nint m_nWidth = 0x8; // int32
-            public const nint m_nHeight = 0xC; // int32
-            public const nint m_bAllowEntrance = 0x10; // bool
-            public const nint m_bAllowExit = 0x11; // bool
         }
         // Parent: None
         // Field count: 2

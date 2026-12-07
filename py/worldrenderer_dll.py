@@ -1,5 +1,5 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-12-06 12:15:00.941372200 +07:00
+# 2026-12-07 23:58:31.972661800 +07:00
 
 class Schemas:
     # Module: worldrenderer.dll

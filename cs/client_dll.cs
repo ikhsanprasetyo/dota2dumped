@@ -1,10 +1,10 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-06 12:15:00.941372200 +07:00
+// 2026-12-07 23:58:31.972661800 +07:00
 
 namespace Source2Dumper.Schemas {
     // Module: client.dll
-    // Class count: 8673
-    // Enum count: 122
+    // Class count: 8674
+    // Enum count: 118
     public static class ClientDll {
         // Alignment: 4
         // Member count: 5
@@ -11287,6 +11287,10 @@ namespace Source2Dumper.Schemas {
             public const nint m_hBountyTarget = 0x1B18; // CHandle<C_BaseEntity>
         }
         // Parent: None
+        // Field count: 0
+        public static class CDOTA_Modifier_Item_Necronomicon_Summon_Scale {
+        }
+        // Parent: None
         // Field count: 2
         public static class CDOTA_Modifier_Item_Headdress {
             public const nint health_regen = 0x1B18; // float32
@@ -17225,15 +17229,16 @@ namespace Source2Dumper.Schemas {
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash_Invulnerability {
         }
         // Parent: None
-        // Field count: 8
+        // Field count: 9
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc {
             public const nint radius = 0x1B18; // float32
             public const nint jump_count = 0x1B1C; // int32
             public const nint jump_delay = 0x1B20; // float32
-            public const nint int_damage_multiplier = 0x1B24; // float32
-            public const nint m_flArcDamage = 0x1B28; // float32
-            public const nint m_iCurJumpCount = 0x1B2C; // int32
-            public const nint m_vCurTargetLoc = 0x1B30; // VectorWS
+            public const nint base_damage = 0x1B24; // float32
+            public const nint int_damage_pct = 0x1B28; // float32
+            public const nint m_flArcDamage = 0x1B2C; // float32
+            public const nint m_iCurJumpCount = 0x1B30; // int32
+            public const nint m_vCurTargetLoc = 0x1B34; // VectorWS
             public const nint m_hHitEntities = 0x1B40; // CUtlVector<CHandle<C_BaseEntity>>
         }
         // Parent: None
@@ -48538,10 +48543,9 @@ namespace Source2Dumper.Schemas {
         public static class CDOTA_Item_DarkCarnival_Relic_PocketMirror {
         }
         // Parent: None
-        // Field count: 2
+        // Field count: 1
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind {
             public const nint duration = 0x1B18; // float32
-            public const nint max_stacks = 0x1B1C; // int32
         }
         // Parent: None
         // Field count: 0

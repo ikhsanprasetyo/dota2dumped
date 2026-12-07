@@ -1,5 +1,5 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-12-06 12:15:00.941372200 +07:00
+# 2026-12-07 23:58:31.972661800 +07:00
 
 class Interfaces:
     # Module: animationsystem.dll
@@ -8,14 +8,14 @@ class Interfaces:
         AnimationSystem_001 = 0x843FC8
     # Module: client.dll
     class ClientDll:
-        ClientToolsInfo_001 = 0x659E870
-        DOTA_CLIENT_GCCLIENT = 0x6F94CE0
-        PanoramaUIClient001 = 0x6626A30
-        PlayButtonService001 = 0x6608CA0
-        Source2Client002 = 0x6DD87B0
-        Source2ClientConfig001 = 0x6D6E720
-        Source2ClientPrediction001 = 0x6DDDD10
-        Source2ClientUI001 = 0x65BD660
+        ClientToolsInfo_001 = 0x659F8F0
+        DOTA_CLIENT_GCCLIENT = 0x6F95D60
+        PanoramaUIClient001 = 0x6627AB0
+        PlayButtonService001 = 0x6609D20
+        Source2Client002 = 0x6DD9830
+        Source2ClientConfig001 = 0x6D6F7C0
+        Source2ClientPrediction001 = 0x6DDED90
+        Source2ClientUI001 = 0x65BE6E0
     # Module: engine2.dll
     class Engine2Dll:
         BenchmarkService001 = 0x6285A0
@@ -129,14 +129,14 @@ class Interfaces:
         SchemaSystem_001 = 0x6A920
     # Module: server.dll
     class ServerDll:
-        EntitySubclassUtilsV001 = 0x55E9050
-        NavGameTest001 = 0x58A6B30
-        ServerToolsInfo_001 = 0x5835CE8
-        Source2GameClients001 = 0x5834810
-        Source2GameDirector001 = 0x6033AF0
-        Source2GameEntities001 = 0x5835490
-        Source2Server001 = 0x58352E0
-        Source2ServerConfig001 = 0x5F053A8
+        EntitySubclassUtilsV001 = 0x55EC050
+        NavGameTest001 = 0x58A9BB0
+        ServerToolsInfo_001 = 0x5838D68
+        Source2GameClients001 = 0x5837890
+        Source2GameDirector001 = 0x6036B70
+        Source2GameEntities001 = 0x5838510
+        Source2Server001 = 0x5838360
+        Source2ServerConfig001 = 0x5F08448
     # Module: soundsystem.dll
     class SoundsystemDll:
         SoundBugBugService001_Client = 0x5484D0

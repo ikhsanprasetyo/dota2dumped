@@ -22151,13 +22151,14 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc": {
         "fields": {
-          "int_damage_multiplier": 6948,
+          "base_damage": 6948,
+          "int_damage_pct": 6952,
           "jump_count": 6940,
           "jump_delay": 6944,
-          "m_flArcDamage": 6952,
+          "m_flArcDamage": 6956,
           "m_hHitEntities": 6976,
-          "m_iCurJumpCount": 6956,
-          "m_vCurTargetLoc": 6960,
+          "m_iCurJumpCount": 6960,
+          "m_vCurTargetLoc": 6964,
           "radius": 6936
         },
         "metadata": [],
@@ -23130,8 +23131,7 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind": {
         "fields": {
-          "duration": 6936,
-          "max_stacks": 6940
+          "duration": 6936
         },
         "metadata": [],
         "parent": null
@@ -25179,6 +25179,11 @@
         "fields": {
           "aura_mana_regen": 6936
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_Necronomicon_Summon_Scale": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -66795,16 +66800,6 @@
           "k_eVisualNovelDialogueLineType_Video": 5
         },
         "type": "uint32"
-      },
-      "__UA9_": {
-        "alignment": 0,
-        "members": {},
-        "type": "unknown"
-      },
-      "____9_": {
-        "alignment": 0,
-        "members": {},
-        "type": "unknown"
       }
     }
   }

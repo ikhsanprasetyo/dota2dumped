@@ -1,5 +1,5 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-12-06 12:15:00.941372200 +07:00
+# 2026-12-07 23:58:31.972661800 +07:00
 
 class Schemas:
     # Module: client.dll
@@ -1600,14 +1600,6 @@ class Schemas:
             DOTA_CUSTOM_UI_TYPE_END_SCREEN = 0x7
             DOTA_CUSTOM_UI_TYPE_COUNT = 0x8
             DOTA_CUSTOM_UI_TYPE_INVALID = 0xFFFFFFFFFFFFFFFF
-        class ____9_:
-            pass
-        class __UA9_:
-            pass
-        class __UA9_:
-            pass
-        class ____9_:
-            pass
         class CDOTA_Unit_DarkCarnival_CosmicJelly:
             m_hAcidPool = 0x1B80 # CHandle<C_DOTA_BaseNPC>
         class C_DOTA_BaseNPC_Shop:
@@ -6945,6 +6937,8 @@ class Schemas:
             pass
         class CDOTA_Modifier_Item_RedLedger_Bounty:
             m_hBountyTarget = 0x1B18 # CHandle<C_BaseEntity>
+        class CDOTA_Modifier_Item_Necronomicon_Summon_Scale:
+            pass
         class CDOTA_Modifier_Item_Headdress:
             health_regen = 0x1B18 # float32
             aura_radius = 0x1B1C # float32
@@ -10332,10 +10326,11 @@ class Schemas:
             radius = 0x1B18 # float32
             jump_count = 0x1B1C # int32
             jump_delay = 0x1B20 # float32
-            int_damage_multiplier = 0x1B24 # float32
-            m_flArcDamage = 0x1B28 # float32
-            m_iCurJumpCount = 0x1B2C # int32
-            m_vCurTargetLoc = 0x1B30 # VectorWS
+            base_damage = 0x1B24 # float32
+            int_damage_pct = 0x1B28 # float32
+            m_flArcDamage = 0x1B2C # float32
+            m_iCurJumpCount = 0x1B30 # int32
+            m_vCurTargetLoc = 0x1B34 # VectorWS
             m_hHitEntities = 0x1B40 # CUtlVector<CHandle<C_BaseEntity>>
         class C_SoundOpvarSetPrecipitationOBBEntity:
             pass
@@ -28637,7 +28632,6 @@ class Schemas:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind:
             duration = 0x1B18 # float32
-            max_stacks = 0x1B1C # int32
         class CDOTA_Ability_DarkCarnival_Relic_SideGunner:
             pass
         class C_DOTA_Ability_Creep_Irresolute:

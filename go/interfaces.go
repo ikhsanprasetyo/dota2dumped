@@ -1,19 +1,19 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-06 12:15:00.941372200 +07:00
+// 2026-12-07 23:58:31.972661800 +07:00
 
 package interfaces
 
 const (
     AnimationsystemDll_AnimationSystemUtils_001 = 0x84C0A8
     AnimationsystemDll_AnimationSystem_001 = 0x843FC8
-    ClientDll_ClientToolsInfo_001 = 0x659E870
-    ClientDll_DOTA_CLIENT_GCCLIENT = 0x6F94CE0
-    ClientDll_PanoramaUIClient001 = 0x6626A30
-    ClientDll_PlayButtonService001 = 0x6608CA0
-    ClientDll_Source2Client002 = 0x6DD87B0
-    ClientDll_Source2ClientConfig001 = 0x6D6E720
-    ClientDll_Source2ClientPrediction001 = 0x6DDDD10
-    ClientDll_Source2ClientUI001 = 0x65BD660
+    ClientDll_ClientToolsInfo_001 = 0x659F8F0
+    ClientDll_DOTA_CLIENT_GCCLIENT = 0x6F95D60
+    ClientDll_PanoramaUIClient001 = 0x6627AB0
+    ClientDll_PlayButtonService001 = 0x6609D20
+    ClientDll_Source2Client002 = 0x6DD9830
+    ClientDll_Source2ClientConfig001 = 0x6D6F7C0
+    ClientDll_Source2ClientPrediction001 = 0x6DDED90
+    ClientDll_Source2ClientUI001 = 0x65BE6E0
     Engine2Dll_BenchmarkService001 = 0x6285A0
     Engine2Dll_BugBugService001 = 0x6286A0
     Engine2Dll_BugService001 = 0x8DAC00
@@ -87,14 +87,14 @@ const (
     ScenesystemDll_SceneSystem_002 = 0xA22AB0
     ScenesystemDll_SceneUtils_001 = 0x76E300
     SchemasystemDll_SchemaSystem_001 = 0x6A920
-    ServerDll_EntitySubclassUtilsV001 = 0x55E9050
-    ServerDll_NavGameTest001 = 0x58A6B30
-    ServerDll_ServerToolsInfo_001 = 0x5835CE8
-    ServerDll_Source2GameClients001 = 0x5834810
-    ServerDll_Source2GameDirector001 = 0x6033AF0
-    ServerDll_Source2GameEntities001 = 0x5835490
-    ServerDll_Source2Server001 = 0x58352E0
-    ServerDll_Source2ServerConfig001 = 0x5F053A8
+    ServerDll_EntitySubclassUtilsV001 = 0x55EC050
+    ServerDll_NavGameTest001 = 0x58A9BB0
+    ServerDll_ServerToolsInfo_001 = 0x5838D68
+    ServerDll_Source2GameClients001 = 0x5837890
+    ServerDll_Source2GameDirector001 = 0x6036B70
+    ServerDll_Source2GameEntities001 = 0x5838510
+    ServerDll_Source2Server001 = 0x5838360
+    ServerDll_Source2ServerConfig001 = 0x5F08448
     SoundsystemDll_SoundBugBugService001_Client = 0x5484D0
     SoundsystemDll_SoundOpSystem001 = 0x5483B0
     SoundsystemDll_SoundOpSystemEdit001 = 0x5482C0

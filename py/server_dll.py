@@ -1,5 +1,5 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-12-06 12:15:00.941372200 +07:00
+# 2026-12-07 23:58:31.972661800 +07:00
 
 class Schemas:
     # Module: server.dll
@@ -8542,6 +8542,8 @@ class Schemas:
             MOVETYPE_OBSERVER = 0x8
             MOVETYPE_CUSTOM = 0x9
             MOVETYPE_LAST = 0xA
+        class special_bonus_unique_rubick_8:
+            pe� \ = 0x0
         class CDOTA_Unit_DarkCarnival_CosmicJelly:
             m_hAcidPool = 0x1BE8 # CHandle<CDOTA_BaseNPC>
         class CDOTA_Modifier_AghsFort_Arcanist_Potion:
@@ -14952,6 +14954,8 @@ class Schemas:
             m_hBountyTarget = 0x1B18 # CHandle<CBaseEntity>
         class CDOTA_Item_Recipe_Pirate_Hat:
             pass
+        class CDOTA_Modifier_Item_Necronomicon_Summon_Scale:
+            pass
         class CDOTA_Modifier_Item_Headdress:
             health_regen = 0x1B18 # float32
             aura_radius = 0x1B1C # float32
@@ -18842,10 +18846,11 @@ class Schemas:
             radius = 0x1B18 # float32
             jump_count = 0x1B1C # int32
             jump_delay = 0x1B20 # float32
-            int_damage_multiplier = 0x1B24 # float32
-            m_flArcDamage = 0x1B28 # float32
-            m_iCurJumpCount = 0x1B2C # int32
-            m_vCurTargetLoc = 0x1B30 # VectorWS
+            base_damage = 0x1B24 # float32
+            int_damage_pct = 0x1B28 # float32
+            m_flArcDamage = 0x1B2C # float32
+            m_iCurJumpCount = 0x1B30 # int32
+            m_vCurTargetLoc = 0x1B34 # VectorWS
             m_hHitEntities = 0x1B40 # CUtlVector<CHandle<CBaseEntity>>
         class CDOTA_DarkCarnival_NavBlocker:
             pass
@@ -39936,7 +39941,6 @@ class Schemas:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind:
             duration = 0x1B20 # float32
-            max_stacks = 0x1B24 # int32
         class CTriggerSndSosOpvar:
             m_hTouchingPlayers = 0xA30 # CUtlVector<CHandle<CBaseEntity>>
             m_flPosition = 0xA48 # VectorWS
@@ -43510,6 +43514,10 @@ class Schemas:
             pass
         class CStopwatch:
             m_flInterval = 0xC # float32
+        class DarkCarnivalRewardSplit_t:
+            m_nEndOfRoundPct = 0x0 # int32
+            m_nKillsPct = 0x4 # int32
+            m_nStarsPct = 0x8 # int32
         class CFailableAchievement:
             m_bActivated = 0xC0 # bool
             m_bFailed = 0xC1 # bool
@@ -43579,13 +43587,6 @@ class Schemas:
             m_bStatusEffect = 0x9 # bool
             m_bHeroEffect = 0xA # bool
             m_bOverheadEffectOffset = 0xB # bool
-        class CDOTADarkCarnivalMapPieceDoorway:
-            m_nX = 0x0 # int32
-            m_nY = 0x4 # int32
-            m_nWidth = 0x8 # int32
-            m_nHeight = 0xC # int32
-            m_bAllowEntrance = 0x10 # bool
-            m_bAllowExit = 0x11 # bool
         class sMuertaPartingShotSoulDef:
             hHeroOwner = 0x0 # CHandle<CBaseEntity>
             hSoulClone = 0x4 # CHandle<CBaseEntity>

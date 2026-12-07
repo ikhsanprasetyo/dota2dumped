@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-06 12:15:00.941372200 +07:00
+// 2026-12-07 23:58:31.972661800 +07:00
 
 package schemas
 
@@ -8078,6 +8078,7 @@ const (
     ServerDll_MoveType_t_MOVETYPE_OBSERVER = 0x8
     ServerDll_MoveType_t_MOVETYPE_CUSTOM = 0x9
     ServerDll_MoveType_t_MOVETYPE_LAST = 0xA
+    ServerDll_special_bonus_unique_rubick_8_pe� \ = 0x0
     ServerDll_CDOTA_Unit_DarkCarnival_CosmicJelly_m_hAcidPool = 0x1BE8 // CHandle<CDOTA_BaseNPC>
     ServerDll_CDOTA_Modifier_AghsFort_Arcanist_Potion_m_nCooldownReductionPct = 0x1B18 // int32
     ServerDll_CDOTA_Modifier_AghsFort_Arcanist_Potion_m_nManaCostReductionPct = 0x1B1C // int32
@@ -14337,10 +14338,11 @@ const (
     ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_radius = 0x1B18 // float32
     ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_jump_count = 0x1B1C // int32
     ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_jump_delay = 0x1B20 // float32
-    ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_int_damage_multiplier = 0x1B24 // float32
-    ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_flArcDamage = 0x1B28 // float32
-    ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_iCurJumpCount = 0x1B2C // int32
-    ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_vCurTargetLoc = 0x1B30 // VectorWS
+    ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_base_damage = 0x1B24 // float32
+    ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_int_damage_pct = 0x1B28 // float32
+    ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_flArcDamage = 0x1B2C // float32
+    ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_iCurJumpCount = 0x1B30 // int32
+    ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_vCurTargetLoc = 0x1B34 // VectorWS
     ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc_m_hHitEntities = 0x1B40 // CUtlVector<CHandle<CBaseEntity>>
     ServerDll_CDOTA_Ability_AghsFort_Dragon_Potion_bonus_movement_speed = 0x660 // int32
     ServerDll_CDOTA_Ability_AghsFort_Dragon_Potion_bonus_attack_damage = 0x664 // int32
@@ -27611,7 +27613,6 @@ const (
     ServerDll_CDOTA_DarkCarnival_Logic_HiddenDoor_m_bOpened = 0x518 // bool
     ServerDll_CBodyComponentBaseAnimatingOverlay_m_animationController = 0x4D0 // CBaseAnimatingOverlayController
     ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind_duration = 0x1B20 // float32
-    ServerDll_CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind_max_stacks = 0x1B24 // int32
     ServerDll_CTriggerSndSosOpvar_m_hTouchingPlayers = 0xA30 // CUtlVector<CHandle<CBaseEntity>>
     ServerDll_CTriggerSndSosOpvar_m_flPosition = 0xA48 // VectorWS
     ServerDll_CTriggerSndSosOpvar_m_flCenterSize = 0xA54 // float32
@@ -29951,6 +29952,9 @@ const (
     ServerDll_CGameScriptedMoveData_m_hDestEntity = 0x70 // CHandle<CBaseEntity>
     ServerDll_CResponseCriteriaSet_m_bOverrideOnAppend = 0x30 // bool
     ServerDll_CStopwatch_m_flInterval = 0xC // float32
+    ServerDll_DarkCarnivalRewardSplit_t_m_nEndOfRoundPct = 0x0 // int32
+    ServerDll_DarkCarnivalRewardSplit_t_m_nKillsPct = 0x4 // int32
+    ServerDll_DarkCarnivalRewardSplit_t_m_nStarsPct = 0x8 // int32
     ServerDll_CFailableAchievement_m_bActivated = 0xC0 // bool
     ServerDll_CFailableAchievement_m_bFailed = 0xC1 // bool
     ServerDll_sPendingTreeRemoval_nTeam = 0x0 // int32
@@ -30006,12 +30010,6 @@ const (
     ServerDll_CDOTA_BuffParticle_m_bStatusEffect = 0x9 // bool
     ServerDll_CDOTA_BuffParticle_m_bHeroEffect = 0xA // bool
     ServerDll_CDOTA_BuffParticle_m_bOverheadEffectOffset = 0xB // bool
-    ServerDll_CDOTADarkCarnivalMapPieceDoorway_m_nX = 0x0 // int32
-    ServerDll_CDOTADarkCarnivalMapPieceDoorway_m_nY = 0x4 // int32
-    ServerDll_CDOTADarkCarnivalMapPieceDoorway_m_nWidth = 0x8 // int32
-    ServerDll_CDOTADarkCarnivalMapPieceDoorway_m_nHeight = 0xC // int32
-    ServerDll_CDOTADarkCarnivalMapPieceDoorway_m_bAllowEntrance = 0x10 // bool
-    ServerDll_CDOTADarkCarnivalMapPieceDoorway_m_bAllowExit = 0x11 // bool
     ServerDll_sMuertaPartingShotSoulDef_hHeroOwner = 0x0 // CHandle<CBaseEntity>
     ServerDll_sMuertaPartingShotSoulDef_hSoulClone = 0x4 // CHandle<CBaseEntity>
     ServerDll_ResponseFollowup_followup_concept = 0x0 // char*

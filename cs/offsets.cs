@@ -1,16 +1,16 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-06 12:15:00.941372200 +07:00
+// 2026-12-07 23:58:31.972661800 +07:00
 
 namespace Source2Dumper.Offsets {
     // Module: client.dll
     public static class ClientDll {
-        public const nint dwEntityList = 0x7175F30;
-        public const nint dwGameEntitySystem = 0x7175F30;
+        public const nint dwEntityList = 0x7176FB0;
+        public const nint dwGameEntitySystem = 0x7176FB0;
         public const nint dwGameEntitySystem_highestEntityIndex = 0x20C0;
-        public const nint dwGlobalVars = 0x659A4C0;
-        public const nint dwLocalPlayerPawn = 0x6DDDDF8;
-        public const nint dwPrediction = 0x6DDDD10;
-        public const nint dwViewRender = 0x6DE4738;
+        public const nint dwGlobalVars = 0x659B540;
+        public const nint dwLocalPlayerPawn = 0x6DDEE78;
+        public const nint dwPrediction = 0x6DDED90;
+        public const nint dwViewRender = 0x6DE57B8;
     }
     // Module: engine2.dll
     public static class Engine2Dll {

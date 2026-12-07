@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-06 12:15:00.941372200 +07:00
+// 2026-12-07 23:58:31.972661800 +07:00
 
 #pragma once
 
@@ -9,8 +9,8 @@
 namespace source2_dumper {
     namespace schemas {
         // Module: server.dll
-        // Class count: 8992
-        // Enum count: 464
+        // Class count: 8993
+        // Enum count: 465
         namespace server_dll {
             // Alignment: 4
             // Member count: 4
@@ -20540,6 +20540,10 @@ namespace source2_dumper {
             namespace CDOTA_Item_Recipe_Pirate_Hat {
             }
             // Parent: None
+            // Field count: 0
+            namespace CDOTA_Modifier_Item_Necronomicon_Summon_Scale {
+            }
+            // Parent: None
             // Field count: 2
             namespace CDOTA_Modifier_Item_Headdress {
                 constexpr std::ptrdiff_t health_regen = 0x1B18; // float32
@@ -27104,15 +27108,16 @@ namespace source2_dumper {
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash_Invulnerability {
             }
             // Parent: None
-            // Field count: 8
+            // Field count: 9
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands_Arc {
                 constexpr std::ptrdiff_t radius = 0x1B18; // float32
                 constexpr std::ptrdiff_t jump_count = 0x1B1C; // int32
                 constexpr std::ptrdiff_t jump_delay = 0x1B20; // float32
-                constexpr std::ptrdiff_t int_damage_multiplier = 0x1B24; // float32
-                constexpr std::ptrdiff_t m_flArcDamage = 0x1B28; // float32
-                constexpr std::ptrdiff_t m_iCurJumpCount = 0x1B2C; // int32
-                constexpr std::ptrdiff_t m_vCurTargetLoc = 0x1B30; // VectorWS
+                constexpr std::ptrdiff_t base_damage = 0x1B24; // float32
+                constexpr std::ptrdiff_t int_damage_pct = 0x1B28; // float32
+                constexpr std::ptrdiff_t m_flArcDamage = 0x1B2C; // float32
+                constexpr std::ptrdiff_t m_iCurJumpCount = 0x1B30; // int32
+                constexpr std::ptrdiff_t m_vCurTargetLoc = 0x1B34; // VectorWS
                 constexpr std::ptrdiff_t m_hHitEntities = 0x1B40; // CUtlVector<CHandle<CBaseEntity>>
             }
             // Parent: None
@@ -61782,10 +61787,9 @@ namespace source2_dumper {
             namespace CDOTA_Ability_Invoker_SunStrike_DC {
             }
             // Parent: None
-            // Field count: 2
+            // Field count: 1
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind {
                 constexpr std::ptrdiff_t duration = 0x1B20; // float32
-                constexpr std::ptrdiff_t max_stacks = 0x1B24; // int32
             }
             // Parent: CBaseTrigger
             // Field count: 14
@@ -67465,6 +67469,16 @@ namespace source2_dumper {
                 constexpr std::ptrdiff_t m_flInterval = 0xC; // float32
             }
             // Parent: None
+            // Field count: 3
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            namespace DarkCarnivalRewardSplit_t {
+                constexpr std::ptrdiff_t m_nEndOfRoundPct = 0x0; // int32
+                constexpr std::ptrdiff_t m_nKillsPct = 0x4; // int32
+                constexpr std::ptrdiff_t m_nStarsPct = 0x8; // int32
+            }
+            // Parent: None
             // Field count: 2
             namespace CFailableAchievement {
                 constexpr std::ptrdiff_t m_bActivated = 0xC0; // bool
@@ -67573,19 +67587,6 @@ namespace source2_dumper {
                 constexpr std::ptrdiff_t m_bStatusEffect = 0x9; // bool
                 constexpr std::ptrdiff_t m_bHeroEffect = 0xA; // bool
                 constexpr std::ptrdiff_t m_bOverheadEffectOffset = 0xB; // bool
-            }
-            // Parent: None
-            // Field count: 6
-            //
-            // Metadata:
-            // MGetKV3ClassDefaults
-            namespace CDOTADarkCarnivalMapPieceDoorway {
-                constexpr std::ptrdiff_t m_nX = 0x0; // int32
-                constexpr std::ptrdiff_t m_nY = 0x4; // int32
-                constexpr std::ptrdiff_t m_nWidth = 0x8; // int32
-                constexpr std::ptrdiff_t m_nHeight = 0xC; // int32
-                constexpr std::ptrdiff_t m_bAllowEntrance = 0x10; // bool
-                constexpr std::ptrdiff_t m_bAllowExit = 0x11; // bool
             }
             // Parent: None
             // Field count: 2
