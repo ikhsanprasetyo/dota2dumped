@@ -4,14 +4,14 @@
     "AnimationSystem_001": 8667080
   },
   "client.dll": {
-    "ClientToolsInfo_001": 106559728,
-    "DOTA_CLIENT_GCCLIENT": 117005664,
-    "PanoramaUIClient001": 107117232,
-    "PlayButtonService001": 106994976,
-    "Source2Client002": 115185712,
-    "Source2ClientConfig001": 114751424,
-    "Source2ClientPrediction001": 115207568,
-    "Source2ClientUI001": 106686176
+    "ClientToolsInfo_001": 107416560,
+    "DOTA_CLIENT_GCCLIENT": 117957232,
+    "PanoramaUIClient001": 107974368,
+    "PlayButtonService001": 107851992,
+    "Source2Client002": 116137216,
+    "Source2ClientConfig001": 115697712,
+    "Source2ClientPrediction001": 116159072,
+    "Source2ClientUI001": 107543024
   },
   "engine2.dll": {
     "BenchmarkService001": 6456736,
@@ -125,14 +125,14 @@
     "SchemaSystem_001": 436512
   },
   "server.dll": {
-    "EntitySubclassUtilsV001": 90095696,
-    "NavGameTest001": 92969904,
-    "ServerToolsInfo_001": 92507496,
-    "Source2GameClients001": 92502160,
-    "Source2GameDirector001": 100887408,
-    "Source2GameEntities001": 92505360,
-    "Source2Server001": 92504928,
-    "Source2ServerConfig001": 99648584
+    "EntitySubclassUtilsV001": 91357280,
+    "NavGameTest001": 94278192,
+    "ServerToolsInfo_001": 93815656,
+    "Source2GameClients001": 93810320,
+    "Source2GameDirector001": 102287072,
+    "Source2GameEntities001": 93813520,
+    "Source2Server001": 93813088,
+    "Source2ServerConfig001": 101052712
   },
   "soundsystem.dll": {
     "SoundBugBugService001_Client": 5539024,

@@ -504,6 +504,51 @@
         "metadata": [],
         "parent": "CBaseAnimatingActivity"
       },
+      "CBasePlayerWeaponVData": {
+        "fields": {
+          "m_aShootSounds": 1256,
+          "m_bAllowFlipping": 697,
+          "m_bAutoSwitchFrom": 1213,
+          "m_bAutoSwitchTo": 1212,
+          "m_bBuiltRightHanded": 696,
+          "m_bGenerateMuzzleLight": 1204,
+          "m_bKeepLoadedAmmo": 1234,
+          "m_bLinkedCooldowns": 1206,
+          "m_bReserveAmmoAsClips": 1232,
+          "m_bShouldAnimateInWorld": 1205,
+          "m_bTreatAsSingleClip": 1233,
+          "m_flDropSpeed": 1240,
+          "m_flMuzzleSmokeDecrementRate": 1200,
+          "m_flMuzzleSmokeTimeout": 1196,
+          "m_iDefaultClip1": 1224,
+          "m_iDefaultClip2": 1228,
+          "m_iFlags": 1207,
+          "m_iMaxClip1": 1216,
+          "m_iMaxClip2": 1220,
+          "m_iPosition": 1248,
+          "m_iRumbleEffect": 1236,
+          "m_iSlot": 1244,
+          "m_iWeight": 1208,
+          "m_nMuzzleSmokeShotThreshold": 1192,
+          "m_nPrimaryAmmoType": 1214,
+          "m_nSecondaryAmmoType": 1215,
+          "m_sMuzzleAttachment": 704,
+          "m_sToolsOnlyOwnerModelName": 472,
+          "m_szBarrelSmokeParticle": 968,
+          "m_szClassName": 16,
+          "m_szMuzzleFlashParticle": 736,
+          "m_szMuzzleFlashParticleConfig": 960,
+          "m_szWorldModel": 24,
+          "m_szWorldModelAg2Override": 248
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
       "CBaseProp": {
         "fields": {
           "m_bConformToCollisionBounds": 2272,
@@ -1449,6 +1494,27 @@
           "m_nStockCount": 52
         },
         "metadata": [],
+        "parent": null
+      },
+      "CDOTADarkCarnivalMapPieceDoorway": {
+        "fields": {
+          "m_bAllowEntrance": 16,
+          "m_bAllowExit": 17,
+          "m_nHeight": 12,
+          "m_nWidth": 8,
+          "m_nX": 0,
+          "m_nY": 4
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          },
+          {
+            "name": "EDarkCarnivalMapCellEdgeTerrain_OutOfBounds",
+            "type": "Unknown"
+          }
+        ],
         "parent": null
       },
       "CDOTAEmptyAbility": {
@@ -3221,6 +3287,75 @@
           "impact_radius": 1412,
           "vTargetPos": 1440
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Bex_CosmicHorrors": {
+        "fields": {
+          "m_vecHorrorsLarge": 1408,
+          "m_vecHorrorsSmall": 1432
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Bex_EldritchGrasp": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Bex_Engorge": {
+        "fields": {
+          "m_nFXIndex": 1408
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Bex_HowlingMass": {
+        "fields": {
+          "m_nPreCastFXIndex": 1408
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Bex_Madness": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Bex_Shriek": {
+        "fields": {
+          "damage": 1420,
+          "debuff_duration": 1436,
+          "impact_radius": 1428,
+          "madness": 1424,
+          "projectile_count": 1408,
+          "projectile_vision": 1432,
+          "projectile_width_end": 1416,
+          "projectile_width_start": 1412
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Bex_ShriekStop": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Bex_Tendril": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Bex_Tendril_Strike": {
+        "fields": {
+          "strike_cast_range": 1408,
+          "strike_radius": 1412
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Bex_UnstoppableMadness_DC": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -5442,7 +5577,7 @@
       },
       "CDOTA_Ability_DarkCarnival_Aghanim_SpellSwap": {
         "fields": {
-          "m_nChannelFXIndex": 1456
+          "m_nChannelFXIndex": 1480
         },
         "metadata": [],
         "parent": null
@@ -5677,15 +5812,16 @@
       },
       "CDOTA_Ability_DarkCarnival_Cogliacci_WheelOfWonder": {
         "fields": {
-          "m_NextWave": 1480,
-          "m_NextWheelCreate": 1484,
-          "m_flCastEscalationPct": 1472,
-          "m_flEscalationPct": 1468,
-          "m_flWheelCountPct": 1464,
+          "m_NextWave": 1484,
+          "m_NextWheelCreate": 1488,
+          "m_bTransformedWaves": 1464,
+          "m_flCastEscalationPct": 1476,
+          "m_flEscalationPct": 1472,
+          "m_flWheelCountPct": 1468,
           "m_flWheelLineLength": 1460,
           "m_nCastFXIndex": 1408,
-          "m_nLastWaveSource": 1536,
-          "m_nWavesLeft": 1476,
+          "m_nLastWaveSource": 1544,
+          "m_nWavesLeft": 1480,
           "num_waves": 1416,
           "num_wheels": 1412,
           "rear_wheel_distance": 1456,
@@ -5732,6 +5868,11 @@
         "parent": null
       },
       "CDOTA_Ability_DarkCarnival_DeathProphet_SpiritSiphon": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_DarkCarnival_EventNPC_RubickPortal": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -5825,7 +5966,9 @@
         "parent": null
       },
       "CDOTA_Ability_DarkCarnival_Gaoler_MeleeSmash": {
-        "fields": {},
+        "fields": {
+          "m_flSwingEndTime": 1408
+        },
         "metadata": [],
         "parent": null
       },
@@ -5960,12 +6103,22 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_BexShriek": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_CrystalMaidenFreezingField": {
         "fields": {},
         "metadata": [],
         "parent": null
       },
       "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_DarkSeerIonShell": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_DawnbreakerStarbreaker": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -6038,6 +6191,22 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MarsSoldierSpear": {
+        "fields": {
+          "damage": 1452,
+          "hAlreadyHitList": 1408,
+          "hImpaledTargetList": 1456,
+          "m_nMaxImpaleTargets": 1484,
+          "m_nTargetsImpaled": 1480
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MarsSpear": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MiranaStarStorm": {
         "fields": {},
         "metadata": [],
@@ -6063,12 +6232,22 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphBexShriek": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphCrystalMaidenFreezingField": {
         "fields": {},
         "metadata": [],
         "parent": null
       },
       "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphDarkSeerIonShell": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphDawnbreakerStarbreaker": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -6128,12 +6307,22 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphMarsSpear": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphMiranaStarStorm": {
         "fields": {},
         "metadata": [],
         "parent": null
       },
       "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphMuertaTheCalling": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphOracleFortunesEnd": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -6183,7 +6372,17 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphWindrunnerFocusFire": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MuertaTheCalling": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_OracleFortunesEnd": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -6216,6 +6415,11 @@
         "parent": null
       },
       "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_TechiesBlastOff": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_TidalWave": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -6255,6 +6459,11 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Ability_DarkCarnival_MorphlingAutomaton_WindrunnerFocusFire": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Ability_DarkCarnival_MysteryBox_Arena": {
         "fields": {},
         "metadata": [],
@@ -6264,6 +6473,11 @@
         "fields": {
           "m_hBox": 1408
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_DarkCarnival_NagaSiren_Ensnare": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -6496,6 +6710,11 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Ability_DarkCarnival_SwarmBeetle_Explosion": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Ability_DarkCarnival_TendrilOfBeyond_Strike": {
         "fields": {
           "m_nTelegraphFXIndex": 1408
@@ -6591,8 +6810,8 @@
       },
       "CDOTA_Ability_DarkCarnival_UndyingClown_Decay": {
         "fields": {
+          "attack_damage_pct": 1408,
           "creep_damage_multiplier": 1428,
-          "decay_damage": 1408,
           "decay_duration": 1412,
           "delay": 1420,
           "radius": 1416,
@@ -6800,6 +7019,11 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Ability_Dawnbreaker_BreakOfDawn_DC": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Ability_Dawnbreaker_Celestial_Hammer": {
         "fields": {
           "bHasStartedBurning": 1544,
@@ -6848,6 +7072,11 @@
         "parent": null
       },
       "CDOTA_Ability_Dawnbreaker_Luminosity": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Dawnbreaker_Luminosity_DC": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -6930,8 +7159,9 @@
           "bounce_radius": 1408,
           "damage": 1416,
           "damage_radius": 1412,
+          "max_hits_per_unit": 1424,
           "max_targets": 1420,
-          "scepter_heal_pct": 1424
+          "scepter_heal_pct": 1428
         },
         "metadata": [],
         "parent": null
@@ -8665,14 +8895,14 @@
       },
       "CDOTA_Ability_KeeperOfTheLight_Illuminate": {
         "fields": {
-          "m_bStarted": 1444,
+          "m_bStarted": 1440,
           "m_fStartTime": 1412,
+          "m_hProjectile": 1444,
           "m_hThinker": 1408,
-          "m_iProjectile": 1416,
-          "m_nFXIndex": 1420,
-          "m_nFXIndexB": 1424,
-          "m_vPos": 1428,
-          "total_damage": 1440
+          "m_nFXIndex": 1416,
+          "m_nFXIndexB": 1420,
+          "m_vPos": 1424,
+          "total_damage": 1436
         },
         "metadata": [],
         "parent": null
@@ -9763,15 +9993,16 @@
       },
       "CDOTA_Ability_Mars_Spear_DC": {
         "fields": {
-          "bHasStartedBurning": 1512,
-          "damage": 1456,
+          "bHasStartedBurning": 1536,
+          "damage": 1480,
           "hAlreadyHitList": 1408,
-          "hImpaledTargetList": 1464,
-          "m_bBoomstickExploded": 1432,
-          "m_bHadBulwarkEnabled": 1496,
-          "m_nCaptainsImpaled": 1488,
-          "m_nMaxImpaleCaptains": 1492,
-          "m_vLastTrailThinkerLocation": 1500
+          "hBoomstickHitList": 1432,
+          "hImpaledTargetList": 1488,
+          "m_bBoomstickExploded": 1456,
+          "m_bHadBulwarkEnabled": 1520,
+          "m_nCaptainsImpaled": 1512,
+          "m_nMaxImpaleCaptains": 1516,
+          "m_vLastTrailThinkerLocation": 1524
         },
         "metadata": [],
         "parent": null
@@ -11899,6 +12130,29 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Ability_Sandstinger_Burrow": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Sandstinger_BurrowStrike": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Sandstinger_Stinger": {
+        "fields": {
+          "m_nTelegraphFXIndex": 1420,
+          "m_vStrikeCenter": 1408
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_Sandstinger_TailSlam": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Ability_SatyrHellcaller_Shockwave": {
         "fields": {},
         "metadata": [],
@@ -12480,6 +12734,13 @@
       },
       "CDOTA_Ability_Slark_ShadowDance": {
         "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Ability_SlimeLauncher_AreaIgnite": {
+        "fields": {
+          "m_hThinker": 1408
+        },
         "metadata": [],
         "parent": null
       },
@@ -15732,6 +15993,11 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Ability_Techies_Suicide_Launch_DC": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Ability_TemplarAssassin_InnerPeace": {
         "fields": {},
         "metadata": [],
@@ -17364,7 +17630,7 @@
           "m_bFirstSpawn": 4040,
           "m_bHasBuiltWearableSpawnList": 6008,
           "m_bHasColorGem": 2660,
-          "m_bHasConsideredNPCController": 6108,
+          "m_bHasConsideredNPCController": 6110,
           "m_bHasForbiddenTomeCached": 5867,
           "m_bHasInventory": 5704,
           "m_bHasScepterCached": 5865,
@@ -17380,6 +17646,7 @@
           "m_bIsBossCreature": 2730,
           "m_bIsCamped": 5732,
           "m_bIsClone": 2736,
+          "m_bIsCurrentlyThinking": 6108,
           "m_bIsIdle": 3820,
           "m_bIsIllusion": 5234,
           "m_bIsMoving": 2772,
@@ -17399,6 +17666,7 @@
           "m_bPledgedOfrenda": 2648,
           "m_bPreviousOrderIsMovement": 5781,
           "m_bPseudoQueueOrders": 4066,
+          "m_bRemoveWhenThinkEnds": 6109,
           "m_bResumePreviousMovement": 5782,
           "m_bRunAIWhenControllableByPlayer": 4141,
           "m_bSelectionRingVisible": 2661,
@@ -18430,11 +18698,10 @@
       },
       "CDOTA_DarkCarnival_FunhouseEventNPC": {
         "fields": {
-          "m_bOptionalObjectiveReward": 6936,
+          "m_bOptionalObjectiveReward": 6808,
           "m_bShopMode": 6696,
-          "m_mapInteractionStartPos": 6840,
-          "m_mapPendingPlayerArrowFXIndex": 6808,
-          "m_mapPlayerGivenItem": 6872,
+          "m_mapInteractionStartPos": 6848,
+          "m_mapPlayerGivenItem": 6880,
           "m_vecPlayerEventOptions": 6704
         },
         "metadata": [],
@@ -18691,148 +18958,152 @@
       },
       "CDOTA_DarkCarnival_GameMode": {
         "fields": {
-          "m_bAdvanceGameState": 5793,
-          "m_bAllBossesDefeatedThisRound": 6044,
-          "m_bAnnouncerRoundEndLineClaimed": 6333,
-          "m_bAnnouncerSaferoomLinePending": 6325,
-          "m_bAnnouncerSpokePickScreenWaiting": 6324,
-          "m_bAscensionUnlockTicketsGranted": 5190,
-          "m_bBossAggroPending": 5809,
-          "m_bBossCinematicIsIntro": 6149,
-          "m_bBossCinematicShowBossBar": 3168,
-          "m_bBossIntroActive": 6148,
-          "m_bBossIntroCameraYawOverride": 3160,
-          "m_bBossIntroPlayed": 6024,
-          "m_bCogliacciFirstFormDefeated": 5792,
-          "m_bEventRoundSetupForced": 5808,
-          "m_bFirstFormTicketsGranted": 5188,
-          "m_bHasNewPlayers": 4408,
-          "m_bHeroAvailabilityHasEventData": 5191,
-          "m_bHeroConversationPending": 6332,
-          "m_bInitialSpawnEnemiesAggroed": 4712,
-          "m_bPostGameFirstFormVictory": 5074,
-          "m_bPostGameReportValid": 5072,
-          "m_bPostGameVictory": 5073,
-          "m_bPreviousAirlockSealed": 6212,
-          "m_bRoomEntranceDoorOpenForCinematic": 6150,
-          "m_bRoshanMusicPlaying": 6036,
-          "m_bSecondFormTicketsGranted": 5189,
-          "m_bSpeakingHeroGameEvent": 6334,
-          "m_bStartedGame": 6256,
-          "m_bvBlockedTiles": 3332,
-          "m_bvPropWallTiles": 3844,
-          "m_eCurrentGameState": 3188,
-          "m_flAirlockButtonTimerLastUpdateTime": 5804,
-          "m_flAirlockButtonTimerProgress": 5800,
-          "m_flAnnouncerHeroPickStartTime": 6312,
-          "m_flBossIntroCameraBlendDuration": 3164,
-          "m_flBossIntroCameraYaw": 3156,
-          "m_flBossIntroEndTime": 6152,
-          "m_flBossIntroStartTime": 3172,
+          "m_bAdvanceGameState": 5825,
+          "m_bAllBossesDefeatedThisRound": 6076,
+          "m_bAnnouncerRoundEndLineClaimed": 6365,
+          "m_bAnnouncerSaferoomLinePending": 6357,
+          "m_bAnnouncerSpokePickScreenWaiting": 6356,
+          "m_bAscensionLevelTicketBonusGranted": 5214,
+          "m_bAscensionUnlockTicketsGranted": 5215,
+          "m_bBossAggroPending": 5841,
+          "m_bBossCinematicIsIntro": 6185,
+          "m_bBossCinematicShowBossBar": 3193,
+          "m_bBossIntroActive": 6184,
+          "m_bBossIntroCameraHeld": 3192,
+          "m_bBossIntroCameraYawOverride": 3184,
+          "m_bBossIntroPlayed": 6056,
+          "m_bCogliacciFirstFormDefeated": 5824,
+          "m_bEventRoundSetupForced": 5840,
+          "m_bFirstFormTicketsGranted": 5212,
+          "m_bHasNewPlayers": 4432,
+          "m_bHeroAvailabilityHasEventData": 5216,
+          "m_bHeroConversationPending": 6364,
+          "m_bInitialSpawnEnemiesAggroed": 4736,
+          "m_bPostGameFirstFormVictory": 5098,
+          "m_bPostGameReachedAghanim": 5099,
+          "m_bPostGameReportValid": 5096,
+          "m_bPostGameVictory": 5097,
+          "m_bPreviousAirlockSealed": 6244,
+          "m_bRoomEntranceDoorOpenForCinematic": 6186,
+          "m_bRoshanMusicPlaying": 6068,
+          "m_bSecondFormTicketsGranted": 5213,
+          "m_bSpeakingHeroGameEvent": 6366,
+          "m_bStartedGame": 6288,
+          "m_bvBlockedTiles": 3356,
+          "m_bvPropWallTiles": 3868,
+          "m_eCurrentGameState": 3212,
+          "m_flAirlockButtonTimerLastUpdateTime": 5836,
+          "m_flAirlockButtonTimerProgress": 5832,
+          "m_flAnnouncerHeroPickStartTime": 6344,
+          "m_flBossIntroCameraBlendDuration": 3188,
+          "m_flBossIntroCameraYaw": 3180,
+          "m_flBossIntroEndTime": 6188,
+          "m_flBossIntroStartTime": 3196,
           "m_flCombatGoldRoundedUpExcess": 2824,
           "m_flCombatXPRoundedUpExcess": 2828,
-          "m_flFractionalEnemyReduction": 4584,
-          "m_flGameStateStartTime": 5796,
-          "m_flHeroConversationEndTime": 6328,
-          "m_flNextTeleportTime": 6272,
-          "m_flPlayerIntroStartTime": 6304,
-          "m_flPreviousAirlockZapTimer": 6208,
-          "m_hAffixManager": 3320,
-          "m_hAirlockEntranceIndicator": 5900,
-          "m_hAnnouncer": 6308,
-          "m_hBossIntroTarget": 3152,
-          "m_hOptionalObjectiveLogic": 3324,
-          "m_mapGlobalGameAttributes": 5928,
-          "m_mapRoundMapIDs": 5856,
-          "m_mapSelectedEncounterIDs": 5816,
-          "m_nAnnouncerEnemyAppearsRound": 6316,
-          "m_nAnnouncerReadyLinesSpoken": 6320,
-          "m_nBossBattleMusicTrack": 6028,
-          "m_nClientLoadingTimeout": 3328,
+          "m_flFractionalEnemyReduction": 4608,
+          "m_flGameStateStartTime": 5828,
+          "m_flHeroConversationEndTime": 6360,
+          "m_flNextTeleportTime": 6304,
+          "m_flPlayerIntroStartTime": 6336,
+          "m_flPreviousAirlockZapTimer": 6240,
+          "m_hAffixManager": 3344,
+          "m_hAirlockEntranceIndicator": 5932,
+          "m_hAnnouncer": 6340,
+          "m_hBossIntroTarget": 3176,
+          "m_hOptionalObjectiveLogic": 3348,
+          "m_mapGlobalGameAttributes": 5960,
+          "m_mapRoundMapIDs": 5888,
+          "m_mapSelectedEncounterIDs": 5848,
+          "m_nAnnouncerEnemyAppearsRound": 6348,
+          "m_nAnnouncerReadyLinesSpoken": 6352,
+          "m_nBossBattleMusicTrack": 6060,
+          "m_nClientLoadingTimeout": 3352,
           "m_nCombatGoldRolledOverIntoRound": 2840,
           "m_nCombatGoldRollover": 2832,
           "m_nCombatXPRolledOverIntoRound": 2844,
           "m_nCombatXPRollover": 2836,
           "m_nCurrentEncounterID": 2756,
           "m_nCurrentRoundNumber": 2752,
-          "m_nCustomEventListener_BuyItem": 6416,
-          "m_nCustomEventListener_ClientLoadingFinished": 6464,
-          "m_nCustomEventListener_DismissAutoReviveNotice": 6432,
-          "m_nCustomEventListener_GiveEventNPCItem": 6440,
-          "m_nCustomEventListener_LockItem": 6468,
-          "m_nCustomEventListener_MoveAffix": 6472,
-          "m_nCustomEventListener_OpenShop": 6484,
-          "m_nCustomEventListener_PickEnchantmentTarget": 6444,
-          "m_nCustomEventListener_PickEventOption": 6436,
-          "m_nCustomEventListener_PingRequest": 6488,
-          "m_nCustomEventListener_PurchaseEnchantmentScroll": 6448,
-          "m_nCustomEventListener_PurchaseLife": 6428,
-          "m_nCustomEventListener_PurchaseLimitedTimeOffer": 6452,
-          "m_nCustomEventListener_PurchaseScepter": 6460,
-          "m_nCustomEventListener_PurchaseShard": 6456,
-          "m_nCustomEventListener_PurchaseTome": 6424,
-          "m_nCustomEventListener_RerollShop": 6420,
-          "m_nCustomEventListener_SetAffixViewerItem": 6480,
-          "m_nCustomEventListener_UseSocketTool": 6476,
-          "m_nDefeatedBossMaxHealth": 6040,
-          "m_nEliteBudgetAct": 6216,
-          "m_nEliteBudgetRemaining": 6220,
+          "m_nCustomEventListener_BuyItem": 6448,
+          "m_nCustomEventListener_ClientLoadingFinished": 6496,
+          "m_nCustomEventListener_DismissAutoReviveNotice": 6464,
+          "m_nCustomEventListener_GiveEventNPCItem": 6472,
+          "m_nCustomEventListener_LockItem": 6500,
+          "m_nCustomEventListener_MoveAffix": 6504,
+          "m_nCustomEventListener_OpenShop": 6516,
+          "m_nCustomEventListener_PickEnchantmentTarget": 6476,
+          "m_nCustomEventListener_PickEventOption": 6468,
+          "m_nCustomEventListener_PingRequest": 6520,
+          "m_nCustomEventListener_PurchaseEnchantmentScroll": 6480,
+          "m_nCustomEventListener_PurchaseLife": 6460,
+          "m_nCustomEventListener_PurchaseLimitedTimeOffer": 6484,
+          "m_nCustomEventListener_PurchaseScepter": 6492,
+          "m_nCustomEventListener_PurchaseShard": 6488,
+          "m_nCustomEventListener_PurchaseTome": 6456,
+          "m_nCustomEventListener_RerollShop": 6452,
+          "m_nCustomEventListener_SetAffixViewerItem": 6512,
+          "m_nCustomEventListener_UseSocketTool": 6508,
+          "m_nDefeatedBossMaxHealth": 6072,
+          "m_nEliteBudgetAct": 6248,
+          "m_nEliteBudgetRemaining": 6252,
           "m_nEnemiesKilled": 2816,
-          "m_nEnemiesKilledThisGame": 5160,
-          "m_nEnemiesSpawnedThisGame": 5164,
-          "m_nEnemiesSpawnedThisRound": 4456,
-          "m_nEventID_EntityHurt": 6384,
-          "m_nEventID_EntityKilled": 6380,
-          "m_nEventID_GameStateChange": 6404,
-          "m_nEventID_HeroSelected": 6412,
-          "m_nEventID_InventoryItemChange": 6392,
-          "m_nEventID_NPCSpawned": 6388,
-          "m_nEventID_OnHeroFinishSpawn": 6376,
-          "m_nEventID_OnTriggerEndTouch": 6400,
-          "m_nEventID_OnTriggerStartTouch": 6396,
-          "m_nEventID_PlayerUsedAbility": 6408,
-          "m_nGoldPoolThisGame": 5176,
+          "m_nEnemiesKilledThisGame": 5184,
+          "m_nEnemiesSpawnedThisGame": 5188,
+          "m_nEnemiesSpawnedThisRound": 4480,
+          "m_nEventID_EntityHurt": 6416,
+          "m_nEventID_EntityKilled": 6412,
+          "m_nEventID_GameStateChange": 6436,
+          "m_nEventID_HeroSelected": 6444,
+          "m_nEventID_InventoryItemChange": 6424,
+          "m_nEventID_NPCSpawned": 6420,
+          "m_nEventID_OnHeroFinishSpawn": 6408,
+          "m_nEventID_OnTriggerEndTouch": 6432,
+          "m_nEventID_OnTriggerStartTouch": 6428,
+          "m_nEventID_PlayerUsedAbility": 6440,
+          "m_nGoldPoolThisGame": 5200,
           "m_nGoldRewarded": 2804,
-          "m_nGoldRewardedThisGame": 5168,
-          "m_nNextEventNPCGoldReward": 6108,
+          "m_nGoldRewardedThisGame": 5192,
+          "m_nNextEventNPCGoldReward": 6140,
           "m_nNumBreakables": 2796,
           "m_nNumEnemies": 2792,
-          "m_nPendingOptionalObjectiveVIPIndex": 6104,
+          "m_nPendingOptionalObjectiveVIPIndex": 6136,
           "m_nPhaseTimeLeft": 2788,
-          "m_nPostGameAscensionLevel": 5080,
-          "m_nPostGameRoundsPlayed": 5076,
-          "m_nPreviousBossBattleMusicTrack": 6032,
-          "m_nPurchasingShopComponentIndex": 6496,
-          "m_nPurchasingShopItemIndex": 6492,
+          "m_nPostGameAscensionLevel": 5104,
+          "m_nPostGameRoundsPlayed": 5100,
+          "m_nPreviousBossBattleMusicTrack": 6064,
+          "m_nPurchasingShopComponentIndex": 6528,
+          "m_nPurchasingShopItemIndex": 6524,
           "m_nRandomSeed": 2820,
           "m_nRoundMaxScore": 2812,
           "m_nRoundScore": 2808,
-          "m_nRoundsPlayedThisGame": 5184,
-          "m_nSouvenirDealerVisits": 6112,
-          "m_nSpawnedEliteTypeMask": 6224,
-          "m_nXPPoolThisGame": 5180,
+          "m_nRoundsPlayedThisGame": 5208,
+          "m_nSouvenirDealerVisits": 6144,
+          "m_nSpawnedEliteTypeMask": 6256,
+          "m_nXPPoolThisGame": 5204,
           "m_nXPRewarded": 2800,
-          "m_nXPRewardedThisGame": 5172,
+          "m_nXPRewardedThisGame": 5196,
           "m_sMinimapName": 2760,
-          "m_sOptionalObjectiveRewardEventNPC": 6048,
-          "m_vIntroCameraPosition": 3176,
+          "m_sOptionalObjectiveRewardEventNPC": 6080,
+          "m_vIntroCameraPosition": 3200,
           "m_vMinimapCenter": 2768,
           "m_vMinimapRoomSize": 2780,
-          "m_vTeleportSource": 6260,
+          "m_vTeleportSource": 6292,
           "m_vecBosses": 2848,
-          "m_vecCurrentAirlockEventNPCs": 5904,
-          "m_vecEliteObjectives": 2944,
-          "m_vecFakeDoors": 4384,
-          "m_vecFakeGroundTiles": 4360,
+          "m_vecCurrentAirlockEventNPCs": 5936,
+          "m_vecEliteObjectives": 2968,
+          "m_vecFakeDoors": 4408,
+          "m_vecFakeGroundTiles": 4384,
           "m_vecLoadingSpawnGroups": 2728,
-          "m_vecLogicEntities": 3296,
-          "m_vecPlayerData": 3192,
-          "m_vecRoundProgress": 3048,
-          "m_vecStaggeringUnits": 2896,
+          "m_vecLogicEntities": 3320,
+          "m_vecPlayerData": 3216,
+          "m_vecPointerEventNPCs": 2896,
+          "m_vecRoundProgress": 3072,
+          "m_vecStaggeringUnits": 2920,
           "m_vecStolenItemCarriers": 2872,
-          "m_vecStolenItems": 2920,
-          "m_vecUnitsToTeleport": 6280,
-          "m_vecUsedOptionalObjectiveVIPs": 6056
+          "m_vecStolenItems": 2944,
+          "m_vecUnitsToTeleport": 6312,
+          "m_vecUsedOptionalObjectiveVIPs": 6088
         },
         "metadata": [],
         "parent": null
@@ -19772,7 +20043,24 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Item_DC_AghanimScepter": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Item_DC_AmbientSorcery": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Item_DC_Apex": {
+        "fields": {
+          "m_iStat": 1632
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Item_DC_Arcanists_Armor": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -20166,6 +20454,16 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Item_DC_Vermillion_Robe": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Item_DC_Vindicators_Axe": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Item_DC_WandOfTheBrine": {
         "fields": {},
         "metadata": [],
@@ -20247,6 +20545,11 @@
         "parent": null
       },
       "CDOTA_Item_DarkCarnival_FragileEgg": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Item_DarkCarnival_GoblinsGreed_BagOfGold": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -20371,6 +20674,11 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Item_DarkCarnival_Relic_BloatedBilesac": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Item_DarkCarnival_Relic_BlockOfCheese": {
         "fields": {},
         "metadata": [],
@@ -20485,6 +20793,11 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Item_DarkCarnival_Relic_CurseWhistle": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Item_DarkCarnival_Relic_DamathryxBelt": {
         "fields": {},
         "metadata": [],
@@ -20560,6 +20873,11 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Item_DarkCarnival_Relic_EngorgersOrb": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Item_DarkCarnival_Relic_ExecutionersWhetstone": {
         "fields": {
           "m_nStoredDamage": 1632
@@ -20578,6 +20896,11 @@
         "parent": null
       },
       "CDOTA_Item_DarkCarnival_Relic_FatespinnersThreads": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Item_DarkCarnival_Relic_FertileWraps": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -20628,6 +20951,11 @@
         "parent": null
       },
       "CDOTA_Item_DarkCarnival_Relic_GatlingCore": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Item_DarkCarnival_Relic_GleamingHammer": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -20854,6 +21182,11 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Item_DarkCarnival_Relic_PulsarExplosion": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Item_DarkCarnival_Relic_Purification": {
         "fields": {},
         "metadata": [],
@@ -21015,6 +21348,11 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Item_DarkCarnival_Relic_SolarBattery": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Item_DarkCarnival_Relic_SolarMirror": {
         "fields": {},
         "metadata": [],
@@ -21101,6 +21439,11 @@
         "parent": null
       },
       "CDOTA_Item_DarkCarnival_Relic_SunburstQuiver": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Item_DarkCarnival_Relic_SunwardArmor": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -21235,6 +21578,11 @@
         "parent": null
       },
       "CDOTA_Item_DarkCarnival_SocketTool": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Item_DarkCarnival_SocketTool_Cleanse": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -21835,7 +22183,9 @@
         "parent": null
       },
       "CDOTA_Item_Gungir": {
-        "fields": {},
+        "fields": {
+          "m_hTravelDamagedUnits": 1632
+        },
         "metadata": [],
         "parent": null
       },
@@ -22783,6 +23133,16 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Item_Recipe_DC_Apex": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Item_Recipe_DC_Arcanists_Armor": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Item_Recipe_DC_Ballista": {
         "fields": {},
         "metadata": [],
@@ -22999,6 +23359,16 @@
         "parent": null
       },
       "CDOTA_Item_Recipe_DC_Vambrace": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Item_Recipe_DC_Vermillion_Robe": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Item_Recipe_DC_Vindicators_Axe": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -23942,7 +24312,9 @@
         "parent": null
       },
       "CDOTA_Item_RodOfAtos": {
-        "fields": {},
+        "fields": {
+          "m_hTravelDamagedUnits": 1632
+        },
         "metadata": [],
         "parent": null
       },
@@ -27235,6 +27607,270 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_Bex_CosmicHorrorBehavior": {
+        "fields": {
+          "armor": 6964,
+          "building_damage_multiplier": 6944,
+          "horror_attack_speed": 6948,
+          "horror_resistance_share_percent": 6972,
+          "horror_search_radius": 6940,
+          "large": 6937,
+          "m_flMadnessOnHit": 6952,
+          "m_hPriorityTarget": 6956,
+          "m_hSecondaryTarget": 6960,
+          "magic_resist": 6968,
+          "split": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_CosmicHorrors_Rooted": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_EldritchGrasp": {
+        "fields": {
+          "latch_range": 6940,
+          "m_vecVictims": 6944,
+          "tentacle_range": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_EldritchGrasp_Latch": {
+        "fields": {
+          "attackspeed_slow": 6976,
+          "damage_per_second": 6944,
+          "duration": 6956,
+          "latch_first_tick_delay": 6948,
+          "latch_range": 6936,
+          "latch_tick_count": 6952,
+          "m_bPullFailure": 6988,
+          "m_flNextTickTime": 6960,
+          "m_flTickInterval": 6964,
+          "m_hGrasper": 6980,
+          "m_nTentacleFXIndex": 6984,
+          "m_nTicksApplied": 6968,
+          "madness_per_second": 6940,
+          "slow_pct": 6972
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_EldritchGrasp_Pull": {
+        "fields": {
+          "m_hGrasper": 6936,
+          "m_vPreviousPullLoc": 6952,
+          "m_vPullLoc": 6940,
+          "pull_break_distance": 6972,
+          "pull_speed": 6964,
+          "tentacle_pull_to_range": 6968
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_Engorge": {
+        "fields": {
+          "break_distance": 6968,
+          "m_vPreviousPosition": 6972,
+          "m_vecEngorgedEnemies": 6936,
+          "modelscale": 6964,
+          "radius": 6960
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_Engorge_Victim": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_HowlingMass": {
+        "fields": {
+          "break_distance": 7028,
+          "constant_movement_force": 7084,
+          "damage_per_second": 6940,
+          "damage_radius": 7056,
+          "damage_tick_rate": 6936,
+          "horror_release_threshold": 7104,
+          "m_arrVelocityTracker": 7128,
+          "m_bEnableMotionController": 7052,
+          "m_bExtendedForEngorge": 7166,
+          "m_bInAggressiveStance": 7167,
+          "m_bLastTickHadControl": 7164,
+          "m_bWasTeleport": 7165,
+          "m_flBarrierLossAccumulated": 7108,
+          "m_flLastDamageTime": 7100,
+          "m_flLastTentacleLaunchTime": 6972,
+          "m_flLastTick": 7124,
+          "m_nDamageAbsorbed": 7040,
+          "m_nLastSentTentacleIndex": 7008,
+          "m_nTentacleToDestroyIndex": 7012,
+          "m_qBallOrientation": 7168,
+          "m_vCurrentTentacleLocation": 7016,
+          "m_vDesiredLocation": 6960,
+          "m_vPosLastTick": 7112,
+          "m_vPreviousLocation": 6948,
+          "madness_per_second": 6944,
+          "mass_while_engorging": 7092,
+          "max_velocity": 7096,
+          "model_scale_animate_time": 7048,
+          "permanent_radial_shriek": 7068,
+          "resistance_coefficient": 7076,
+          "resistance_coefficient_while_engorging": 7088,
+          "resistance_power": 7080,
+          "shield_base": 7032,
+          "shriek_radius": 7060,
+          "shrieks_per_second": 7064,
+          "status_resistance": 7044,
+          "tentacle_cooldown": 6976,
+          "tentacle_spring_k": 7072,
+          "total_shield": 7036
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_HowlingMass_Ejection_Knockback": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_HowlingMass_HorrorRetaliate_Tracker": {
+        "fields": {
+          "horror_release_interval": 6936,
+          "m_vecHorrorTargets": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_HowlingMass_Transform": {
+        "fields": {
+          "m_nCastFXIndex": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_Howling_Mass_ForceUltDeathAnim": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_Madness_Debuff": {
+        "fields": {
+          "attack_damage": 6944,
+          "attack_damage_pct": 6948,
+          "attack_range_bonus": 6952,
+          "attack_range_min": 6956,
+          "attack_speed": 6940,
+          "damage": 6964,
+          "fake_self_attack_lifetime": 6972,
+          "force_attack_buffer": 6936,
+          "m_bEffectsApplied": 6985,
+          "m_bForceAttackingEnemy": 6976,
+          "m_bOwnsForceAttackTarget": 6984,
+          "m_hTarget": 6980,
+          "m_iOriginalAttackCapability": 6988,
+          "m_nOriginalProjectileSpeed": 6992,
+          "movement_speed_pct": 6960,
+          "tick_interval": 6968
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_Madness_Debuff_Attack_Logic": {
+        "fields": {
+          "bonus_magic_damage": 6936,
+          "m_iRecord": 6940
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_Madness_Debuff_ProjectileOverride": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_Madness_Intrinsic": {
+        "fields": {
+          "m_InFlightAttackRecords": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_Madness_Tracker": {
+        "fields": {
+          "display_health_bar_fx": 6944,
+          "display_overhead_numbers": 6940,
+          "m_flCurrentMadness": 6936,
+          "madness_recovery_delay": 6952,
+          "madness_recovery_rate": 6956,
+          "magic_resist_debuff_per_stack": 6960,
+          "max_madness": 6948
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_Shriek": {
+        "fields": {
+          "m_flFacingTarget": 6944,
+          "m_flInterval": 6940,
+          "m_flNextProjectileTime": 6936,
+          "m_hShriekEndPoint": 6956,
+          "m_nProjectilesLaunched": 6948,
+          "m_nProjectilesToLaunch": 6952,
+          "m_nShriekFXIndex": 6960,
+          "min_range": 6988,
+          "projectile_count": 6964,
+          "projectile_speed": 6968,
+          "projectile_vision": 6980,
+          "projectile_width_end": 6976,
+          "projectile_width_start": 6972,
+          "turn_rate": 6984
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_Shriek_Radial": {
+        "fields": {
+          "damage": 6944,
+          "m_flInterval": 6952,
+          "m_nShriekFXIndex": 6976,
+          "madness": 6948,
+          "radial_blast_penalty": 6940,
+          "radial_blast_radius": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_TendrilBehavior": {
+        "fields": {
+          "m_nFXIndex": 6952,
+          "madness_on_hit": 6944,
+          "slow_duration": 6948,
+          "tentacle_armor": 6940,
+          "tentacle_health": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_TendrilDeath": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_TendrilSlow": {
+        "fields": {
+          "slow_pct": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Bex_UnstoppableMadness_DC": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_BigThunderLizard_Frenzy": {
         "fields": {
           "attackspeed_bonus": 6936
@@ -29406,14 +30042,15 @@
           "m_flCastRange": 7016,
           "m_flCenterMoveSpeed": 7020,
           "m_flExplosionInterval": 6996,
-          "m_hCenter": 7036,
-          "m_hHitEntities": 7064,
+          "m_hCenter": 7048,
+          "m_hHitEntities": 7080,
           "m_iExplosionCount": 7000,
           "m_iExplosionDistance": 7012,
           "m_iExplosionQuadrant": 7008,
           "m_iExplosionTotalCount": 7004,
-          "m_nFXIndex": 7040,
+          "m_nFXIndex": 7052,
           "m_vCenterGoal": 7024,
+          "m_vCenterTarget": 7036,
           "num_explosions": 6960,
           "radius": 6952,
           "shard_bonus_explosion": 6964,
@@ -29661,6 +30298,13 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_AbilityAttackDamage": {
+        "fields": {
+          "m_flDamage": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_Aghanim_CrystalAttack_Active": {
         "fields": {
           "debuff_duration": 6944,
@@ -29701,12 +30345,31 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_Aghanim_ReviveCrystal": {
+        "fields": {
+          "m_flRotation": 6964,
+          "m_hPrisoner": 6960,
+          "num_crystal_hits": 6936,
+          "revive_crystal_health_bar_offset": 6940,
+          "revive_crystal_height": 6956,
+          "revive_crystal_orbit_period": 6952,
+          "revive_crystal_orbit_radius": 6948,
+          "revive_crystal_vision": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Aghanim_ReviveCrystal_Prisoner": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_Aghanim_SpellSwap": {
         "fields": {
+          "m_bSwappingAbilities": 6948,
           "m_hCrystal": 6936,
           "m_hDisabledAbility": 6940,
-          "m_hDummyAbility": 6944,
-          "m_nDisabledAbilityIndex": 6948
+          "m_hDummyAbility": 6944
         },
         "metadata": [],
         "parent": null
@@ -30027,6 +30690,21 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_Cogliacci_BounceBurnThinker": {
+        "fields": {
+          "burn_dps": 6944,
+          "burn_radius": 6940,
+          "burn_tick_interval": 6948,
+          "m_nFXIndex": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Cogliacci_BounceBurnTick": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_Cogliacci_BoxChase": {
         "fields": {
           "box_travel_time": 6956,
@@ -30068,8 +30746,58 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_Cogliacci_Defeat": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Cogliacci_EldritchDeath": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_Cogliacci_EndingUnkillable": {
         "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Cogliacci_HowlingMass": {
+        "fields": {
+          "howling_mass_arrive_distance": 7040,
+          "howling_mass_constant_movement_force": 7048,
+          "howling_mass_max_velocity": 7060,
+          "howling_mass_pause_distance": 7032,
+          "howling_mass_pause_duration": 7036,
+          "howling_mass_resistance_coefficient": 7052,
+          "howling_mass_resistance_power": 7056,
+          "howling_mass_run_over_radius": 7024,
+          "howling_mass_run_through_distance": 7028,
+          "howling_mass_tentacle_cooldown": 7064,
+          "howling_mass_tentacle_duration": 7096,
+          "howling_mass_tentacle_initial_rest_length_mult": 7108,
+          "howling_mass_tentacle_max_distance": 7092,
+          "howling_mass_tentacle_min_distance": 7088,
+          "howling_mass_tentacle_pull_delay": 7100,
+          "howling_mass_tentacle_spring_k": 7044,
+          "howling_mass_tentacle_strength_ramp_time": 7104,
+          "howling_mass_wobble_amplitude": 7076,
+          "howling_mass_wobble_fade_range": 7072,
+          "howling_mass_wobble_fade_start": 7068,
+          "howling_mass_wobble_jitter": 7084,
+          "howling_mass_wobble_period": 7080,
+          "m_bArrived": 7017,
+          "m_bRanOver": 7018,
+          "m_bRolling": 7016,
+          "m_flBallRadius": 6936,
+          "m_flBallZDelta": 6940,
+          "m_flLastTentacleLaunchTime": 6968,
+          "m_flPauseEndTime": 7020,
+          "m_flWobblePhase": 6984,
+          "m_nStage": 7012,
+          "m_vDestination": 7000,
+          "m_vStartPosition": 6988,
+          "m_vVelocity": 6972
+        },
         "metadata": [],
         "parent": null
       },
@@ -30177,7 +30905,10 @@
           "damage_interval": 6944,
           "darkness_dps": 6936,
           "darkness_dps_pct": 6940,
-          "m_flNextDamageSoundTime": 6952
+          "m_flNextDamageSoundTime": 6960,
+          "m_nHealReductionActive": 6956,
+          "m_nHealReductionFXIndex": 6964,
+          "transformed_spotlight_heal_reduction_pct": 6952
         },
         "metadata": [],
         "parent": null
@@ -30215,6 +30946,11 @@
           "m_vStartPosition": 6940,
           "radius": 6996
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Cogliacci_Transformation": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -30473,6 +31209,123 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_Elite_Clumsy": {
+        "fields": {
+          "damage_pct": 6956,
+          "interval": 6936,
+          "m_flNextNetTime": 6964,
+          "m_hLastTarget": 6960,
+          "net_delay": 6944,
+          "net_radius": 6948,
+          "radius": 6940,
+          "root_duration": 6952
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Thinker": {
+        "fields": {
+          "damage": 6944,
+          "net_radius": 6936,
+          "root_duration": 6940
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Decay": {
+        "fields": {
+          "aura_radius": 6936,
+          "min_model_scale_pct": 6952,
+          "min_strength_pct": 6944,
+          "strength_drain_per_second": 6940,
+          "strength_recovery_per_second": 6948
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Decay_Aura": {
+        "fields": {
+          "m_flInitialDrain": 6952,
+          "m_flModelScalePct": 6956,
+          "min_model_scale_pct": 6948,
+          "min_strength_pct": 6940,
+          "strength_drain_per_second": 6936,
+          "strength_recovery_per_second": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery": {
+        "fields": {
+          "m_flDrain": 6948,
+          "m_flLastThink": 6956,
+          "m_flModelScalePct": 6952,
+          "min_model_scale_pct": 6944,
+          "min_strength_pct": 6940,
+          "strength_recovery_per_second": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Disable": {
+        "fields": {
+          "damage_pct": 6960,
+          "disable_duration": 6956,
+          "interval": 6936,
+          "m_flNextBlastTime": 6964,
+          "search_radius": 6940,
+          "wave_distance": 6948,
+          "wave_radius": 6952,
+          "wave_speed": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Disable_Debuff": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Disable_Wave": {
+        "fields": {
+          "damage": 6952,
+          "disable_duration": 6948,
+          "m_flLastThink": 6972,
+          "m_flTraveled": 6968,
+          "m_vDirection": 6956,
+          "m_vecEntitiesHit": 6976,
+          "wave_distance": 6940,
+          "wave_radius": 6944,
+          "wave_speed": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Explosive": {
+        "fields": {
+          "death_damage_pct": 6952,
+          "death_delay": 6944,
+          "death_radius": 6948,
+          "splash_damage_pct": 6940,
+          "splash_radius": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Explosive_Thinker": {
+        "fields": {
+          "death_damage_pct": 6940,
+          "death_radius": 6936,
+          "m_hMine": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_Elite_Flicker": {
         "fields": {
           "blink_range": 6944,
@@ -30516,6 +31369,41 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_Elite_Frenzy": {
+        "fields": {
+          "attack_speed": 6940,
+          "aura_radius": 6936,
+          "lifesteal_pct": 6948,
+          "move_speed_pct": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Frenzy_Aura": {
+        "fields": {
+          "attack_speed": 6936,
+          "lifesteal_pct": 6944,
+          "move_speed_pct": 6940
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Glimmer": {
+        "fields": {
+          "fade_time": 6944,
+          "interval": 6936,
+          "invis_duration": 6940
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Glimmer_Invisible": {
+        "fields": {
+          "fade_time": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_Elite_Meteoric": {
         "fields": {
           "channel_duration": 6948,
@@ -30546,6 +31434,39 @@
           "impact_radius": 6936,
           "land_time": 6940,
           "stun_duration": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Revival": {
+        "fields": {
+          "m_bRevived": 6964,
+          "revive_time": 6936,
+          "skeleton_base_ascension": 6948,
+          "skeleton_count": 6940,
+          "skeleton_count_per_ascension": 6944,
+          "skeleton_damage_pct": 6960,
+          "skeleton_health_pct": 6956,
+          "skeleton_radius": 6952
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Revival_Reviving": {
+        "fields": {
+          "m_nSkeletonsSpawned": 6952,
+          "skeleton_count": 6936,
+          "skeleton_damage_pct": 6948,
+          "skeleton_health_pct": 6944,
+          "skeleton_radius": 6940
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Revival_Skeleton": {
+        "fields": {
+          "m_flBonusDamage": 6940,
+          "m_flExtraHealth": 6936
         },
         "metadata": [],
         "parent": null
@@ -30628,6 +31549,55 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_Elite_Stone": {
+        "fields": {
+          "bonus_physical_damage": 6968,
+          "face_duration": 6960,
+          "gaze_duration": 6948,
+          "gaze_radius": 6952,
+          "initial_cooldown": 6940,
+          "interval": 6936,
+          "m_flNextGazeTime": 6972,
+          "stone_duration": 6964,
+          "trigger_radius": 6944,
+          "vision_cone": 6956
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Stone_Facing": {
+        "fields": {
+          "bonus_physical_damage": 6952,
+          "face_duration": 6944,
+          "gaze_radius": 6936,
+          "m_flAccumulatedTime": 6956,
+          "m_flLastThink": 6960,
+          "m_nDebuffFXIndex": 6968,
+          "m_nFXIndex": 6964,
+          "stone_duration": 6948,
+          "vision_cone": 6940
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Stone_Gaze": {
+        "fields": {
+          "bonus_physical_damage": 6952,
+          "face_duration": 6944,
+          "gaze_radius": 6936,
+          "stone_duration": 6948,
+          "vision_cone": 6940
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Stone_Stone": {
+        "fields": {
+          "bonus_physical_damage": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_Elite_Swarm": {
         "fields": {
           "copy_stat_pct": 6952,
@@ -30644,6 +31614,31 @@
           "copy_stat_pct": 6940,
           "m_flExtraHealth": 6944,
           "model_scale_pct": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Unstable": {
+        "fields": {
+          "damage_pct": 6960,
+          "fuse_time": 6948,
+          "initial_delay": 6936,
+          "interval": 6940,
+          "m_bFuseActive": 6964,
+          "m_flNextFuseTime": 6968,
+          "radius": 6952,
+          "stun_duration": 6956,
+          "trigger_radius": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_Elite_Unstable_Fuse": {
+        "fields": {
+          "damage_pct": 6948,
+          "fuse_time": 6936,
+          "radius": 6940,
+          "stun_duration": 6944
         },
         "metadata": [],
         "parent": null
@@ -30816,9 +31811,8 @@
       },
       "CDOTA_Modifier_DarkCarnival_Gaoler_MeleeSmash_Thinker": {
         "fields": {
-          "damage": 6944,
           "impact_radius": 6936,
-          "m_bCancelled": 6948,
+          "m_bCancelled": 6944,
           "stun_duration": 6940
         },
         "metadata": [],
@@ -31060,7 +32054,8 @@
       "CDOTA_Modifier_DarkCarnival_LifeStealerAutomaton_Rage": {
         "fields": {
           "rage_model_scale_bonus": 6940,
-          "rage_movespeed_bonus": 6936
+          "rage_movespeed_bonus": 6936,
+          "rage_outgoing_damage_pct": 6944
         },
         "metadata": [],
         "parent": null
@@ -31068,9 +32063,10 @@
       "CDOTA_Modifier_DarkCarnival_LifeStealerAutomaton_RageMeter": {
         "fields": {
           "damage_threshold_pct_of_max": 6936,
-          "drain_max_pct_per_sec": 6948,
-          "drain_ramp_time": 6952,
-          "drain_start_pct_per_sec": 6944,
+          "drain_delay": 6944,
+          "drain_max_pct_per_sec": 6952,
+          "drain_ramp_time": 6956,
+          "drain_start_pct_per_sec": 6948,
           "spell_hit_min_damage": 6940
         },
         "metadata": [],
@@ -31215,6 +32211,16 @@
       "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_BerserkersRageMaim": {
         "fields": {
           "maim_slow": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_BexShriek": {
+        "fields": {
+          "projectile_count": 6936,
+          "projectile_width_end": 6944,
+          "projectile_width_start": 6940,
+          "turn_rate": 6948
         },
         "metadata": [],
         "parent": null
@@ -31411,6 +32417,27 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_FocusFire": {
+        "fields": {
+          "shot_interval": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_FocusFireShot": {
+        "fields": {
+          "shot_damage": 6944,
+          "shot_delay": 6940,
+          "shot_radius": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_FortunesEndRoot": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_FreezingField": {
         "fields": {
           "damage": 6940,
@@ -31475,6 +32502,72 @@
           "m_bLanded": 6952,
           "radius": 6936,
           "tick_interval": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessAttackLogic": {
+        "fields": {
+          "bonus_magic_damage": 6936,
+          "victim_madness_on_hit": 6940
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessDebuff": {
+        "fields": {
+          "attack_damage_pct": 6944,
+          "attack_projectile_speed": 6960,
+          "attack_range_bonus": 6948,
+          "attack_range_min": 6952,
+          "attack_speed": 6940,
+          "fake_self_attack_lifetime": 6972,
+          "force_attack_buffer": 6936,
+          "movement_speed_pct": 6956,
+          "pierces_debuff_immunity": 6968,
+          "tick_interval": 6964
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessProjectileOverride": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessTimeout": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessTracker": {
+        "fields": {
+          "display_health_bar_fx": 6940,
+          "display_overhead_numbers": 6936,
+          "madness_recovery_delay": 6948,
+          "madness_recovery_rate": 6952,
+          "max_madness": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MarsSoldier": {
+        "fields": {
+          "m_bThrown": 6952,
+          "m_flSpearFlightTime": 6960,
+          "m_nAimFXIndex": 6948,
+          "soldier_linger_duration": 6956
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MarsSpearVolley": {
+        "fields": {
+          "m_flSoldierInterval": 6972,
+          "m_flTelegraphDuration": 6976,
+          "m_nNextTarget": 6960,
+          "m_nSoldierCount": 6968,
+          "m_nSoldiersSpawned": 6964
         },
         "metadata": [],
         "parent": null
@@ -31662,6 +32755,21 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_Starbreaker": {
+        "fields": {
+          "duration": 6936,
+          "movement_distance": 6940,
+          "smash_distance_from_hero": 6960,
+          "smash_radius": 6956,
+          "smash_stun_duration": 6964,
+          "sweep_slow_duration": 6952,
+          "swing_damage": 6948,
+          "swipe_radius": 6944,
+          "total_attacks": 6968
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_StrAdaptiveStrikeThinker": {
         "fields": {
           "impact_delay": 6940,
@@ -31710,6 +32818,11 @@
           "speed_initial": 6948,
           "speed_max": 6952
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_TidalWavePush": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -31789,6 +32902,21 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_NagaSiren_EnsnareRoot": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_NagaSiren_EnsnareThinker": {
+        "fields": {
+          "attack_damage_pct": 6936,
+          "m_nMarkerFXIndex": 6948,
+          "radius": 6944,
+          "root_duration": 6940
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_NyxAssassin_Impale": {
         "fields": {
           "m_flCurTime": 6940,
@@ -31858,7 +32986,11 @@
       },
       "CDOTA_Modifier_DarkCarnival_PlayerBattle_DamageTally": {
         "fields": {
-          "m_hArena": 6936
+          "m_flDamageDealt": 6940,
+          "m_flPreDamageManaAndBarrier": 6952,
+          "m_hArena": 6936,
+          "m_nGoldEarned": 6944,
+          "m_nPreDamageRecord": 6948
         },
         "metadata": [],
         "parent": null
@@ -32275,6 +33407,19 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_RubickPortalTravel": {
+        "fields": {
+          "m_bMoved": 6948,
+          "m_nPortalFXIndex": 6952,
+          "m_vDestination": 6936,
+          "portal_duration": 6956,
+          "portal_move_time": 6964,
+          "portal_sink_depth": 6968,
+          "portal_sink_start_time": 6960
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_RunActivityModifier": {
         "fields": {},
         "metadata": [],
@@ -32303,13 +33448,11 @@
       },
       "CDOTA_Modifier_DarkCarnival_ShrineHeal": {
         "fields": {
-          "health_regen_multiplier": 6952,
-          "m_flLastHealTime": 6960,
-          "mana_regen_multiplier": 6956,
-          "max_health_pct": 6936,
-          "max_health_pct_reduction_per_insanity": 6944,
-          "max_mana_pct": 6940,
-          "max_mana_pct_reduction_per_insanity": 6948
+          "health_regen_multiplier": 6944,
+          "health_restore_pct": 6936,
+          "m_flLastHealTime": 6952,
+          "mana_regen_multiplier": 6948,
+          "mana_restore_pct": 6940
         },
         "metadata": [],
         "parent": null
@@ -32582,6 +33725,13 @@
       },
       "CDOTA_Modifier_DarkCarnival_SvenAutomaton_WarcryOrbit_Shield_DamageModel": {
         "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_DarkCarnival_SwarmBeetle_Explosion": {
+        "fields": {
+          "pip_health": 6960
+        },
         "metadata": [],
         "parent": null
       },
@@ -33454,6 +34604,20 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_Dawnbreaker_BreakOfDawn_DC": {
+        "fields": {
+          "decay_delay": 6944,
+          "decay_interval": 6948,
+          "heal_amp": 6952,
+          "health_pct_per_stack": 6936,
+          "m_flDoubleMaxStacksEndTime": 6964,
+          "m_flHealthLost": 6956,
+          "m_flNextDecayTime": 6960,
+          "max_stacks": 6940
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_Dawnbreaker_Celestial_Hammer_Caster": {
         "fields": {},
         "metadata": [],
@@ -33500,6 +34664,11 @@
           "flare_radius": 6936,
           "m_nFXIndex": 6944
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Dawnbreaker_FireWreath_IgnoreCelestialHammer": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -33615,6 +34784,11 @@
           "movespeed_bonus_ally_max": 6940,
           "movespeed_bonus_self_max": 6936
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Dawnbreaker_SolarGuardian_DebuffImmune_DC": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -38988,6 +40162,15 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_Item_DC_AghanimScepter": {
+        "fields": {
+          "bonus_all_stats": 6936,
+          "bonus_health": 6940,
+          "bonus_mana": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_Item_DC_AmbientSorcery": {
         "fields": {
           "bonus_intelligence": 6936,
@@ -38999,6 +40182,49 @@
       "CDOTA_Modifier_Item_DC_AmbientSorcery_Effect": {
         "fields": {
           "aura_magic_reduction": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DC_Apex": {
+        "fields": {
+          "bonus_armor": 6960,
+          "bonus_attack_speed": 6964,
+          "bonus_health": 6944,
+          "bonus_health_regen": 6948,
+          "bonus_mana_regen": 6956,
+          "bonus_max_mana_percentage": 6952,
+          "bonus_primary_stat": 6936,
+          "bonus_secondary_stat": 6940,
+          "primary_stat": 6968,
+          "primary_stat_universal": 6972
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DC_Arcanists_Armor": {
+        "fields": {
+          "armor": 6952,
+          "bonus_all_stats": 6940,
+          "bonus_health": 6936,
+          "damage_must_be_player_owned_or_roshan": 6964,
+          "duration": 6960,
+          "health_regen": 6944,
+          "m_flNextStackRestoreTime": 6976,
+          "magic_resistance": 6948,
+          "stack_threshold_damage": 6956,
+          "wraps_max_stacks": 6968,
+          "wraps_stack_restore_time": 6972
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DC_Arcanists_Armor_Barrier": {
+        "fields": {
+          "active_reflection_pct": 6948,
+          "barrier_amount": 6936,
+          "barrier_block": 6940,
+          "barrier_block_creep": 6944
         },
         "metadata": [],
         "parent": null
@@ -39174,6 +40400,11 @@
           "bonus_health": 6940,
           "bonus_mana": 6944
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DC_Devils_Will_Mark": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -39565,8 +40796,9 @@
           "burn_duration": 6964,
           "cc_immune_damage": 6960,
           "hex_duration": 6956,
-          "m_ProcAttackRecords": 6968,
-          "m_nProcTick": 6992
+          "m_ProcAttackRecords": 6976,
+          "m_nProcTick": 7000,
+          "mage_slayer_duration": 6968
         },
         "metadata": [],
         "parent": null
@@ -39911,6 +41143,61 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_Item_DC_Vermillion_Robe": {
+        "fields": {
+          "block_chance": 6956,
+          "block_damage_melee": 6952,
+          "block_damage_ranged": 6948,
+          "bonus_armor": 6944,
+          "bonus_damage": 6960,
+          "bonus_health": 6936,
+          "bonus_health_regen": 6940,
+          "evasion": 6964,
+          "m_bOwnerFXActive": 6968
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DC_Vermillion_Robe_Armor_Aura": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DC_Vermillion_Robe_Flames": {
+        "fields": {
+          "bonus_aoe_radius": 6948,
+          "nuke_base_damage": 6936,
+          "nuke_delay": 6944,
+          "nuke_max_hp_pct": 6940
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DC_Vindicators_Axe": {
+        "fields": {
+          "bonus_agility": 6956,
+          "bonus_attack_speed": 6940,
+          "bonus_damage": 6936,
+          "lifesteal_percent": 6944,
+          "m_nFxIndex": 6964,
+          "movement_speed_percent_bonus": 6960,
+          "vengeance_bonus_armor": 6952,
+          "vengeance_bonus_damage": 6948
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DC_Vindicators_Axe_Berserk": {
+        "fields": {
+          "berserk_bonus_attack_speed": 6936,
+          "berserk_bonus_movement_speed": 6940,
+          "berserk_bonus_movement_speed_melee": 6944,
+          "berserk_slow_resist": 6948,
+          "berserk_slow_resist_melee": 6952
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_Item_DC_WandOfTheBrine": {
         "fields": {
           "bonus_intellect": 6936,
@@ -39971,14 +41258,15 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_AdmiralsCutlass": {
         "fields": {
-          "cleave_damage": 6968,
+          "cleave_damage": 6972,
           "cleave_distance": 6956,
           "cleave_ending_width": 6952,
           "cleave_starting_width": 6948,
-          "cooldown_reduction_per_hero_hit": 6972,
+          "cooldown_reduction_per_hero_hit": 6976,
           "damage_bonus": 6960,
           "m_bTidebringerAttack": 6944,
-          "m_nFXIndex": 6964
+          "m_nFXIndex": 6968,
+          "str_damage_pct": 6964
         },
         "metadata": [],
         "parent": null
@@ -40173,11 +41461,12 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash": {
         "fields": {
-          "m_bEndNext": 6957,
-          "m_bFirstHit": 6956,
-          "m_fNextAttackTime": 6960,
-          "m_hTarget": 6948,
-          "m_nJumps": 6952,
+          "m_bEndNext": 6961,
+          "m_bFirstHit": 6960,
+          "m_fNextAttackTime": 6964,
+          "m_hTarget": 6952,
+          "m_nJumps": 6956,
+          "post_swiftslash_invulnerability_duration": 6948,
           "swiftslash_attack_rate_multiplier": 6944,
           "swiftslash_attack_speed": 6936,
           "swiftslash_radius": 6940
@@ -40203,6 +41492,22 @@
       "CDOTA_Modifier_Item_DarkCarnival_Relic_BlastfireWraith": {
         "fields": {
           "num_attacks": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_BloatedBilesac": {
+        "fields": {
+          "impact_pct": 6944,
+          "lesser_horror_pct": 6952,
+          "slow_duration": 6948
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_BloatedBilesac_Slow": {
+        "fields": {
+          "slow_pct": 6936
         },
         "metadata": [],
         "parent": null
@@ -40382,7 +41687,16 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_CelestialSaddle": {
         "fields": {
+          "m_hTrackedProjectile": 6952,
+          "move_speed_duration": 6948,
           "solar_bind_duration": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_CelestialSaddle_Haste": {
+        "fields": {
+          "move_speed_pct": 6936
         },
         "metadata": [],
         "parent": null
@@ -40446,7 +41760,9 @@
         "parent": null
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_Colosseum": {
-        "fields": {},
+        "fields": {
+          "bonus_duration": 6944
+        },
         "metadata": [],
         "parent": null
       },
@@ -40524,6 +41840,22 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_CurseWhistle": {
+        "fields": {
+          "buff_duration": 6944,
+          "m_bRadialActive": 6976,
+          "m_nRadialWavesHandled": 6980
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_CurseWhistle_Lifesteal": {
+        "fields": {
+          "lifesteal_pct": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_DamathryxBelt": {
         "fields": {},
         "metadata": [],
@@ -40544,6 +41876,14 @@
       "CDOTA_Modifier_Item_DarkCarnival_Relic_DancingDragon": {
         "fields": {
           "bonus_cast_range": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_DancingDragon_Strike": {
+        "fields": {
+          "m_flPowerPct": 6936,
+          "m_flRadius": 6940
         },
         "metadata": [],
         "parent": null
@@ -40654,6 +41994,7 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_DimensionalBlade_Buff": {
         "fields": {
+          "cleave_attacks": 6952,
           "cleave_distance": 6940,
           "cleave_ending_width": 6948,
           "cleave_starting_width": 6944,
@@ -40737,7 +42078,8 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_EmberfallGauntlets_Burn": {
         "fields": {
-          "burn_dps": 6936
+          "burn_dps": 6936,
+          "damage_type": 6940
         },
         "metadata": [],
         "parent": null
@@ -40758,6 +42100,18 @@
           "m_iAccumulatedDamage": 6956,
           "wisp_duration": 6948,
           "wisp_max_count": 6952
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_EngorgersOrb": {
+        "fields": {
+          "aoe_per_kill": 6944,
+          "captain_duration": 6948,
+          "kill_radius": 6956,
+          "m_bMassActive": 6964,
+          "max_bonus_duration_pct": 6960,
+          "unit_duration": 6952
         },
         "metadata": [],
         "parent": null
@@ -40785,8 +42139,10 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_FatalBonds": {
         "fields": {
-          "bond_duration": 6968,
-          "damage_share_pct": 6972,
+          "bond_duration": 7000,
+          "damage_share_pct": 7004,
+          "m_nDamageAppliedThisTick": 6996,
+          "m_nDamageTick": 6992,
           "m_vecBondedUnits": 6944
         },
         "metadata": [],
@@ -40802,15 +42158,31 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_FertileWraps": {
+        "fields": {
+          "spawn_chance": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_FireRemnant": {
         "fields": {
+          "immolation_radius": 7004,
           "m_bWasMotionControlled": 6980,
+          "m_nImmolationFXIndex": 6988,
           "m_nLastGameState": 6984,
           "m_vLastPosition": 6968,
           "m_vecRemnants": 6944,
-          "max_remnants": 6992,
-          "remnant_duration": 6988,
-          "teleport_distance": 6996
+          "max_remnants": 6996,
+          "remnant_duration": 6992,
+          "teleport_distance": 7000
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_FireRemnant_Immolation": {
+        "fields": {
+          "immolation_tick_interval": 6936
         },
         "metadata": [],
         "parent": null
@@ -40823,12 +42195,12 @@
       "CDOTA_Modifier_Item_DarkCarnival_Relic_FireRemnant_Travel": {
         "fields": {
           "burst_radius": 6948,
-          "damage": 6952,
           "long_travel_time": 6940,
           "m_flCurrentSpeed": 6960,
           "m_hRemnant": 6956,
           "m_vecHitEnemies": 6968,
           "path_radius": 6944,
+          "remnant_primary_pct": 6952,
           "travel_speed": 6936
         },
         "metadata": [],
@@ -40851,6 +42223,7 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_FluxRepulsor": {
         "fields": {
+          "bonus_knockback_radius": 6948,
           "push_damage_multiplier": 6944
         },
         "metadata": [],
@@ -40917,11 +42290,13 @@
       "CDOTA_Modifier_Item_DarkCarnival_Relic_FrostboundCompass": {
         "fields": {
           "cold_snap_bounce_radius": 6960,
+          "ice_wall_damage_pct": 6964,
+          "ice_wall_slow_pct": 6968,
           "icicle_damage_pct": 6944,
           "icicle_distance": 6956,
           "icicle_speed": 6948,
           "icicle_width": 6952,
-          "m_bFireCardinal": 6964
+          "m_bFireCardinal": 6972
         },
         "metadata": [],
         "parent": null
@@ -40949,11 +42324,21 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_GleamingHammer": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_GoblinsGreed": {
         "fields": {
           "max_bonus_gold": 6948,
           "min_bonus_gold": 6944
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_GoblinsGreed_Gold": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -41058,7 +42443,8 @@
       "CDOTA_Modifier_Item_DarkCarnival_Relic_HypnoticSalts": {
         "fields": {
           "duration_per_captain_kill": 6948,
-          "duration_per_kill": 6944
+          "duration_per_kill": 6944,
+          "max_bonus_duration_pct": 6952
         },
         "metadata": [],
         "parent": null
@@ -41170,7 +42556,8 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_KrawsOldFaithful_Image": {
         "fields": {
-          "image_raptor_factor_pct": 6940,
+          "image_damage_pct": 6944,
+          "image_radius_pct": 6940,
           "image_slash_delay": 6936
         },
         "metadata": [],
@@ -41255,8 +42642,10 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_MedicSpring": {
         "fields": {
+          "bonus_cast_range": 6992,
           "heal_pct": 6988,
           "m_bAirborne": 6980,
+          "m_bPendingLaunch": 6981,
           "m_hPassengers": 6944,
           "m_vDestination": 6968,
           "passenger_radius": 6984
@@ -41553,6 +42942,40 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_PulsarExplosion": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_PulsarExplosion_Hammer": {
+        "fields": {
+          "m_bLanded": 6940,
+          "m_bReturning": 6941,
+          "m_bTrailStarted": 7020,
+          "m_flDamage": 7004,
+          "m_flFlareDuration": 7012,
+          "m_flFlareRadius": 7008,
+          "m_flLastThinkTime": 6980,
+          "m_flPauseDuration": 7016,
+          "m_flRadius": 7000,
+          "m_flRange": 6992,
+          "m_flReturnTime": 6984,
+          "m_flSpeed": 6996,
+          "m_flTravelled": 6988,
+          "m_hHammer": 6936,
+          "m_hOutwardHits": 7040,
+          "m_hReturnHits": 7064,
+          "m_hSolarGuardianThinker": 7032,
+          "m_nFXIndex": 7088,
+          "m_nSolarGuardianEffectivenessPct": 7028,
+          "m_nSolarGuardianRadius": 7024,
+          "m_vDirection": 6944,
+          "m_vLastTrailLocation": 6968,
+          "m_vStart": 6956
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_Purification": {
         "fields": {
           "heal_to_damage_pct": 6952,
@@ -41583,7 +43006,8 @@
           "burn_interval": 6944,
           "burn_radius": 6940,
           "burn_regen_pct": 6936,
-          "m_flActiveThinkInterval": 6948
+          "m_flActiveThinkInterval": 6952,
+          "max_health_regen_pct": 6948
         },
         "metadata": [],
         "parent": null
@@ -41661,9 +43085,10 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_RedMistWarDrum_Call": {
         "fields": {
-          "armor_per_taunt": 6964,
-          "duration_per_taunt": 6960,
-          "m_vecTauntedEnemies": 6936
+          "armor_per_taunt": 6972,
+          "duration_per_taunt": 6968,
+          "m_vecTauntedEnemies": 6936,
+          "max_bonus_duration_pct": 6976
         },
         "metadata": [],
         "parent": null
@@ -41677,7 +43102,25 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_ResoundingGong": {
         "fields": {
+          "confusion_duration_pct": 6948,
           "radial_count": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_ResoundingGong_Madness": {
+        "fields": {
+          "confusion_attack_range_bonus": 6944,
+          "confusion_attack_range_min": 6948,
+          "confusion_attack_speed": 6940,
+          "confusion_damage_pct": 6936,
+          "confusion_fake_self_attack_lifetime": 6960,
+          "confusion_force_attack_buffer": 6956,
+          "confusion_movement_speed_pct": 6952,
+          "m_bYieldedForceAttack": 6968,
+          "m_hTarget": 6964,
+          "m_iOriginalAttackCapability": 6972,
+          "m_nOriginalProjectileSpeed": 6976
         },
         "metadata": [],
         "parent": null
@@ -41833,14 +43276,17 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud": {
         "fields": {
-          "duration_pct": 6948,
-          "evasion_pct": 6944
+          "barrier_pct": 6948,
+          "duration_pct": 6944
         },
         "metadata": [],
         "parent": null
       },
-      "CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud_Evasion": {
-        "fields": {},
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud_Barrier": {
+        "fields": {
+          "m_nBarrierMax": 6936,
+          "m_nBarrierRemaining": 6940
+        },
         "metadata": [],
         "parent": null
       },
@@ -41950,8 +43396,28 @@
         "metadata": [],
         "parent": null
       },
-      "CDOTA_Modifier_Item_DarkCarnival_Relic_SolarMirror": {
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_SolarBattery": {
         "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_SolarBattery_Active": {
+        "fields": {
+          "m_bHadLuminosityAttackBuff": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_SolarMirror": {
+        "fields": {
+          "charge_cooldown": 6956,
+          "charge_think_interval": 6960,
+          "m_bChargesEnabled": 6968,
+          "m_flActiveThinkInterval": 6964,
+          "sun_strike_bonus_radius": 6944,
+          "sun_strike_charges": 6952,
+          "sun_strike_delay": 6948
+        },
         "metadata": [],
         "parent": null
       },
@@ -41979,11 +43445,9 @@
           "burn_dps": 6940,
           "burn_duration": 6944,
           "burn_interval": 6948,
-          "chill_dps": 6956,
-          "chill_duration": 6964,
-          "chill_interval": 6960,
-          "chill_slow": 6952,
-          "m_vOtherPos": 6968,
+          "m_vOtherPos": 6960,
+          "meteor_burn_duration": 6956,
+          "meteor_damage": 6952,
           "radius": 6936
         },
         "metadata": [],
@@ -42219,6 +43683,13 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_SunwardArmor": {
+        "fields": {
+          "m_iReplacedAttackRecord": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_Supernova": {
         "fields": {
           "egg_duration": 6944
@@ -42254,8 +43725,15 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam": {
         "fields": {
+          "air_time": 6960,
+          "kick_chance_pct": 6964,
+          "kick_crit_pct": 6968,
+          "m_KickRecords": 7000,
+          "m_PunchRecords": 6976,
           "m_hSigil": 6948,
-          "m_nFXIndex": 6944
+          "m_nFXIndex": 6944,
+          "punch_chance_pct": 6952,
+          "punch_crit_pct": 6956
         },
         "metadata": [],
         "parent": null
@@ -42265,6 +43743,25 @@
           "attack_speed_slow": 6940,
           "movement_slow_pct": 6936,
           "physical_damage_amp_pct": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam_Launch": {
+        "fields": {
+          "m_bKick": 6936,
+          "m_flCurTime": 6944,
+          "m_flHeight": 6948,
+          "m_flPushLength": 6952,
+          "m_flStartZ": 6940,
+          "m_vDirection": 6956
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam_PunchVisual": {
+        "fields": {
+          "punch_air_height": 6936
         },
         "metadata": [],
         "parent": null
@@ -42345,7 +43842,10 @@
       "CDOTA_Modifier_Item_DarkCarnival_Relic_TrainingScope": {
         "fields": {
           "captain_agility_gain": 6944,
-          "captain_damage_gain": 6948
+          "captain_damage_gain": 6948,
+          "m_nCaptainsRound": 6956,
+          "m_nCaptainsThisRound": 6960,
+          "max_stacks_per_round": 6952
         },
         "metadata": [],
         "parent": null
@@ -42422,7 +43922,8 @@
           "explosion_damage_pct": 6952,
           "explosion_radius": 6948,
           "health_to_barrier_pct": 6944,
-          "m_flBarrier": 6956
+          "m_flBarrier": 6956,
+          "m_nMaxBarrier": 6960
         },
         "metadata": [],
         "parent": null
@@ -42431,7 +43932,8 @@
         "fields": {
           "bonus_movespeed_pct": 6944,
           "captain_kill_extension": 6948,
-          "kill_extension": 6952
+          "kill_extension": 6952,
+          "max_bonus_duration_pct": 6956
         },
         "metadata": [],
         "parent": null
@@ -42452,6 +43954,17 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_WhirlingDeath": {
         "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_WhirlingDeath_Armor": {
+        "fields": {
+          "armor_max_stacks": 6940,
+          "armor_per_stack": 6944,
+          "armor_stack_duration": 6936,
+          "hp_regen_per_stack": 6948,
+          "m_vecStackExpireTimes": 6952
+        },
         "metadata": [],
         "parent": null
       },
@@ -42491,6 +44004,8 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_WingmansBadge": {
         "fields": {
+          "max_rocket_fx_per_tick": 6952,
+          "max_spawned_wingmen": 6948,
           "wingman_count": 6944
         },
         "metadata": [],
@@ -42498,6 +44013,8 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_WingmansBadge_Barrage": {
         "fields": {
+          "m_flDamageMultiplier": 6948,
+          "m_nMaxRocketFXPerTick": 6952,
           "radius": 6936,
           "rocket_damage": 6944,
           "rockets_per_second": 6940
@@ -42534,14 +44051,27 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff": {
         "fields": {
-          "aura_radius": 6944
+          "base_damage": 6944,
+          "empower_pct": 6960,
+          "int_damage_pct": 6948,
+          "m_bBurnActive": 6964,
+          "m_flTimeSinceBurn": 6968,
+          "radius": 6952,
+          "tick_interval": 6956
         },
         "metadata": [],
         "parent": null
       },
-      "CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff_Aura": {
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff_Burn": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff_Empower": {
         "fields": {
-          "health_restoration_pct": 6936
+          "empower_duration": 6940,
+          "empower_pct": 6936,
+          "m_vecExpirationTimes": 6944
         },
         "metadata": [],
         "parent": null
@@ -47408,10 +48938,11 @@
           "damage_hp_pct": 6944,
           "damage_per_second": 6940,
           "damage_portion_pct": 6936,
+          "high_damage_speech_threshold": 6964,
           "m_bSpokeConcept": 7000,
           "m_flDamageInterval": 6956,
-          "m_hBuffCaster": 6968,
-          "m_hTriggerCaster": 6964,
+          "m_hBuffCaster": 6972,
+          "m_hTriggerCaster": 6968,
           "m_vecDamageTicks": 6976,
           "trigger_damage": 6948
         },
@@ -49571,7 +51102,9 @@
         "fields": {
           "allied_reduction_pct": 6944,
           "arena_kill_buff_damage_pct": 6936,
-          "arena_kill_buff_heal_pct": 6940
+          "arena_kill_buff_duration": 6948,
+          "arena_kill_buff_heal_pct": 6940,
+          "m_vecExpirationTimes": 6952
         },
         "metadata": [],
         "parent": null
@@ -49732,12 +51265,13 @@
       },
       "CDOTA_Modifier_Mars_Bulwark_Active_DC": {
         "fields": {
-          "attack_redirection_grace_distance": 6960,
-          "forced_movement_immunity": 6964,
+          "attack_redirection_grace_distance": 6964,
+          "bonus_armor": 6956,
+          "forced_movement_immunity": 6968,
           "forward_angle": 6944,
-          "m_vFacing": 6968,
+          "m_vFacing": 6972,
           "redirect_chance": 6936,
-          "redirect_close_range": 6956,
+          "redirect_close_range": 6960,
           "redirect_range": 6940,
           "redirect_speed_penatly": 6952,
           "side_angle": 6948
@@ -49822,7 +51356,7 @@
       },
       "CDOTA_Modifier_Mars_Dauntless_Effect_DC": {
         "fields": {
-          "m_nRegenBonusPct": 6936,
+          "m_flRegenBonusPct": 6936,
           "radius": 6952,
           "regen_pct_per_boss": 6948,
           "regen_pct_per_captain": 6944,
@@ -52877,7 +54411,28 @@
       },
       "CDOTA_Modifier_Ogre_Magi_Item_Multicast": {
         "fields": {
+          "multicast_radius": 6940,
           "strength_for_one_pct": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Ogre_Magi_Multicast_AbilityDraft": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Ogre_Magi_Multicast_AbilityDraft_Casts": {
+        "fields": {
+          "ability_draft_multicast_delay": 6972,
+          "m_hCastAbility": 6936,
+          "m_hLastTarget": 6944,
+          "m_hMainTarget": 6940,
+          "m_nCastsLeft": 6968,
+          "m_nFlagFilter": 6964,
+          "m_nTeamFilter": 6960,
+          "m_vCenter": 6948,
+          "multicast_radius": 6976
         },
         "metadata": [],
         "parent": null
@@ -53062,11 +54617,12 @@
       },
       "CDOTA_Modifier_Oracle_DivinersDeck_Intrinsic_DC": {
         "fields": {
-          "cards_pulled": 6996,
-          "enabled": 6992,
-          "gold_bonus_pct": 7004,
-          "int_bonus_pct": 7008,
-          "spell_amplification": 7000
+          "cards_pulled": 7020,
+          "enabled": 7016,
+          "gold_bonus_pct": 7032,
+          "int_bonus_pct": 7036,
+          "scepter_bonus_cards": 7024,
+          "spell_amplification": 7028
         },
         "metadata": [],
         "parent": null
@@ -54351,6 +55907,7 @@
       "CDOTA_Modifier_PrimalBeast_Pulverize": {
         "fields": {
           "animation_rate": 6968,
+          "m_bApplyingMotionControllers": 6974,
           "m_bHasBeenDestroyed": 6973,
           "m_bInterrupted": 6972,
           "m_flOffset": 6940,
@@ -56288,6 +57845,72 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_Sandstinger_BurrowStrike": {
+        "fields": {
+          "early_emerge_radius": 6940,
+          "m_flDistanceRemaining": 6960,
+          "m_vDirection": 6948,
+          "trail_interval": 6944,
+          "travel_speed": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Sandstinger_BurrowStrikeEmerge": {
+        "fields": {
+          "attack_damage_pct": 6944,
+          "emerge_animation_rate": 6940,
+          "emerge_delay": 6936,
+          "knockback_distance": 6956,
+          "knockback_height": 6960,
+          "radius": 6948,
+          "stun_duration": 6952
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Sandstinger_BurrowStrikeTelegraph": {
+        "fields": {
+          "m_nMarkerFXIndex": 6940,
+          "radius": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Sandstinger_Burrowed": {
+        "fields": {
+          "m_nInGroundFXIndex": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Sandstinger_CausticSlow": {
+        "fields": {
+          "caustic_slow_pct": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Sandstinger_TailSlam": {
+        "fields": {
+          "attack_damage_pct": 6944,
+          "impact_count": 6952,
+          "impact_delay": 6936,
+          "m_flLength": 6968,
+          "m_nTelegraphFXIndex": 6976,
+          "m_nTellFXIndex": 6972,
+          "m_vDirection": 6956,
+          "radius": 6940,
+          "stun_duration": 6948
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Sandstinger_Unburrowing": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_SatyrHellcaller_UnholyAura": {
         "fields": {
           "radius": 6936
@@ -57871,6 +59494,30 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_SlimeLauncher_AreaIgniteBurn": {
+        "fields": {
+          "armor_reduction": 6948,
+          "attack_damage_pct": 6936,
+          "burn_interval": 6940,
+          "m_flBurnDamage": 6952,
+          "slow_movement_speed_pct": 6944
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_SlimeLauncher_AreaIgniteThinker": {
+        "fields": {
+          "area_duration": 6940,
+          "area_tick_interval": 6944,
+          "linger_duration": 6948,
+          "m_bImpacted": 6952,
+          "m_nLaunchFXIndex": 6960,
+          "m_nMarkerFXIndex": 6956,
+          "radius": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_Smoke_Of_Deceit": {
         "fields": {
           "bonus_movement_speed": 6952,
@@ -58668,7 +60315,7 @@
       },
       "CDOTA_Modifier_Special_Mars_Spear_Burning_Trail_Burn_DC": {
         "fields": {
-          "shard_dps": 6936,
+          "m_flShardDPS": 6936,
           "shard_interval": 6944,
           "shard_move_slow_pct": 6940
         },
@@ -59028,7 +60675,8 @@
           "bonus_chance_duration": 6944,
           "bonus_chance_pct": 6940,
           "chance_pct": 6936,
-          "damage": 6948
+          "damage": 6948,
+          "debuff_immune_bonus_damage_pct": 6952
         },
         "metadata": [],
         "parent": null
@@ -61017,14 +62665,15 @@
       "CDOTA_Modifier_Tusk_WalrusKick_AirTime": {
         "fields": {
           "hp_threshold": 6936,
+          "m_bMotionInterrupted": 6968,
           "m_flCurTime": 6944,
-          "m_flEndTime": 6980,
+          "m_flEndTime": 6984,
           "m_flOldPitch": 6948,
           "m_flStartZ": 6940,
           "m_nRotations": 6964,
           "m_qRotation": 6952,
-          "m_vDirection": 6968,
-          "push_length": 6984
+          "m_vDirection": 6972,
+          "push_length": 6988
         },
         "metadata": [],
         "parent": null
@@ -61055,15 +62704,16 @@
       },
       "CDOTA_Modifier_Tusk_WalrusPunch_AirTime": {
         "fields": {
-          "air_time": 6984,
+          "air_time": 6988,
           "hp_threshold": 6936,
+          "m_bMotionInterrupted": 6968,
           "m_flCurTime": 6944,
-          "m_flEndTime": 6980,
+          "m_flEndTime": 6984,
           "m_flOldPitch": 6948,
           "m_flStartZ": 6940,
           "m_nRotations": 6964,
           "m_qRotation": 6952,
-          "m_vDirection": 6968
+          "m_vDirection": 6972
         },
         "metadata": [],
         "parent": null
@@ -63012,13 +64662,6 @@
         "metadata": [],
         "parent": null
       },
-      "CDOTA_Modifier_Windrunner_ShackleShot_DamageAmp_DC": {
-        "fields": {
-          "stun_damage_amp_pct": 6936
-        },
-        "metadata": [],
-        "parent": null
-      },
       "CDOTA_Modifier_Windrunner_ShackleShot_SelfDamageBuff": {
         "fields": {},
         "metadata": [],
@@ -63131,7 +64774,6 @@
       "CDOTA_Modifier_Windrunner_Windrun_DC": {
         "fields": {
           "m_bDispellable": 6940,
-          "m_nAuraFXIndex": 6944,
           "movespeed_bonus_pct": 6936
         },
         "metadata": [],
@@ -64316,6 +65958,13 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Unit_Bex_CosmicHorror": {
+        "fields": {
+          "m_ctRespawn": 6744
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Unit_Brewmaster_PrimalEarth": {
         "fields": {
           "m_nFXEarthAmbient1": 6744,
@@ -64354,23 +66003,34 @@
       },
       "CDOTA_Unit_Cogliacci": {
         "fields": {
-          "m_BoxBreakWaitEndTime": 7576,
+          "m_BoxBreakWaitEndTime": 7596,
+          "m_bAwaitingTransformedIntro": 7578,
           "m_bDefeated": 7515,
           "m_bDying": 7516,
+          "m_bEndingSceneStarted": 7576,
           "m_bHasEndingCameraYaw": 7522,
           "m_bHasLeveledUp": 7513,
+          "m_bHowlingMassRanOver": 7577,
           "m_bInVictorySequence": 7519,
           "m_bMovedToStartPosition": 7517,
           "m_bReturnHome": 7512,
+          "m_bTransformationHealComplete": 7580,
           "m_bTransformationPending": 7514,
           "m_bTransformationRideIssued": 7518,
+          "m_bTransformed": 7604,
+          "m_bTransformedIntroStarted": 7579,
           "m_bUsesTransformedHealth": 7521,
           "m_bVictoryPose": 7520,
           "m_flEndingCameraYaw": 7524,
+          "m_flFrustrationGestureStartTime": 7608,
+          "m_flTransformationReactionEndTime": 7584,
+          "m_flTransformedIntroEndTime": 7592,
+          "m_flTransformedIntroStartTime": 7588,
           "m_nAttackPatternIndex": 7492,
           "m_nCurrentAttacksBetweenRides": 7504,
           "m_nNumAttacksBeforeRide": 7508,
           "m_nPhaseIndex": 7496,
+          "m_nRunOverMadnessFX": 7600,
           "m_vForceRideLocation": 7480,
           "m_vHomePosition": 7456,
           "m_vLastRideLocation": 7468,
@@ -64379,6 +66039,11 @@
           "m_vRidePosS": 7432,
           "m_vRidePosW": 7444
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Unit_Cogliacci_HowlingMass": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -64488,6 +66153,11 @@
         "fields": {
           "m_flNextTreeHopTime": 7144
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Unit_DarkCarnival_NagaSiren": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -64692,6 +66362,11 @@
         "parent": null
       },
       "CDOTA_Unit_Hero_Beastmaster_Thunderhide": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Unit_Hero_Bex": {
         "fields": {},
         "metadata": [],
         "parent": null
@@ -65437,18 +67112,20 @@
       },
       "CDOTA_Unit_Morphling_Automaton": {
         "fields": {
-          "m_StrRingImpactTime": 7232,
+          "m_StrRingImpactTime": 7240,
           "m_TransformFinishTime": 7176,
           "m_bActivated": 7153,
           "m_bEnraged": 7180,
-          "m_bStrRingPending": 7228,
+          "m_bStrRingPending": 7236,
           "m_bStrTransformPending": 7172,
           "m_bTargetedBySpell": 7152,
+          "m_bTidalWavePending": 7204,
           "m_hReplicatingOtherHeroModel": 7144,
           "m_nAgiAdaptiveStrikeCasts": 7168,
+          "m_nMorphsCompleted": 7200,
           "m_nMorphsThisCycle": 7188,
           "m_nNextMorphIndex": 7196,
-          "m_nStrRingIndex": 7224
+          "m_nStrRingIndex": 7232
         },
         "metadata": [],
         "parent": null
@@ -65522,6 +67199,11 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Unit_Sandstinger": {
+        "fields": {},
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Unit_Scout": {
         "fields": {
           "m_bUnitRespawned": 6696,
@@ -65539,6 +67221,11 @@
         "fields": {
           "m_hOwningNPC": 6696
         },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Unit_SlimeLauncher": {
+        "fields": {},
         "metadata": [],
         "parent": null
       },
@@ -71037,6 +72724,39 @@
         "metadata": [],
         "parent": null
       },
+      "DarkCarnivalGameModeModifier_t": {
+        "fields": {
+          "m_CardImageName": 168,
+          "m_ExtraModifierParams": 208,
+          "m_bAllowedOnTrash": 232,
+          "m_bHidden": 144,
+          "m_bPermanent": 184,
+          "m_eEldritchSource": 240,
+          "m_eEliteType": 188,
+          "m_eModifierType": 16,
+          "m_flMeleeAttackRangeScale": 160,
+          "m_mapGameModeAttributes": 24,
+          "m_mapGameModeAttributesPerAscension": 288,
+          "m_mapGameModeAttributesPerRarity": 368,
+          "m_mapModifierFunctions": 64,
+          "m_mapModifierFunctionsPerAscension": 248,
+          "m_mapModifierFunctionsPerRarity": 328,
+          "m_mapModifierStates": 104,
+          "m_nEliteRequiredAscension": 236,
+          "m_nRequiredAscension": 244,
+          "m_sBlessingType": 152,
+          "m_sExtraModifierName": 200,
+          "m_sTitleLocToken": 192,
+          "m_unGameModeModifierID": 0
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
       "DarkCarnivalItemAffix_t": {
         "fields": {
           "m_hItem": 48,
@@ -71113,61 +72833,61 @@
       },
       "DarkCarnivalPlayerData_t": {
         "fields": {
-          "m_bBlessingFreeRerollsGranted": 1000,
-          "m_bEggKeeperDoubleOrNothing": 1048,
-          "m_bLastStandingInBigTopBrawl": 1050,
-          "m_bLifePurchasedThisRound": 581,
-          "m_bLoadingFinished": 1040,
-          "m_bOwesLifeForRevive": 1041,
-          "m_bReadyForStrategyTime": 621,
-          "m_bReadyToAdvance": 620,
-          "m_bScepterPurchased": 623,
-          "m_bShardPurchased": 622,
-          "m_bShopOpen": 632,
-          "m_bTomePurchasedThisRound": 580,
-          "m_bWonEggKeeperDoubleOrNothing": 1049,
-          "m_flLegendaryAffixChance": 712,
-          "m_flLifeCostReductionPct": 608,
-          "m_flTomeChance": 992,
-          "m_hActiveEventNPC": 648,
-          "m_hAffixViewerItem": 652,
-          "m_hAugmentSmithHeldItem": 1044,
-          "m_mapRoundArcanaCards": 872,
-          "m_mapRoundDeaths": 952,
-          "m_mapRoundKills": 912,
-          "m_nAutoReviveGoldCharged": 584,
-          "m_nBlessingFreeRerollsRemaining": 996,
-          "m_nCarnivalTickets": 616,
-          "m_nCarnivalTicketsEarned": 1008,
-          "m_nFavorFreeRerollsGranted": 1004,
-          "m_nFreeRerollsRemaining": 576,
-          "m_nGoldDebt": 600,
-          "m_nLastLimitedTimeOfferItem": 840,
-          "m_nLivesPuchased": 592,
-          "m_nLockedShopItemMask": 624,
-          "m_nMaxRespawnsBonus": 604,
-          "m_nRerollCost": 572,
-          "m_nRerollsPurchased": 596,
+          "m_bBlessingFreeRerollsGranted": 1008,
+          "m_bEggKeeperDoubleOrNothing": 1056,
+          "m_bLastStandingInBigTopBrawl": 1058,
+          "m_bLifePurchasedThisRound": 585,
+          "m_bLoadingFinished": 1048,
+          "m_bOwesLifeForRevive": 572,
+          "m_bReadyForStrategyTime": 625,
+          "m_bReadyToAdvance": 624,
+          "m_bScepterPurchased": 627,
+          "m_bShardPurchased": 626,
+          "m_bShopOpen": 636,
+          "m_bTomePurchasedThisRound": 584,
+          "m_bWonEggKeeperDoubleOrNothing": 1057,
+          "m_flLegendaryAffixChance": 720,
+          "m_flLifeCostReductionPct": 612,
+          "m_flTomeChance": 1000,
+          "m_hActiveEventNPC": 652,
+          "m_hAffixViewerItem": 656,
+          "m_hAugmentSmithHeldItem": 1052,
+          "m_mapRoundArcanaCards": 880,
+          "m_mapRoundDeaths": 960,
+          "m_mapRoundKills": 920,
+          "m_nAutoReviveGoldCharged": 588,
+          "m_nBlessingFreeRerollsRemaining": 1004,
+          "m_nCarnivalTickets": 620,
+          "m_nCarnivalTicketsEarned": 1016,
+          "m_nFavorFreeRerollsGranted": 1012,
+          "m_nFreeRerollsRemaining": 580,
+          "m_nGoldDebt": 604,
+          "m_nLastLimitedTimeOfferItem": 848,
+          "m_nLivesPuchased": 596,
+          "m_nLockedShopItemMask": 628,
+          "m_nMaxRespawnsBonus": 608,
+          "m_nRerollCost": 576,
+          "m_nRerollsPurchased": 600,
           "m_nRespawnsLeft": 568,
-          "m_nSelectedSouvenir": 612,
-          "m_nShopRollCount": 628,
-          "m_nTomesPuchased": 588,
-          "m_sPlayerWarning": 656,
-          "m_vIntroDestination": 636,
-          "m_vecActiveArcanaCards": 848,
-          "m_vecAutoCombineAllowedRecipes": 816,
+          "m_nSelectedSouvenir": 616,
+          "m_nShopRollCount": 632,
+          "m_nTomesPuchased": 592,
+          "m_sPlayerWarning": 664,
+          "m_vIntroDestination": 640,
+          "m_vecActiveArcanaCards": 856,
+          "m_vecAutoCombineAllowedRecipes": 824,
           "m_vecEnchantmentScrollOffers": 152,
-          "m_vecItemPool": 688,
-          "m_vecItemsInSellback": 664,
+          "m_vecItemPool": 696,
+          "m_vecItemsInSellback": 672,
           "m_vecLimitedTimeOffers": 256,
-          "m_vecLockedShopItemsSinceRoll": 792,
+          "m_vecLockedShopItemsSinceRoll": 800,
           "m_vecRecipes": 360,
           "m_vecRelics": 464,
-          "m_vecSeenNotBoughtShopItems": 768,
-          "m_vecSeenSouvenirs": 1016,
+          "m_vecSeenNotBoughtShopItems": 776,
+          "m_vecSeenSouvenirs": 1024,
           "m_vecShopItems": 48,
-          "m_vecShopItemsRolledThisRound": 744,
-          "m_vecSkippedShopItems": 720
+          "m_vecShopItemsRolledThisRound": 752,
+          "m_vecSkippedShopItems": 728
         },
         "metadata": [],
         "parent": null
@@ -71175,6 +72895,7 @@
       "DarkCarnivalPlayerEventOptions_t": {
         "fields": {
           "m_bInteracted": 48,
+          "m_bShowPointer": 49,
           "m_vecEventOptions": 56
         },
         "metadata": [],
@@ -71193,20 +72914,6 @@
           "m_unEldritchModifierID": 52
         },
         "metadata": [],
-        "parent": null
-      },
-      "DarkCarnivalRewardSplit_t": {
-        "fields": {
-          "m_nEndOfRoundPct": 0,
-          "m_nKillsPct": 4,
-          "m_nStarsPct": 8
-        },
-        "metadata": [
-          {
-            "name": "MGetKV3ClassDefaults",
-            "type": "Unknown"
-          }
-        ],
         "parent": null
       },
       "DarkCarnivalRoundProgress_t": {
@@ -71272,26 +72979,27 @@
       },
       "DataTeamPlayer_t": {
         "fields": {
-          "m_CourierController": 4400,
-          "m_NeutralChoices": 4056,
+          "m_CourierController": 4464,
+          "m_NeutralChoices": 4120,
           "m_PreGameInventory": 288,
-          "m_bIsGuidePlayer": 4013,
-          "m_bIsNewPlayer": 4012,
+          "m_bIsGuidePlayer": 4077,
+          "m_bIsNewPlayer": 4076,
           "m_fHealing": 220,
           "m_fRegeneratedHealth": 224,
           "m_fStuns": 216,
           "m_fSuggestedAbilityWeights": 652,
+          "m_fSuggestedTalentWeights": 704,
           "m_flBuybackCooldownTime": 200,
           "m_flBuybackCostTime": 208,
           "m_flBuybackGoldLimitTime": 204,
           "m_flCustomBuybackCooldown": 212,
           "m_flCustomStats": 128,
-          "m_flDamageByTypeReceivedPostReduction": 3948,
-          "m_flDamageByTypeReceivedPreReduction": 3936,
+          "m_flDamageByTypeReceivedPostReduction": 4012,
+          "m_flDamageByTypeReceivedPreReduction": 4000,
           "m_flHeroDamage": 268,
-          "m_flOutgoingDamageByTypePostReduction": 3972,
-          "m_flOutgoingDamageByTypePreReduction": 3960,
-          "m_flSuggestedHeroesWeights": 3892,
+          "m_flOutgoingDamageByTypePostReduction": 4036,
+          "m_flOutgoingDamageByTypePreReduction": 4024,
+          "m_flSuggestedHeroesWeights": 3956,
           "m_flTowerDamage": 272,
           "m_hCameraTarget": 236,
           "m_hOverrideSelectionEntity": 240,
@@ -71302,55 +73010,56 @@
           "m_iClaimedDenyCount": 172,
           "m_iClaimedMissCount": 176,
           "m_iComebackGold": 108,
-          "m_iCommandsIssued": 3992,
+          "m_iCommandsIssued": 4056,
           "m_iCourierGold": 88,
-          "m_iCourierKills": 4044,
+          "m_iCourierKills": 4108,
           "m_iCreepDenyGold": 120,
           "m_iCreepKillGold": 76,
           "m_iCreepsStacked": 252,
           "m_iDenyCount": 152,
           "m_iExperimental2Gold": 116,
           "m_iExperimentalGold": 112,
-          "m_iGoldLostToDeath": 4008,
-          "m_iGoldSpentOnBuybacks": 4004,
-          "m_iGoldSpentOnConsumables": 3996,
-          "m_iGoldSpentOnItems": 4000,
+          "m_iGoldLostToDeath": 4072,
+          "m_iGoldSpentOnBuybacks": 4068,
+          "m_iGoldSpentOnConsumables": 4060,
+          "m_iGoldSpentOnItems": 4064,
           "m_iGoldSpentOnSupport": 264,
           "m_iHeroKillGold": 72,
           "m_iIncomeGold": 132,
           "m_iLastHitCount": 156,
           "m_iLastHitMultikill": 164,
           "m_iLastHitStreak": 160,
-          "m_iLotusesTaken": 4036,
+          "m_iLotusesTaken": 4100,
           "m_iMidasGold": 144,
           "m_iMissCount": 180,
           "m_iNearbyCreepDeathCount": 168,
           "m_iNetWorth": 148,
           "m_iNeutralKillGold": 84,
-          "m_iNeutralTokensFound": 4028,
+          "m_iNeutralTokensFound": 4092,
           "m_iObserverWardsPlaced": 244,
           "m_iOtherGold": 104,
-          "m_iPlayerSteamID": 4016,
+          "m_iPlayerSteamID": 4080,
           "m_iReliableGold": 48,
           "m_iRoshanGold": 96,
           "m_iRoshanKills": 232,
           "m_iRunePickups": 260,
           "m_iSentryWardsPlaced": 248,
           "m_iSharedGold": 68,
-          "m_iSmokesUsed": 4024,
+          "m_iSmokesUsed": 4088,
           "m_iStartingPosition": 56,
           "m_iSuggestedAbilities": 632,
-          "m_iSuggestedGeneralItems": 3532,
-          "m_iSuggestedHeroes": 3852,
-          "m_iSuggestedItemOptions": 1532,
-          "m_iSuggestedItemSequence": 732,
-          "m_iSuggestedItemSequenceVariants": 932,
-          "m_iSuggestedNeutralEnhancements": 3812,
-          "m_iSuggestedNeutralTrinkets": 3772,
-          "m_iSuggestedPregameItems": 672,
+          "m_iSuggestedGeneralItems": 3596,
+          "m_iSuggestedHeroes": 3916,
+          "m_iSuggestedItemOptions": 1596,
+          "m_iSuggestedItemSequence": 796,
+          "m_iSuggestedItemSequenceVariants": 996,
+          "m_iSuggestedNeutralEnhancements": 3876,
+          "m_iSuggestedNeutralTrinkets": 3836,
+          "m_iSuggestedPregameItems": 736,
+          "m_iSuggestedTalents": 672,
           "m_iSummonKillGold": 80,
           "m_iTPScrollsPurchased": 124,
-          "m_iTormentorKills": 4040,
+          "m_iTormentorKills": 4104,
           "m_iTotalEarnedGold": 60,
           "m_iTotalEarnedXP": 64,
           "m_iTowerKills": 228,
@@ -71358,18 +73067,18 @@
           "m_iWardKillGold": 136,
           "m_iWardsDestroyed": 280,
           "m_iWardsPurchased": 276,
-          "m_iWatchersTaken": 4032,
-          "m_iWisdomShrinesTaken": 3932,
-          "m_nAcquiredMadstone": 4048,
-          "m_nCurrentMadstone": 4052,
+          "m_iWatchersTaken": 4096,
+          "m_iWisdomShrinesTaken": 3996,
+          "m_nAcquiredMadstone": 4112,
+          "m_nCurrentMadstone": 4116,
           "m_nKillsPerOpposingTeamMember": 536,
           "m_nPossibleHeroFacetSelection": 192,
           "m_nPossibleHeroSelection": 184,
-          "m_nSelectedBlessing": 4984,
-          "m_quickBuyController": 4592,
-          "m_uOverworldFortune": 3988,
-          "m_uSelectedOverworldID": 3984,
-          "m_uSelectedOverworldTokenRewards": 3985
+          "m_nSelectedBlessing": 5048,
+          "m_quickBuyController": 4656,
+          "m_uOverworldFortune": 4052,
+          "m_uSelectedOverworldID": 4048,
+          "m_uSelectedOverworldTokenRewards": 4049
         },
         "metadata": [],
         "parent": null
@@ -77574,6 +79283,7 @@
       "EDarkCarnivalAchievementCondition": {
         "alignment": 4,
         "members": {
+          "EDarkCarnivalAchievementCondition_BeatAghanim": 11,
           "EDarkCarnivalAchievementCondition_BeatMode": 1,
           "EDarkCarnivalAchievementCondition_BeatWithAllRoomStars": 7,
           "EDarkCarnivalAchievementCondition_BeatWithHero": 4,
@@ -77582,6 +79292,7 @@
           "EDarkCarnivalAchievementCondition_LastStandingInBigTopBrawl": 10,
           "EDarkCarnivalAchievementCondition_None": 0,
           "EDarkCarnivalAchievementCondition_ReachAbilityLevel": 8,
+          "EDarkCarnivalAchievementCondition_ReachAghanim": 12,
           "EDarkCarnivalAchievementCondition_WinEggKeeperDoubleOrNothing": 9
         },
         "type": "uint32"
@@ -77708,9 +79419,10 @@
       "EDarkCarnivalLimitedTimeSlotType": {
         "alignment": 4,
         "members": {
-          "EDarkCarnivalLimitedTimeSlotType_AugmentTool": 3,
+          "EDarkCarnivalLimitedTimeSlotType_AugmentCleanser": 5,
+          "EDarkCarnivalLimitedTimeSlotType_AugmentUpgrader": 3,
           "EDarkCarnivalLimitedTimeSlotType_Item": 0,
-          "EDarkCarnivalLimitedTimeSlotType_MAX": 5,
+          "EDarkCarnivalLimitedTimeSlotType_MAX": 6,
           "EDarkCarnivalLimitedTimeSlotType_Shard": 4,
           "EDarkCarnivalLimitedTimeSlotType_Souvenir": 1,
           "EDarkCarnivalLimitedTimeSlotType_SouvenirUpgrade": 2
@@ -78260,16 +79972,26 @@
         "members": {
           "EEnemyEliteType_Bulwark": 7,
           "EEnemyEliteType_Burning": 3,
-          "EEnemyEliteType_Count": 10,
+          "EEnemyEliteType_Clumsy": 15,
+          "EEnemyEliteType_Count": 20,
+          "EEnemyEliteType_Decay": 13,
+          "EEnemyEliteType_Disable": 10,
+          "EEnemyEliteType_Drunk": 17,
+          "EEnemyEliteType_Explosive": 16,
           "EEnemyEliteType_ExtraFast": 1,
           "EEnemyEliteType_ExtraStrong": 0,
           "EEnemyEliteType_Flicker": 6,
           "EEnemyEliteType_Freezing": 4,
+          "EEnemyEliteType_Frenzy": 11,
+          "EEnemyEliteType_Glimmer": 14,
           "EEnemyEliteType_Invalid": -1,
           "EEnemyEliteType_Meteoric": 5,
+          "EEnemyEliteType_Revival": 12,
           "EEnemyEliteType_Shell": 8,
           "EEnemyEliteType_Shock": 2,
-          "EEnemyEliteType_Swarm": 9
+          "EEnemyEliteType_Stone": 18,
+          "EEnemyEliteType_Swarm": 9,
+          "EEnemyEliteType_Unstable": 19
         },
         "type": "uint32"
       },
@@ -82335,6 +84057,11 @@
         },
         "type": "uint32"
       },
+      "___0b_": {
+        "alignment": 0,
+        "members": {},
+        "type": "unknown"
+      },
       "attackfail": {
         "alignment": 4,
         "members": {
@@ -83047,454 +84774,6 @@
           "SOUNDCTRL_STOP": 2
         },
         "type": "uint32"
-      },
-      "special_bonus_unique_rubick_8": {
-        "alignment": 0,
-        "members": {
-          "\u0010": 0,
-          "\u0010\u0001� \\\u0005": 0,
-          "\u0010\u0002� \\\u0005": 0,
-          "\u0010\u0003� \\\u0005": 0,
-          "\u0010\u0004� \\\u0005": 0,
-          "\u0010\u0005� \\\u0005": 0,
-          "\u0010\u0006� \\\u0005": 0,
-          "\u0010\u0007� \\\u0005": 0,
-          "\u0010\b� \\\u0005": 0,
-          "\u0010\t� \\\u0005": 0,
-          "\u0010\n� \\\u0005": 0,
-          "\u0010\u000b� \\\u0005": 0,
-          "\u0010\f� \\\u0005": 0,
-          "\u0010\r� \\\u0005": 0,
-          "\u0010\u000e� \\\u0005": 0,
-          "\u0010\u000f� \\\u0005": 0,
-          "\u0010\u0010� \\\u0005": 0,
-          "\u0010f� \\\u0005": 0,
-          "\u0010g� \\\u0005": 0,
-          "\u0010h� \\\u0005": 0,
-          "\u0010i� \\\u0005": 0,
-          "\u0010j� \\\u0005": 0,
-          "\u0010k� \\\u0005": 0,
-          "\u0010l� \\\u0005": 0,
-          "\u0010m� \\\u0005": 0,
-          "\u0010n� \\\u0005": 0,
-          "\u0010o� \\\u0005": 0,
-          "\u0010p� \\\u0005": 0,
-          "\u0010q� \\\u0005": 0,
-          "\u0010r� \\\u0005": 0,
-          "\u0010s� \\\u0005": 0,
-          "\u0010t� \\\u0005": 0,
-          "\u0010u� \\\u0005": 0,
-          "\u0010v� \\\u0005": 0,
-          "\u0010w� \\\u0005": 0,
-          "\u0010x� \\\u0005": 0,
-          "\u0010y� \\\u0005": 0,
-          "\u0010z� \\\u0005": 0,
-          "\u0010{� \\\u0005": 0,
-          "\u0010|� \\\u0005": 0,
-          "\u0010}� \\\u0005": 0,
-          "\u0010~� \\\u0005": 0,
-          "\u0010� \\\u0005": 0,
-          "\u0010¢ \\\u0005": 0,
-          "\u0010â \\\u0005": 0,
-          "\u0010Ģ \\\u0005": 0,
-          "\u0010Ţ \\\u0005": 0,
-          "\u0010Ƣ \\\u0005": 0,
-          "\u0010Ǣ \\\u0005": 0,
-          "\u0010Ȣ \\\u0005": 0,
-          "\u0010ɢ \\\u0005": 0,
-          "\u0010ʢ \\\u0005": 0,
-          "\u0010ˢ \\\u0005": 0,
-          "\u0010̢ \\\u0005": 0,
-          "\u0010͢ \\\u0005": 0,
-          "\u0010΢ \\\u0005": 0,
-          "\u0010Ϣ \\\u0005": 0,
-          "\u0010Т \\\u0005": 0,
-          "\u0010Ѣ \\\u0005": 0,
-          "\u0010Ң \\\u0005": 0,
-          "\u0010Ӣ \\\u0005": 0,
-          "\u0010Ԣ \\\u0005": 0,
-          "\u0010բ \\\u0005": 0,
-          "\u0010֢ \\\u0005": 0,
-          "\u0010ע \\\u0005": 0,
-          "\u0010آ \\\u0005": 0,
-          "\u0010٢ \\\u0005": 0,
-          "\u0010ڢ \\\u0005": 0,
-          "\u0010ۢ \\\u0005": 0,
-          "\u0010ܢ \\\u0005": 0,
-          "\u0010ݢ \\\u0005": 0,
-          "\u0010ޢ \\\u0005": 0,
-          "\u0010ߢ \\\u0005": 0,
-          "\u0010� \\\u0005": 0,
-          "\u0010�� \\\u0005": 0,
-          "0": 0,
-          "0\u0001� \\\u0005": 0,
-          "0\u0002� \\\u0005": 0,
-          "0\u0003� \\\u0005": 0,
-          "0\u0004� \\\u0005": 0,
-          "0\u0005� \\\u0005": 0,
-          "0\u0006� \\\u0005": 0,
-          "0\u0007� \\\u0005": 0,
-          "0\b� \\\u0005": 0,
-          "0\t� \\\u0005": 0,
-          "0\n� \\\u0005": 0,
-          "0\u000b� \\\u0005": 0,
-          "0\f� \\\u0005": 0,
-          "0\r� \\\u0005": 0,
-          "0\u000e� \\\u0005": 0,
-          "0\u000f� \\\u0005": 0,
-          "0\u0010� \\\u0005": 0,
-          "0f� \\\u0005": 0,
-          "0g� \\\u0005": 0,
-          "0h� \\\u0005": 0,
-          "0i� \\\u0005": 0,
-          "0j� \\\u0005": 0,
-          "0k� \\\u0005": 0,
-          "0l� \\\u0005": 0,
-          "0m� \\\u0005": 0,
-          "0n� \\\u0005": 0,
-          "0o� \\\u0005": 0,
-          "0p� \\\u0005": 0,
-          "0q� \\\u0005": 0,
-          "0r� \\\u0005": 0,
-          "0s� \\\u0005": 0,
-          "0t� \\\u0005": 0,
-          "0u� \\\u0005": 0,
-          "0v� \\\u0005": 0,
-          "0w� \\\u0005": 0,
-          "0x� \\\u0005": 0,
-          "0y� \\\u0005": 0,
-          "0z� \\\u0005": 0,
-          "0{� \\\u0005": 0,
-          "0|� \\\u0005": 0,
-          "0}� \\\u0005": 0,
-          "0~� \\\u0005": 0,
-          "0� \\\u0005": 0,
-          "0¢ \\\u0005": 0,
-          "0â \\\u0005": 0,
-          "0Ģ \\\u0005": 0,
-          "0Ţ \\\u0005": 0,
-          "0Ƣ \\\u0005": 0,
-          "0Ǣ \\\u0005": 0,
-          "0Ȣ \\\u0005": 0,
-          "0ɢ \\\u0005": 0,
-          "0ʢ \\\u0005": 0,
-          "0ˢ \\\u0005": 0,
-          "0̢ \\\u0005": 0,
-          "0͢ \\\u0005": 0,
-          "0΢ \\\u0005": 0,
-          "0Ϣ \\\u0005": 0,
-          "0Т \\\u0005": 0,
-          "0Ѣ \\\u0005": 0,
-          "0Ң \\\u0005": 0,
-          "0Ӣ \\\u0005": 0,
-          "0Ԣ \\\u0005": 0,
-          "0բ \\\u0005": 0,
-          "0֢ \\\u0005": 0,
-          "0ע \\\u0005": 0,
-          "0آ \\\u0005": 0,
-          "0٢ \\\u0005": 0,
-          "0ڢ \\\u0005": 0,
-          "0ۢ \\\u0005": 0,
-          "0ܢ \\\u0005": 0,
-          "0ݢ \\\u0005": 0,
-          "0ޢ \\\u0005": 0,
-          "0ߢ \\\u0005": 0,
-          "0� \\\u0005": 0,
-          "0�� \\\u0005": 0,
-          "P": 0,
-          "P\u0001� \\\u0005": 0,
-          "P\u0002� \\\u0005": 0,
-          "P\u0003� \\\u0005": 0,
-          "P\u0004� \\\u0005": 0,
-          "P\u0005� \\\u0005": 0,
-          "P\u0006� \\\u0005": 0,
-          "P\u0007� \\\u0005": 0,
-          "P\b� \\\u0005": 0,
-          "P\t� \\\u0005": 0,
-          "P\n� \\\u0005": 0,
-          "P\u000b� \\\u0005": 0,
-          "P\f� \\\u0005": 0,
-          "P\r� \\\u0005": 0,
-          "P\u000e� \\\u0005": 0,
-          "P\u000f� \\\u0005": 0,
-          "P\u0010� \\\u0005": 0,
-          "Pf� \\\u0005": 0,
-          "Pg� \\\u0005": 0,
-          "Ph� \\\u0005": 0,
-          "Pi� \\\u0005": 0,
-          "Pj� \\\u0005": 0,
-          "Pk� \\\u0005": 0,
-          "Pl� \\\u0005": 0,
-          "Pm� \\\u0005": 0,
-          "Pn� \\\u0005": 0,
-          "Po� \\\u0005": 0,
-          "Pp� \\\u0005": 0,
-          "Pq� \\\u0005": 0,
-          "Pr� \\\u0005": 0,
-          "Ps� \\\u0005": 0,
-          "Pt� \\\u0005": 0,
-          "Pu� \\\u0005": 0,
-          "Pv� \\\u0005": 0,
-          "Pw� \\\u0005": 0,
-          "Px� \\\u0005": 0,
-          "Py� \\\u0005": 0,
-          "Pz� \\\u0005": 0,
-          "P{� \\\u0005": 0,
-          "P|� \\\u0005": 0,
-          "P}� \\\u0005": 0,
-          "P~� \\\u0005": 0,
-          "P� \\\u0005": 0,
-          "P¢ \\\u0005": 0,
-          "Pâ \\\u0005": 0,
-          "PĢ \\\u0005": 0,
-          "PŢ \\\u0005": 0,
-          "PƢ \\\u0005": 0,
-          "PǢ \\\u0005": 0,
-          "PȢ \\\u0005": 0,
-          "Pɢ \\\u0005": 0,
-          "Pʢ \\\u0005": 0,
-          "Pˢ \\\u0005": 0,
-          "P̢ \\\u0005": 0,
-          "P͢ \\\u0005": 0,
-          "P΢ \\\u0005": 0,
-          "PϢ \\\u0005": 0,
-          "PТ \\\u0005": 0,
-          "PѢ \\\u0005": 0,
-          "PҢ \\\u0005": 0,
-          "PӢ \\\u0005": 0,
-          "PԢ \\\u0005": 0,
-          "Pբ \\\u0005": 0,
-          "P֢ \\\u0005": 0,
-          "Pע \\\u0005": 0,
-          "Pآ \\\u0005": 0,
-          "P٢ \\\u0005": 0,
-          "Pڢ \\\u0005": 0,
-          "Pۢ \\\u0005": 0,
-          "Pܢ \\\u0005": 0,
-          "Pݢ \\\u0005": 0,
-          "Pޢ \\\u0005": 0,
-          "Pߢ \\\u0005": 0,
-          "P� \\\u0005": 0,
-          "P�� \\\u0005": 0,
-          "p": 0,
-          "p\u0001� \\\u0005": 0,
-          "p\u0002� \\\u0005": 0,
-          "p\u0003� \\\u0005": 0,
-          "p\u0004� \\\u0005": 0,
-          "p\u0005� \\\u0005": 0,
-          "p\u0006� \\\u0005": 0,
-          "p\u0007� \\\u0005": 0,
-          "p\b� \\\u0005": 0,
-          "p\t� \\\u0005": 0,
-          "p\n� \\\u0005": 0,
-          "p\u000b� \\\u0005": 0,
-          "p\f� \\\u0005": 0,
-          "p\r� \\\u0005": 0,
-          "p\u000e� \\\u0005": 0,
-          "p\u000f� \\\u0005": 0,
-          "p\u0010� \\\u0005": 0,
-          "pe� \\\u0005": 0,
-          "pf� \\\u0005": 0,
-          "pg� \\\u0005": 0,
-          "ph� \\\u0005": 0,
-          "pi� \\\u0005": 0,
-          "pj� \\\u0005": 0,
-          "pk� \\\u0005": 0,
-          "pl� \\\u0005": 0,
-          "pm� \\\u0005": 0,
-          "pn� \\\u0005": 0,
-          "po� \\\u0005": 0,
-          "pp� \\\u0005": 0,
-          "pq� \\\u0005": 0,
-          "pr� \\\u0005": 0,
-          "ps� \\\u0005": 0,
-          "pt� \\\u0005": 0,
-          "pu� \\\u0005": 0,
-          "pv� \\\u0005": 0,
-          "pw� \\\u0005": 0,
-          "px� \\\u0005": 0,
-          "py� \\\u0005": 0,
-          "pz� \\\u0005": 0,
-          "p{� \\\u0005": 0,
-          "p|� \\\u0005": 0,
-          "p}� \\\u0005": 0,
-          "p~� \\\u0005": 0,
-          "p� \\\u0005": 0,
-          "p¢ \\\u0005": 0,
-          "pâ \\\u0005": 0,
-          "pĢ \\\u0005": 0,
-          "pŢ \\\u0005": 0,
-          "pƢ \\\u0005": 0,
-          "pǢ \\\u0005": 0,
-          "pȢ \\\u0005": 0,
-          "pɢ \\\u0005": 0,
-          "pʢ \\\u0005": 0,
-          "pˢ \\\u0005": 0,
-          "p̢ \\\u0005": 0,
-          "p͢ \\\u0005": 0,
-          "p΢ \\\u0005": 0,
-          "pϢ \\\u0005": 0,
-          "pТ \\\u0005": 0,
-          "pѢ \\\u0005": 0,
-          "pҢ \\\u0005": 0,
-          "pӢ \\\u0005": 0,
-          "pԢ \\\u0005": 0,
-          "pբ \\\u0005": 0,
-          "p֢ \\\u0005": 0,
-          "pע \\\u0005": 0,
-          "pآ \\\u0005": 0,
-          "p٢ \\\u0005": 0,
-          "pڢ \\\u0005": 0,
-          "pۢ \\\u0005": 0,
-          "pܢ \\\u0005": 0,
-          "pݢ \\\u0005": 0,
-          "pޢ \\\u0005": 0,
-          "pߢ \\\u0005": 0,
-          "p� \\\u0005": 0,
-          "p�� \\\u0005": 0,
-          "Ѐ� \\\u0005": 0,
-          "Ё� \\\u0005": 0,
-          "Ђ� \\\u0005": 0,
-          "Ѓ� \\\u0005": 0,
-          "Є� \\\u0005": 0,
-          "Ѕ� \\\u0005": 0,
-          "І� \\\u0005": 0,
-          "Ї� \\\u0005": 0,
-          "Ј� \\\u0005": 0,
-          "Љ� \\\u0005": 0,
-          "Њ� \\\u0005": 0,
-          "Ћ� \\\u0005": 0,
-          "Ќ� \\\u0005": 0,
-          "Ѝ� \\\u0005": 0,
-          "Ў� \\\u0005": 0,
-          "Џ� \\\u0005": 0,
-          "А� \\\u0005": 0,
-          "Б� \\\u0005": 0,
-          "В� \\\u0005": 0,
-          "Г� \\\u0005": 0,
-          "Д� \\\u0005": 0,
-          "Е� \\\u0005": 0,
-          "Ж� \\\u0005": 0,
-          "З� \\\u0005": 0,
-          "И� \\\u0005": 0,
-          "Й� \\\u0005": 0,
-          "К� \\\u0005": 0,
-          "Л� \\\u0005": 0,
-          "М� \\\u0005": 0,
-          "Н� \\\u0005": 0,
-          "О� \\\u0005": 0,
-          "П� \\\u0005": 0,
-          "Р� \\\u0005": 0,
-          "С� \\\u0005": 0,
-          "Т� \\\u0005": 0,
-          "У� \\\u0005": 0,
-          "Ф� \\\u0005": 0,
-          "Х� \\\u0005": 0,
-          "Ц� \\\u0005": 0,
-          "Ч� \\\u0005": 0,
-          "Ш� \\\u0005": 0,
-          "Щ� \\\u0005": 0,
-          "Ъ� \\\u0005": 0,
-          "Ы� \\\u0005": 0,
-          "Ь� \\\u0005": 0,
-          "Э� \\\u0005": 0,
-          "Ю� \\\u0005": 0,
-          "Я� \\\u0005": 0,
-          "а� \\\u0005": 0,
-          "б� \\\u0005": 0,
-          "в� \\\u0005": 0,
-          "г� \\\u0005": 0,
-          "д� \\\u0005": 0,
-          "е� \\\u0005": 0,
-          "ж� \\\u0005": 0,
-          "з� \\\u0005": 0,
-          "и� \\\u0005": 0,
-          "й� \\\u0005": 0,
-          "к� \\\u0005": 0,
-          "л� \\\u0005": 0,
-          "м� \\\u0005": 0,
-          "н� \\\u0005": 0,
-          "о� \\\u0005": 0,
-          "п� \\\u0005": 0,
-          "�": 0,
-          "�\u0001� \\\u0005": 0,
-          "�\u0002� \\\u0005": 0,
-          "�\u0003� \\\u0005": 0,
-          "�\u0004� \\\u0005": 0,
-          "�\u0005� \\\u0005": 0,
-          "�\u0006� \\\u0005": 0,
-          "�\u0007� \\\u0005": 0,
-          "�\b� \\\u0005": 0,
-          "�\t� \\\u0005": 0,
-          "�\n� \\\u0005": 0,
-          "�\u000b� \\\u0005": 0,
-          "�\f� \\\u0005": 0,
-          "�\r� \\\u0005": 0,
-          "�\u000e� \\\u0005": 0,
-          "�\u000f� \\\u0005": 0,
-          "�\u0010� \\\u0005": 0,
-          "� \\\u0005": 0,
-          "�e� \\\u0005": 0,
-          "�f� \\\u0005": 0,
-          "�g� \\\u0005": 0,
-          "�h� \\\u0005": 0,
-          "�i� \\\u0005": 0,
-          "�j� \\\u0005": 0,
-          "�k� \\\u0005": 0,
-          "�l� \\\u0005": 0,
-          "�m� \\\u0005": 0,
-          "�n� \\\u0005": 0,
-          "�o� \\\u0005": 0,
-          "�p� \\\u0005": 0,
-          "�q� \\\u0005": 0,
-          "�r� \\\u0005": 0,
-          "�s� \\\u0005": 0,
-          "�t� \\\u0005": 0,
-          "�u� \\\u0005": 0,
-          "�v� \\\u0005": 0,
-          "�w� \\\u0005": 0,
-          "�x� \\\u0005": 0,
-          "�y� \\\u0005": 0,
-          "�z� \\\u0005": 0,
-          "�{� \\\u0005": 0,
-          "�|� \\\u0005": 0,
-          "�}� \\\u0005": 0,
-          "�~� \\\u0005": 0,
-          "�� \\\u0005": 0,
-          "�¢ \\\u0005": 0,
-          "�â \\\u0005": 0,
-          "�Ģ \\\u0005": 0,
-          "�Ţ \\\u0005": 0,
-          "�Ƣ \\\u0005": 0,
-          "�Ǣ \\\u0005": 0,
-          "�Ȣ \\\u0005": 0,
-          "�ɢ \\\u0005": 0,
-          "�ʢ \\\u0005": 0,
-          "�ˢ \\\u0005": 0,
-          "�̢ \\\u0005": 0,
-          "�͢ \\\u0005": 0,
-          "�΢ \\\u0005": 0,
-          "�Ϣ \\\u0005": 0,
-          "�Т \\\u0005": 0,
-          "�Ѣ \\\u0005": 0,
-          "�Ң \\\u0005": 0,
-          "�Ӣ \\\u0005": 0,
-          "�Ԣ \\\u0005": 0,
-          "�բ \\\u0005": 0,
-          "�֢ \\\u0005": 0,
-          "�ע \\\u0005": 0,
-          "�آ \\\u0005": 0,
-          "�٢ \\\u0005": 0,
-          "�ڢ \\\u0005": 0,
-          "�ۢ \\\u0005": 0,
-          "�ܢ \\\u0005": 0,
-          "�ݢ \\\u0005": 0,
-          "�ޢ \\\u0005": 0,
-          "�ߢ \\\u0005": 0,
-          "�� \\\u0005": 0,
-          "��� \\\u0005": 0
-        },
-        "type": "unknown"
       },
       "subquest_player_stat_types_t": {
         "alignment": 4,

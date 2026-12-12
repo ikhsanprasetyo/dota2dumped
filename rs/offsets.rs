@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-07 23:58:31.972661800 +07:00
+// 2026-12-12 12:25:46.229136900 +07:00
 
 #![allow(non_upper_case_globals, unused)]
 
@@ -7,13 +7,13 @@ pub mod source2_dumper {
     pub mod offsets {
         // Module: client.dll
         pub mod client_dll {
-            pub const dwEntityList: usize = 0x7176FB0;
-            pub const dwGameEntitySystem: usize = 0x7176FB0;
+            pub const dwEntityList: usize = 0x725F580;
+            pub const dwGameEntitySystem: usize = 0x725F580;
             pub const dwGameEntitySystem_highestEntityIndex: usize = 0x20C0;
-            pub const dwGlobalVars: usize = 0x659B540;
-            pub const dwLocalPlayerPawn: usize = 0x6DDEE78;
-            pub const dwPrediction: usize = 0x6DDED90;
-            pub const dwViewRender: usize = 0x6DE57B8;
+            pub const dwGlobalVars: usize = 0x666C850;
+            pub const dwLocalPlayerPawn: usize = 0x6EC7348;
+            pub const dwPrediction: usize = 0x6EC7260;
+            pub const dwViewRender: usize = 0x6ECE398;
         }
         // Module: engine2.dll
         pub mod engine2_dll {

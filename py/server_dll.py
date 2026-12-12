@@ -1,5 +1,5 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-12-07 23:58:31.972661800 +07:00
+# 2026-12-12 12:25:46.229136900 +07:00
 
 class Schemas:
     # Module: server.dll
@@ -4072,7 +4072,17 @@ class Schemas:
             EEnemyEliteType_Bulwark = 0x7
             EEnemyEliteType_Shell = 0x8
             EEnemyEliteType_Swarm = 0x9
-            EEnemyEliteType_Count = 0xA
+            EEnemyEliteType_Disable = 0xA
+            EEnemyEliteType_Frenzy = 0xB
+            EEnemyEliteType_Revival = 0xC
+            EEnemyEliteType_Decay = 0xD
+            EEnemyEliteType_Glimmer = 0xE
+            EEnemyEliteType_Clumsy = 0xF
+            EEnemyEliteType_Explosive = 0x10
+            EEnemyEliteType_Drunk = 0x11
+            EEnemyEliteType_Stone = 0x12
+            EEnemyEliteType_Unstable = 0x13
+            EEnemyEliteType_Count = 0x14
         class EBaseEntityMessages:
             EM_PlayJingle = 0x88
             EM_ScreenOverlay = 0x89
@@ -6432,6 +6442,8 @@ class Schemas:
             EDarkCarnivalAchievementCondition_ReachAbilityLevel = 0x8
             EDarkCarnivalAchievementCondition_WinEggKeeperDoubleOrNothing = 0x9
             EDarkCarnivalAchievementCondition_LastStandingInBigTopBrawl = 0xA
+            EDarkCarnivalAchievementCondition_BeatAghanim = 0xB
+            EDarkCarnivalAchievementCondition_ReachAghanim = 0xC
         class TrackOrientationType_t:
             TrackOrientation_Fixed = 0x0
             TrackOrientation_FacePath = 0x1
@@ -6490,9 +6502,10 @@ class Schemas:
             EDarkCarnivalLimitedTimeSlotType_Item = 0x0
             EDarkCarnivalLimitedTimeSlotType_Souvenir = 0x1
             EDarkCarnivalLimitedTimeSlotType_SouvenirUpgrade = 0x2
-            EDarkCarnivalLimitedTimeSlotType_AugmentTool = 0x3
+            EDarkCarnivalLimitedTimeSlotType_AugmentUpgrader = 0x3
             EDarkCarnivalLimitedTimeSlotType_Shard = 0x4
-            EDarkCarnivalLimitedTimeSlotType_MAX = 0x5
+            EDarkCarnivalLimitedTimeSlotType_AugmentCleanser = 0x5
+            EDarkCarnivalLimitedTimeSlotType_MAX = 0x6
         class ObstructionRelationshipClass_t:
             DOTA_OBSTRUCTION_RELATIONSHIP_NONE = 0x0
             DOTA_OBSTRUCTION_RELATIONSHIP_BUILDING = 0x1
@@ -8542,8 +8555,8 @@ class Schemas:
             MOVETYPE_OBSERVER = 0x8
             MOVETYPE_CUSTOM = 0x9
             MOVETYPE_LAST = 0xA
-        class special_bonus_unique_rubick_8:
-            pe� \ = 0x0
+        class ___0b_:
+            pass
         class CDOTA_Unit_DarkCarnival_CosmicJelly:
             m_hAcidPool = 0x1BE8 # CHandle<CDOTA_BaseNPC>
         class CDOTA_Modifier_AghsFort_Arcanist_Potion:
@@ -8980,6 +8993,7 @@ class Schemas:
         class CDOTA_Modifier_DarkCarnival_LifeStealerAutomaton_Rage:
             rage_movespeed_bonus = 0x1B18 # int32
             rage_model_scale_bonus = 0x1B1C # int32
+            rage_outgoing_damage_pct = 0x1B20 # float32
         class CDOTA_Modifier_DarkCarnival_Slark_ShadowDance:
             m_hVisibleEntity = 0x1B28 # CHandle<CBaseEntity>
             m_nFXIndex = 0x1B2C # ParticleIndex_t
@@ -9074,6 +9088,10 @@ class Schemas:
             radius = 0x1B18 # float32
             rockets_per_second = 0x1B1C # float32
             rocket_damage = 0x1B20 # float32
+            m_flDamageMultiplier = 0x1B24 # float32
+            m_nMaxRocketFXPerTick = 0x1B28 # int32
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_SunwardArmor:
+            m_iReplacedAttackRecord = 0x1B20 # AttackRecord_t
         class CDOTA_Modifier_DarkCarnival_TightRope_Finished:
             pass
         class CScriptedSequence:
@@ -9250,7 +9268,7 @@ class Schemas:
         class CDOTA_Modifier_DarkCarnival_Broodmother_Egg:
             spiderlings_per_egg = 0x1B18 # int32
         class CDOTA_Ability_DarkCarnival_Gaoler_MeleeSmash:
-            pass
+            m_flSwingEndTime = 0x580 # GameTime_t
         class CDOTA_Ability_GigaClown_EarthShock:
             pass
         class CDOTA_Modifier_DarkCarnival_Elite_Freezing_Slow:
@@ -9280,6 +9298,10 @@ class Schemas:
             m_hEarlyUltimate = 0x1B1C # CHandle<CDOTABaseAbility>
         class CDOTA_Item_DarkCarnival_Relic_ProximityMine:
             pass
+        class CDOTA_Modifier_Item_DC_AghanimScepter:
+            bonus_all_stats = 0x1B18 # int32
+            bonus_health = 0x1B1C # int32
+            bonus_mana = 0x1B20 # int32
         class CInfoTeleportDestination:
             pass
         class CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Riki_8:
@@ -9295,6 +9317,8 @@ class Schemas:
         class CDOTA_Unit_Hero_Tusk:
             pass
         class CDOTA_Unit_Hero_Venomancer:
+            pass
+        class CDOTA_Unit_SlimeLauncher:
             pass
         class CDOTA_Modifier_Creep_Piercing:
             creep_damage_bonus = 0x1B18 # int32
@@ -9691,6 +9715,13 @@ class Schemas:
             recoil_distance = 0x1B20 # float32
             m_flStartZ = 0x1B24 # float32
             m_flCurTime = 0x1B28 # float32
+        class CDOTA_Modifier_DarkCarnival_Elite_Frenzy:
+            aura_radius = 0x1B18 # float32
+            attack_speed = 0x1B1C # float32
+            move_speed_pct = 0x1B20 # float32
+            lifesteal_pct = 0x1B24 # float32
+        class CDOTA_Ability_Techies_Suicide_Launch_DC:
+            pass
         class CDOTA_Item_DarkCarnival_XP_Pickup:
             pass
         class CDOTA_Modifier_BookOfAgility:
@@ -9796,6 +9827,17 @@ class Schemas:
             radius = 0x1B18 # float32
             m_flPoolDamage = 0x1B1C # float32
             m_nFXIndex = 0x1B20 # ParticleIndex_t
+        class CDOTA_Modifier_DarkCarnival_Elite_Stone:
+            interval = 0x1B18 # float32
+            initial_cooldown = 0x1B1C # float32
+            trigger_radius = 0x1B20 # float32
+            gaze_duration = 0x1B24 # float32
+            gaze_radius = 0x1B28 # float32
+            vision_cone = 0x1B2C # float32
+            face_duration = 0x1B30 # float32
+            stone_duration = 0x1B34 # float32
+            bonus_physical_damage = 0x1B38 # float32
+            m_flNextGazeTime = 0x1B3C # GameTime_t
         class CDOTA_Item_Recipe_DC_Imp_Claw:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_TinyBoat_Cannons:
@@ -9810,6 +9852,8 @@ class Schemas:
             m_flDistance = 0x1B38 # float32
             m_flRadius = 0x1B3C # float32
             m_bFinishedFiring = 0x1B40 # bool
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_FertileWraps:
+            spawn_chance = 0x1B20 # int32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Supernova_Egg:
             egg_attacks = 0x1B18 # int32
             radius = 0x1B1C # float32
@@ -10027,8 +10071,7 @@ class Schemas:
         class CDOTA_Modifier_DarkCarnival_Gaoler_MeleeSmash_Thinker:
             impact_radius = 0x1B18 # float32
             stun_duration = 0x1B1C # float32
-            damage = 0x1B20 # float32
-            m_bCancelled = 0x1B24 # bool
+            m_bCancelled = 0x1B20 # bool
         class CDOTA_Modifier_DarkCarnival_EnableMotionControl:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_ProximityMine_Mine:
@@ -10183,7 +10226,10 @@ class Schemas:
             darkness_dps_pct = 0x1B1C # int32
             damage_interval = 0x1B20 # float32
             blind_vision = 0x1B24 # float32
-            m_flNextDamageSoundTime = 0x1B28 # GameTime_t
+            transformed_spotlight_heal_reduction_pct = 0x1B28 # float32
+            m_nHealReductionActive = 0x1B2C # int32
+            m_flNextDamageSoundTime = 0x1B30 # GameTime_t
+            m_nHealReductionFXIndex = 0x1B34 # ParticleIndex_t
         class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_KeeperOfTheLightWillOWisp:
             pass
         class CDOTA_Ability_DarkCarnival_BonusChicken:
@@ -10389,8 +10435,8 @@ class Schemas:
             m_bTargetIsAlly = 0x580 # bool
             m_hRecentTarget = 0x584 # CHandle<CBaseEntity>
         class CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud:
-            evasion_pct = 0x1B20 # float32
-            duration_pct = 0x1B24 # float32
+            duration_pct = 0x1B20 # float32
+            barrier_pct = 0x1B24 # float32
         class CPhysHingeAlias_phys_hinge_local:
             pass
         class CLogicCase:
@@ -10414,7 +10460,7 @@ class Schemas:
             pass
         class CDOTA_DarkCarnival_OptionalObjective_RescueLogic:
             m_hVIP = 0x538 # CHandle<CBaseEntity>
-            m_hPrison = 0x53C # CHandle<CBaseEntity>
+            m_hPrison = 0x53C # CHandle<CDOTA_BaseNPC>
             m_bRescueFinished = 0x558 # bool
             m_Rescue = 0x560 # DarkCarnivalOptionalObjectiveRescue_t
         class CDOTA_Unit_Hero_Tidehunter:
@@ -10480,6 +10526,8 @@ class Schemas:
         class CDOTA_Modifier_Sven_Stormbolt_Hide:
             m_nHandle = 0x1B18 # int32
         class CDOTA_Item_Mask_Spin_Crit:
+            pass
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphDawnbreakerStarbreaker:
             pass
         class CDOTA_Item_Recipe_DC_Boots_Of_Bearing:
             pass
@@ -10842,6 +10890,10 @@ class Schemas:
             m_vDestination = 0x1B4C # VectorWS
         class CDOTA_Item_DarkCarnival_Relic_FrostyLocket:
             pass
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_BloatedBilesac:
+            impact_pct = 0x1B20 # float32
+            slow_duration = 0x1B24 # float32
+            lesser_horror_pct = 0x1B28 # float32
         class CDOTA_Item_DarkCarnival_Relic_BloodyStew:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Overload_Empowered:
@@ -11030,7 +11082,13 @@ class Schemas:
             m_nFXIndex = 0x1B3C # ParticleIndex_t
         class CDOTA_Modifier_Shadowraze_Counter:
             shadowraze_cooldown = 0x1B18 # float32
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_TidalWavePush:
+            pass
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessProjectileOverride:
+            pass
         class CDOTA_Ability_DarkCarnival_WhoopieBlast:
+            pass
+        class CDOTA_Item_DC_Vindicators_Axe:
             pass
         class CDOTA_Item_DarkCarnival_Relic_MedicSpring:
             pass
@@ -11291,7 +11349,7 @@ class Schemas:
             attack_speed_factor = 0x1B24 # int32
             drain_armor = 0x1B28 # int32
         class CDOTA_Ability_DarkCarnival_UndyingClown_Decay:
-            decay_damage = 0x580 # int32
+            attack_damage_pct = 0x580 # float32
             decay_duration = 0x584 # float32
             radius = 0x588 # float32
             delay = 0x58C # float32
@@ -11312,7 +11370,8 @@ class Schemas:
             burn_regen_pct = 0x1B18 # int32
             burn_radius = 0x1B1C # float32
             burn_interval = 0x1B20 # float32
-            m_flActiveThinkInterval = 0x1B24 # float32
+            max_health_regen_pct = 0x1B24 # float32
+            m_flActiveThinkInterval = 0x1B28 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_CaptainsWheel_Thinker:
             m_flRadius = 0x1B18 # float32
         class CDOTA_Item_DarkCarnival_Relic_RagingRotor:
@@ -11561,6 +11620,8 @@ class Schemas:
             pass
         class CDOTA_Item_CraniumBasher:
             pass
+        class CDOTA_Modifier_Bex_Engorge_Victim:
+            pass
         class CDOTA_Modifier_Dawnbreaker_Unbreakable:
             pass
         class CDOTA_Ability_Phoenix_FireSpirits:
@@ -11669,7 +11730,7 @@ class Schemas:
             m_iManaToRemove = 0x1B1C # int32
             duration = 0x1B20 # float32
         class CDOTA_Item_RodOfAtos:
-            pass
+            m_hTravelDamagedUnits = 0x660 # CUtlVector<CHandle<CBaseEntity>>
         class CDOTA_Item_BlinkDagger:
             pass
         class CDOTA_Modifier_Item_PlateMail:
@@ -12021,9 +12082,11 @@ class Schemas:
             m_bEnraged = 0x1C0C # bool
             m_nMorphsThisCycle = 0x1C14 # int32
             m_nNextMorphIndex = 0x1C1C # int32
-            m_nStrRingIndex = 0x1C38 # int32
-            m_bStrRingPending = 0x1C3C # bool
-            m_StrRingImpactTime = 0x1C40 # GameTime_t
+            m_nMorphsCompleted = 0x1C20 # int32
+            m_bTidalWavePending = 0x1C24 # bool
+            m_nStrRingIndex = 0x1C40 # int32
+            m_bStrRingPending = 0x1C44 # bool
+            m_StrRingImpactTime = 0x1C48 # GameTime_t
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Curiosity:
             pickup_sound_volume = 0x1B20 # float32
             curiosity_per_captain_kill = 0x1B24 # int32
@@ -12051,6 +12114,23 @@ class Schemas:
             pass
         class CDOTA_Item_Eaglehorn:
             pass
+        class CDOTA_Modifier_Bex_Madness_Debuff:
+            force_attack_buffer = 0x1B18 # int32
+            attack_speed = 0x1B1C # int32
+            attack_damage = 0x1B20 # int32
+            attack_damage_pct = 0x1B24 # int32
+            attack_range_bonus = 0x1B28 # int32
+            attack_range_min = 0x1B2C # int32
+            movement_speed_pct = 0x1B30 # int32
+            damage = 0x1B34 # float32
+            tick_interval = 0x1B38 # float32
+            fake_self_attack_lifetime = 0x1B3C # float32
+            m_bForceAttackingEnemy = 0x1B40 # bool
+            m_hTarget = 0x1B44 # CHandle<CBaseEntity>
+            m_bOwnsForceAttackTarget = 0x1B48 # bool
+            m_bEffectsApplied = 0x1B49 # bool
+            m_iOriginalAttackCapability = 0x1B4C # int32
+            m_nOriginalProjectileSpeed = 0x1B50 # int32
         class CDOTA_Modifier_Shredder_WhirlingDeath_Debuff:
             stat_loss_pct = 0x1B18 # float32
             stat_loss_univ = 0x1B1C # float32
@@ -12208,6 +12288,14 @@ class Schemas:
             m_nTargetFXIndex = 0x1B24 # ParticleIndex_t
         class CDOTA_Ability_DarkCarnival_LifeStealerAutomaton_Rage:
             pass
+        class CDOTA_Ability_Sandstinger_Stinger:
+            m_vStrikeCenter = 0x580 # VectorWS
+            m_nTelegraphFXIndex = 0x58C # ParticleIndex_t
+        class CDOTA_Modifier_DarkCarnival_Elite_Unstable_Fuse:
+            fuse_time = 0x1B18 # float32
+            radius = 0x1B1C # float32
+            stun_duration = 0x1B20 # float32
+            damage_pct = 0x1B24 # float32
         class CDOTA_Modifier_Item_DC_Overwhelming_Odds_Tome:
             health_portion_as_damage_pct = 0x1B18 # int32
             m_flStoredDamage = 0x1B1C # float32
@@ -12250,6 +12338,8 @@ class Schemas:
         class CDOTA_Modifier_Item_Demonicon:
             bonus_strength = 0x1B18 # int32
             bonus_intellect = 0x1B1C # int32
+        class CDOTA_Modifier_Bex_Madness_Debuff_ProjectileOverride:
+            pass
         class CDOTA_Modifier_Muerta_DeadShot_Slow:
             impact_slow_percent = 0x1B18 # int32
         class CDOTA_Ability_MonkeyKing_Transform:
@@ -12303,6 +12393,18 @@ class Schemas:
             pass
         class CDOTA_Modifier_DarkCarnival_FacelessVoid_TimeZone:
             zone_radius = 0x1B18 # float32
+        class CDOTA_Modifier_DarkCarnival_SwarmBeetle_Explosion:
+            pip_health = 0x1B30 # int32
+        class CDOTA_Modifier_DarkCarnival_Elite_Disable_Wave:
+            wave_speed = 0x1B18 # float32
+            wave_distance = 0x1B1C # float32
+            wave_radius = 0x1B20 # float32
+            disable_duration = 0x1B24 # float32
+            damage = 0x1B28 # float32
+            m_vDirection = 0x1B2C # Vector
+            m_flTraveled = 0x1B38 # float32
+            m_flLastThink = 0x1B3C # GameTime_t
+            m_vecEntitiesHit = 0x1B40 # CUtlVector<CHandle<CBaseEntity>>
         class CDOTA_Modifier_Item_DC_Force_Boots:
             bonus_movement_speed = 0x1B18 # int32
             hp_regen = 0x1B1C # int32
@@ -12924,6 +13026,8 @@ class Schemas:
             pass
         class CDOTA_Item_Recipe_ForceStaff:
             pass
+        class CDOTA_Ability_Bex_EldritchGrasp:
+            pass
         class CDOTA_Modifier_Arc_Warden_Scepter:
             m_hRune = 0x1B18 # CHandle<CBaseEntity>
         class CDOTA_Modifier_ArcWarden_Flux:
@@ -12995,6 +13099,8 @@ class Schemas:
         class CDOTA_Modifier_Item_DarkCarnival_Relic_FrostyLocket:
             global_cast_range = 0x1B20 # int32
             nova_damage_pct = 0x1B24 # int32
+        class CDOTA_Item_DarkCarnival_SocketTool_Cleanse:
+            pass
         class CDOTA_Modifier_DarkCarnival_Zappy_SpellAmp:
             pass
         class CRopeKeyframe:
@@ -14058,6 +14164,10 @@ class Schemas:
             pass
         class CDOTA_Modifier_Razor_PlasmaField_Slow:
             slow_amount = 0x1B18 # int32
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_TidalWave:
+            pass
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_OracleFortunesEnd:
+            pass
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_BerserkersRageMaim:
             maim_slow = 0x1B18 # float32
         class CDOTA_Modifier_DarkCarnival_Elite_Freezing:
@@ -14073,6 +14183,8 @@ class Schemas:
         class CDOTA_Item_DC_CarapaceOfQaldin:
             pass
         class CDOTA_Item_DarkCarnival_Relic_VeilwalkersShroud:
+            pass
+        class CDOTA_Ability_Dawnbreaker_Luminosity_DC:
             pass
         class CDOTA_Item_DarkCarnival_Relic_Mark:
             pass
@@ -14177,6 +14289,8 @@ class Schemas:
             pass
         class CDOTA_Ability_Special_Bonus_Attack_Damage_65:
             pass
+        class CDOTA_Unit_Bex_CosmicHorror:
+            m_ctRespawn = 0x1A58 # CountdownTimer
         class CDOTA_Unit_Hero_Beastmaster_Hawk:
             pass
         class CDOTA_NPCSpawnerBadTop:
@@ -14290,6 +14404,8 @@ class Schemas:
         class CDOTA_Ability_Bane_BrainSap:
             brain_sap_damage = 0x580 # int32
         class CDOTA_Modifier_DarkCarnival_Cogliacci_WeakManTonicVessel:
+            pass
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_WindrunnerFocusFire:
             pass
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_GhostShipWake:
             pass_through_damage = 0x1B18 # float32
@@ -14421,9 +14537,15 @@ class Schemas:
             m_flExpectedTime = 0x1B54 # GameTime_t
         class CDOTA_Ability_SkeletonKing_BoneGuard_DamageTracker:
             pass
+        class CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Thinker:
+            net_radius = 0x1B18 # float32
+            root_duration = 0x1B1C # float32
+            damage = 0x1B20 # float32
         class CDOTA_Item_DarkCarnival_Relic_SpitebloodGland:
             pass
         class CDOTA_Ability_DarkCarnival_Slark_EssenceShift:
+            pass
+        class CDOTA_Item_DarkCarnival_Relic_GleamingHammer:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Curiosity_Temporary:
             pass
@@ -14807,8 +14929,6 @@ class Schemas:
             m_bThrown = 0x1B30 # bool
         class CDOTA_Item_DC_Crusaders_Sabatons:
             pass
-        class CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff_Aura:
-            health_restoration_pct = 0x1B18 # float32
         class CDOTA_Ability_Axe_BattleHunger_DC:
             pass
         class CPathParticleRope:
@@ -14925,9 +15045,13 @@ class Schemas:
             blast_radius = 0x1B3C # float32
             freeze_duration = 0x1B40 # float32
             slow_duration = 0x1B44 # float32
+        class CDOTA_Ability_DarkCarnival_SwarmBeetle_Explosion:
+            pass
         class CDOTA_Item_DarkCarnival_Relic_SawedOffBarrel:
             pass
         class CDOTA_Item_DarkCarnival_Relic_ResonantUchigatana:
+            pass
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_GleamingHammer:
             pass
         class CCredits:
             m_OnCreditsDone = 0x498 # CEntityIOOutput
@@ -14974,12 +15098,12 @@ class Schemas:
         class CDOTA_Ability_KeeperOfTheLight_Illuminate:
             m_hThinker = 0x580 # CHandle<CBaseEntity>
             m_fStartTime = 0x584 # GameTime_t
-            m_iProjectile = 0x588 # int32
-            m_nFXIndex = 0x58C # ParticleIndex_t
-            m_nFXIndexB = 0x590 # ParticleIndex_t
-            m_vPos = 0x594 # Vector
-            total_damage = 0x5A0 # int32
-            m_bStarted = 0x5A4 # bool
+            m_nFXIndex = 0x588 # ParticleIndex_t
+            m_nFXIndexB = 0x58C # ParticleIndex_t
+            m_vPos = 0x590 # Vector
+            total_damage = 0x59C # int32
+            m_bStarted = 0x5A0 # bool
+            m_hProjectile = 0x5A4 # int32
         class CDOTA_Ability_Nyxth_Sense:
             pass
         class CDOTA_Modifier_Lycan_Pack_Hunter_Aura:
@@ -15296,6 +15420,8 @@ class Schemas:
             pass
         class CDOTA_Ability_Earthshaker_Slugger:
             pass
+        class CDOTA_Modifier_DarkCarnival_Cogliacci_Transformation:
+            pass
         class CDOTA_Ability_DarkCarnival_UndeadTusk_BoneBall:
             windup = 0x580 # float32
             duration = 0x584 # float32
@@ -15415,6 +15541,15 @@ class Schemas:
         class CDOTA_Modifier_Marci_Grapple_DC_Held:
             m_vOffset = 0x1B18 # Vector2D
             m_bDropOnDestroy = 0x1B20 # bool
+        class CDOTA_Ability_Dawnbreaker_BreakOfDawn_DC:
+            pass
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam_Launch:
+            m_bKick = 0x1B18 # bool
+            m_flStartZ = 0x1B1C # float32
+            m_flCurTime = 0x1B20 # float32
+            m_flHeight = 0x1B24 # float32
+            m_flPushLength = 0x1B28 # float32
+            m_vDirection = 0x1B2C # Vector
         class CDOTA_Modifier_NotOnMinimap:
             pass
         class CDOTA_Modifier_Item_Editor:
@@ -15618,6 +15753,8 @@ class Schemas:
             movement_speed_pct_per_stack = 0x1B24 # float32
             linger_duration = 0x1B28 # float32
             m_nFXIndex = 0x1B2C # ParticleIndex_t
+        class CDOTA_Modifier_DarkCarnival_NagaSiren_EnsnareRoot:
+            pass
         class CDOTA_Modifier_DarkCarnival_ReviveRelocation:
             m_hThinker = 0x1B38 # CHandle<CBaseEntity>
             m_hAirlockThinker = 0x1B3C # CHandle<CBaseEntity>
@@ -15638,6 +15775,15 @@ class Schemas:
             trigger_chance = 0x1B20 # int32
             bonus_damage = 0x1B24 # float32
             spread_radius = 0x1B28 # float32
+        class CDOTA_Modifier_Dawnbreaker_BreakOfDawn_DC:
+            health_pct_per_stack = 0x1B18 # float32
+            max_stacks = 0x1B1C # int32
+            decay_delay = 0x1B20 # float32
+            decay_interval = 0x1B24 # float32
+            heal_amp = 0x1B28 # bool
+            m_flHealthLost = 0x1B2C # float32
+            m_flNextDecayTime = 0x1B30 # GameTime_t
+            m_flDoubleMaxStacksEndTime = 0x1B34 # GameTime_t
         class CDOTA_Item_DarkCarnival_Relic_ClasuremeCloak:
             pass
         class CDOTA_Modifier_FountainAura:
@@ -15691,6 +15837,9 @@ class Schemas:
             bonus_armor = 0x1B28 # int32
         class CDOTA_Item_SobiMask:
             pass
+        class CDOTA_Modifier_Bex_Madness_Debuff_Attack_Logic:
+            bonus_magic_damage = 0x1B18 # float32
+            m_iRecord = 0x1B1C # AttackRecord_t
         class CDOTA_Ability_Gyrocopter_Homing_Missile:
             m_hSourceAbility = 0x580 # CHandle<CDOTABaseAbility>
         class CDOTA_Ability_Jakiro_Liquid_Fire:
@@ -15740,6 +15889,8 @@ class Schemas:
             slow = 0x1B18 # float32
             damage_per_second = 0x1B1C # float32
             tick_interval = 0x1B20 # float32
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_SolarBattery:
+            pass
         class CDOTA_Ability_CrystalMaiden_FreezingField_DC:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_EldwurmsHeart_Cooldown:
@@ -15961,6 +16112,13 @@ class Schemas:
         class CDOTA_Modifier_Juggernaut_Duelist:
             front_angle = 0x1B18 # int32
             front_damage_increase = 0x1B1C # int32
+        class CDOTA_Modifier_Sandstinger_BurrowStrikeTelegraph:
+            radius = 0x1B18 # float32
+            m_nMarkerFXIndex = 0x1B1C # ParticleIndex_t
+        class CDOTA_Modifier_DarkCarnival_Elite_Explosive_Thinker:
+            death_radius = 0x1B18 # float32
+            death_damage_pct = 0x1B1C # float32
+            m_hMine = 0x1B20 # CHandle<CBaseEntity>
         class CDOTA_Modifier_Item_DC_Demolitionists_Boots:
             bonus_movement = 0x1B58 # int32
             bonus_mana = 0x1B5C # int32
@@ -16337,6 +16495,8 @@ class Schemas:
             m_bKillOnImpact = 0x1B5C # bool
         class CDOTA_Item_DC_Trident:
             pass
+        class CDOTA_Item_DC_Vermillion_Robe:
+            pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets:
             ethereal_duration = 0x1B20 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_IshkafelsKaleidoscope_Slow:
@@ -16455,6 +16615,8 @@ class Schemas:
         class CDOTA_Modifier_Item_DarkCarnival_Relic_RunicInfusion_Next_DoubleDamage:
             pass
         class CDOTA_Item_DarkCarnival_Relic_SunBeam:
+            pass
+        class CDOTA_Item_DarkCarnival_GoblinsGreed_BagOfGold:
             pass
         class CDOTA_Ability_Greevil_Miniboss_Red_Earthshock:
             pass
@@ -16578,8 +16740,9 @@ class Schemas:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_RedMistWarDrum_Call:
             m_vecTauntedEnemies = 0x1B18 # CUtlVector<CHandle<CBaseEntity>>
-            duration_per_taunt = 0x1B30 # float32
-            armor_per_taunt = 0x1B34 # float32
+            duration_per_taunt = 0x1B38 # float32
+            armor_per_taunt = 0x1B3C # float32
+            max_bonus_duration_pct = 0x1B40 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_HealingHammer_Zeal:
             pass
         class CDOTA_Item_Lua:
@@ -16639,6 +16802,15 @@ class Schemas:
             m_nScanParticleIndex = 0x1B20 # ParticleIndex_t
         class CDOTA_Modifier_Item_Caduceus_Haste:
             haste = 0x1B18 # int32
+        class CDOTA_Ability_Bex_Shriek:
+            projectile_count = 0x580 # int32
+            projectile_width_start = 0x584 # float32
+            projectile_width_end = 0x588 # float32
+            damage = 0x58C # float32
+            madness = 0x590 # float32
+            impact_radius = 0x594 # float32
+            projectile_vision = 0x598 # float32
+            debuff_duration = 0x59C # float32
         class CDOTA_Modifier_VoidSpirit_AstralStep_Debuff:
             m_nFXStackIndex = 0x1B18 # ParticleIndex_t
             movement_slow_pct = 0x1B1C # int32
@@ -16663,6 +16835,8 @@ class Schemas:
             illusion_percentage = 0x1B24 # float32
             m_flDamageAccumulator = 0x1B28 # float32
         class CDOTA_Modifier_Visage_Stone_Form_Self_Cast_Cooldown_Manager:
+            pass
+        class CDOTA_Modifier_Ogre_Magi_Multicast_AbilityDraft:
             pass
         class CDOTA_Modifier_LoneDruid_SpiritBear_TowerKillTracker:
             pass
@@ -16878,6 +17052,8 @@ class Schemas:
             bonus_magical_armor = 0x1B18 # int32
         class CDOTA_Modifier_Item_RingOfRegeneration:
             bonus_health_regen = 0x1B18 # float32
+        class CDOTA_Ability_Bex_ShriekStop:
+            pass
         class CDOTA_Ability_Ringmaster_SummonUnicycle:
             pass
         class CDOTA_Modifier_Muerta_DeadShot_Fear:
@@ -17017,6 +17193,8 @@ class Schemas:
             pass
         class CDOTA_Ability_AntiMage_Scepter:
             pass
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphBexShriek:
+            pass
         class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_Modes:
             pass
         class CDOTA_Modifier_Item_DC_Ofrenda:
@@ -17137,6 +17315,8 @@ class Schemas:
             m_startDecayTime = 0x588 # GameTime_t
         class CDOTA_Modifier_DarkCarnival_Cogliacci_WheelOfWonderThinker:
             m_ProjectileHandle = 0x1B18 # int32
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MarsSpear:
+            pass
         class CDOTA_Modifier_DarkCarnival_BonusChicken_Expire:
             pass
         class CDOTA_Ability_Gyrocopter_HomingMissile_DC:
@@ -17238,43 +17418,45 @@ class Schemas:
             m_nKillsPerOpposingTeamMember = 0x218 # int32[24]
             m_iSuggestedAbilities = 0x278 # AbilityID_t[5]
             m_fSuggestedAbilityWeights = 0x28C # float32[5]
-            m_iSuggestedPregameItems = 0x2A0 # AbilityID_t[15]
-            m_iSuggestedItemSequence = 0x2DC # AbilityID_t[50]
-            m_iSuggestedItemSequenceVariants = 0x3A4 # AbilityID_t[150]
-            m_iSuggestedItemOptions = 0x5FC # WeightedAbilitySuggestion_t[250]
-            m_iSuggestedGeneralItems = 0xDCC # WeightedAbilitySuggestion_t[30]
-            m_iSuggestedNeutralTrinkets = 0xEBC # WeightedAbilitySuggestion_t[5]
-            m_iSuggestedNeutralEnhancements = 0xEE4 # WeightedAbilitySuggestion_t[5]
-            m_iSuggestedHeroes = 0xF0C # HeroID_t[10]
-            m_flSuggestedHeroesWeights = 0xF34 # float32[10]
-            m_iWisdomShrinesTaken = 0xF5C # int32
-            m_flDamageByTypeReceivedPreReduction = 0xF60 # float32[3]
-            m_flDamageByTypeReceivedPostReduction = 0xF6C # float32[3]
-            m_flOutgoingDamageByTypePreReduction = 0xF78 # float32[3]
-            m_flOutgoingDamageByTypePostReduction = 0xF84 # float32[3]
-            m_uSelectedOverworldID = 0xF90 # OverworldID_t
-            m_uSelectedOverworldTokenRewards = 0xF91 # OverworldTokenID_t[3]
-            m_uOverworldFortune = 0xF94 # OverworldTarotCardID_t[3]
-            m_iCommandsIssued = 0xF98 # int32
-            m_iGoldSpentOnConsumables = 0xF9C # int32
-            m_iGoldSpentOnItems = 0xFA0 # int32
-            m_iGoldSpentOnBuybacks = 0xFA4 # int32
-            m_iGoldLostToDeath = 0xFA8 # int32
-            m_bIsNewPlayer = 0xFAC # bool
-            m_bIsGuidePlayer = 0xFAD # bool
-            m_iPlayerSteamID = 0xFB0 # uint64
-            m_iSmokesUsed = 0xFB8 # int32
-            m_iNeutralTokensFound = 0xFBC # int32
-            m_iWatchersTaken = 0xFC0 # int32
-            m_iLotusesTaken = 0xFC4 # int32
-            m_iTormentorKills = 0xFC8 # int32
-            m_iCourierKills = 0xFCC # int32
-            m_nAcquiredMadstone = 0xFD0 # int32
-            m_nCurrentMadstone = 0xFD4 # int32
-            m_NeutralChoices = 0xFD8 # PlayerNeutralChoices_t
-            m_CourierController = 0x1130 # CDOTACourierController
-            m_quickBuyController = 0x11F0 # CQuickBuyController
-            m_nSelectedBlessing = 0x1378 # AbilityID_t
+            m_iSuggestedTalents = 0x2A0 # AbilityID_t[8]
+            m_fSuggestedTalentWeights = 0x2C0 # float32[8]
+            m_iSuggestedPregameItems = 0x2E0 # AbilityID_t[15]
+            m_iSuggestedItemSequence = 0x31C # AbilityID_t[50]
+            m_iSuggestedItemSequenceVariants = 0x3E4 # AbilityID_t[150]
+            m_iSuggestedItemOptions = 0x63C # WeightedAbilitySuggestion_t[250]
+            m_iSuggestedGeneralItems = 0xE0C # WeightedAbilitySuggestion_t[30]
+            m_iSuggestedNeutralTrinkets = 0xEFC # WeightedAbilitySuggestion_t[5]
+            m_iSuggestedNeutralEnhancements = 0xF24 # WeightedAbilitySuggestion_t[5]
+            m_iSuggestedHeroes = 0xF4C # HeroID_t[10]
+            m_flSuggestedHeroesWeights = 0xF74 # float32[10]
+            m_iWisdomShrinesTaken = 0xF9C # int32
+            m_flDamageByTypeReceivedPreReduction = 0xFA0 # float32[3]
+            m_flDamageByTypeReceivedPostReduction = 0xFAC # float32[3]
+            m_flOutgoingDamageByTypePreReduction = 0xFB8 # float32[3]
+            m_flOutgoingDamageByTypePostReduction = 0xFC4 # float32[3]
+            m_uSelectedOverworldID = 0xFD0 # OverworldID_t
+            m_uSelectedOverworldTokenRewards = 0xFD1 # OverworldTokenID_t[3]
+            m_uOverworldFortune = 0xFD4 # OverworldTarotCardID_t[3]
+            m_iCommandsIssued = 0xFD8 # int32
+            m_iGoldSpentOnConsumables = 0xFDC # int32
+            m_iGoldSpentOnItems = 0xFE0 # int32
+            m_iGoldSpentOnBuybacks = 0xFE4 # int32
+            m_iGoldLostToDeath = 0xFE8 # int32
+            m_bIsNewPlayer = 0xFEC # bool
+            m_bIsGuidePlayer = 0xFED # bool
+            m_iPlayerSteamID = 0xFF0 # uint64
+            m_iSmokesUsed = 0xFF8 # int32
+            m_iNeutralTokensFound = 0xFFC # int32
+            m_iWatchersTaken = 0x1000 # int32
+            m_iLotusesTaken = 0x1004 # int32
+            m_iTormentorKills = 0x1008 # int32
+            m_iCourierKills = 0x100C # int32
+            m_nAcquiredMadstone = 0x1010 # int32
+            m_nCurrentMadstone = 0x1014 # int32
+            m_NeutralChoices = 0x1018 # PlayerNeutralChoices_t
+            m_CourierController = 0x1170 # CDOTACourierController
+            m_quickBuyController = 0x1230 # CQuickBuyController
+            m_nSelectedBlessing = 0x13B8 # AbilityID_t
         class CIngameEvent_TI2022:
             pass
         class CInfoData:
@@ -17513,6 +17695,12 @@ class Schemas:
             pass
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_TheCallingSlow:
             aura_movespeed_slow = 0x1B18 # float32
+        class CDOTA_Modifier_Sandstinger_BurrowStrike:
+            travel_speed = 0x1B18 # float32
+            early_emerge_radius = 0x1B1C # float32
+            trail_interval = 0x1B20 # float32
+            m_vDirection = 0x1B24 # Vector
+            m_flDistanceRemaining = 0x1B30 # float32
         class CDOTA_Modifier_DarkCarnival_EventRoundRetired:
             pass
         class CDOTA_Item_DC_Necronomicon_4:
@@ -17646,13 +17834,15 @@ class Schemas:
             tick_rate = 0x1B20 # float32
             attack_damage_pct_per_second = 0x1B24 # float32
             m_vPreviousCasterPosition = 0x1B28 # VectorWS
+        class CDOTA_Item_Recipe_DC_Arcanists_Armor:
+            pass
         class CDOTA_Item_DarkCarnival_Relic_BarbedPlate:
             pass
         class CDOTA_Modifier_Mars_Dauntless_Effect_DC:
-            m_nRegenBonusPct = 0x1B18 # int32
-            regen_pct_per_unit = 0x1B1C # int32
-            regen_pct_per_captain = 0x1B20 # int32
-            regen_pct_per_boss = 0x1B24 # int32
+            m_flRegenBonusPct = 0x1B18 # float32
+            regen_pct_per_unit = 0x1B1C # float32
+            regen_pct_per_captain = 0x1B20 # float32
+            regen_pct_per_boss = 0x1B24 # float32
             radius = 0x1B28 # float32
         class CDOTA_Item_DarkCarnival_Relic_ChillingCane:
             pass
@@ -17725,6 +17915,10 @@ class Schemas:
             pass
         class CDOTA_Modifier_Juggernaut_Healing_Ward_Aura:
             healing_ward_movespeed_tooltip = 0x1B18 # int32
+        class CDOTA_Ability_Sandstinger_BurrowStrike:
+            pass
+        class CDOTA_Item_Recipe_DC_Vermillion_Robe:
+            pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_DrumMagazine_Buff:
             attack_speed_per_attack = 0x1B18 # int32
         class CDOTA_Ability_DarkCarnival_Slark_SaltwaterShiv:
@@ -17744,6 +17938,8 @@ class Schemas:
         class CDOTA_Item_DC_Mistwoods_Striders:
             pass
         class CDOTA_Item_DarkCarnival_Relic_NapalmArray:
+            pass
+        class CDOTA_Item_DarkCarnival_Relic_BloatedBilesac:
             pass
         class CDOTA_Modifier_Muerta_PartingShot_PhysicalBodyDebuff:
             m_hSoulEntity = 0x1B18 # CHandle<CBaseEntity>
@@ -17906,6 +18102,8 @@ class Schemas:
             corruption = 0x1B18 # int32
         class CDOTA_Modifier_CrystalMaiden_FreezingField_DC_Center:
             radius = 0x1B18 # float32
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_CurseWhistle_Lifesteal:
+            lifesteal_pct = 0x1B18 # float32
         class CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Brewmaster_4:
             pass
         class CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Phantom_Assassin_3:
@@ -18000,6 +18198,7 @@ class Schemas:
         class CDOTA_Modifier_Item_DarkCarnival_Relic_HypnoticSalts:
             duration_per_kill = 0x1B20 # float32
             duration_per_captain_kill = 0x1B24 # float32
+            max_bonus_duration_pct = 0x1B28 # float32
         class CDOTA_Ability_Kunkka_Return_DC:
             pass
         class CDOTA_Item_DarkCarnival_Relic_Curiosity:
@@ -18044,6 +18243,13 @@ class Schemas:
             bonus_strength = 0x1B18 # int32
             bonus_damage = 0x1B1C # int32
             duration = 0x1B20 # float32
+        class CDOTA_Modifier_Bex_EldritchGrasp_Pull:
+            m_hGrasper = 0x1B18 # CHandle<CBaseEntity>
+            m_vPullLoc = 0x1B1C # VectorWS
+            m_vPreviousPullLoc = 0x1B28 # VectorWS
+            pull_speed = 0x1B34 # float32
+            tentacle_pull_to_range = 0x1B38 # float32
+            pull_break_distance = 0x1B3C # float32
         class CDOTA_Ability_Marci_Unleash:
             duration = 0x580 # float32
             pulse_radius = 0x584 # float32
@@ -18066,6 +18272,8 @@ class Schemas:
             pass
         class CDOTA_Modifier_Morphling_Morph_Str_Intrinsic:
             morph_rate = 0x1B18 # float32
+        class CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net:
+            pass
         class CDOTA_Modifier_Item_DC_SlippersOfTheAbyss:
             bonus_movement_speed = 0x1B18 # int32
             bonus_damage_melee = 0x1B1C # int32
@@ -18073,6 +18281,8 @@ class Schemas:
             bonus_armor = 0x1B24 # int32
             lifesteal_percent = 0x1B28 # int32
             bonus_evasion = 0x1B2C # int32
+        class CDOTA_Item_DC_Arcanists_Armor:
+            pass
         class CDOTA_Item_DarkCarnival_Relic_MoonGlaive:
             m_vecMarkedUnits = 0x660 # CUtlVector<CHandle<CBaseEntity>>
             m_iAttackIndex = 0x678 # int32
@@ -18336,6 +18546,8 @@ class Schemas:
             radius_bonus_pct = 0x1B30 # float32
             m_bRangedAxePending = 0x1B34 # bool
             m_bMeleeAxePending = 0x1B35 # bool
+        class CDOTA_Ability_Bex_UnstoppableMadness_DC:
+            pass
         class CDOTA_Ability_ArcWarden_Flux_DC:
             pass
         class CDOTA_Item_DarkCarnival_Relic_WildRaptors:
@@ -18364,6 +18576,8 @@ class Schemas:
             pass
         class CDOTA_Item_OblivionStaff:
             pass
+        class CDOTA_Modifier_Bex_TendrilSlow:
+            slow_pct = 0x1B18 # int32
         class CDOTA_Modifier_Pangolier_GyroshellBounce:
             m_vLoc = 0x1B18 # VectorWS
             m_flPredictedTotalTime = 0x1B24 # float32
@@ -18565,6 +18779,8 @@ class Schemas:
         class CDOTA_Item_DC_Enchanted_Quiver:
             pass
         class CDOTA_Modifier_Gyrocopter_HomingMissile_DC:
+            pass
+        class CDOTA_Item_DarkCarnival_Relic_SunwardArmor:
             pass
         class CDOTA_Ability_DarkSeer_Vacuum_DC:
             m_vPullLocation = 0x580 # VectorWS
@@ -18898,6 +19114,8 @@ class Schemas:
             m_iStat = 0x1B2C # int32
         class CDOTA_Item_Dagon_Upgraded3:
             pass
+        class CDOTA_Modifier_Bex_Madness_Intrinsic:
+            m_InFlightAttackRecords = 0x1B18 # CUtlVector<AttackRecord_t>
         class CDOTA_Ability_DarkWillow_CursedCrown:
             m_hSourceAbility = 0x580 # CHandle<CDOTABaseAbility>
         class CDOTA_Modifier_EmberSpirit_Immolation_Aura:
@@ -19017,6 +19235,8 @@ class Schemas:
             pass
         class CDOTA_Item_NetherRaiment:
             pass
+        class CDOTA_Ability_Bex_Engorge:
+            m_nFXIndex = 0x580 # ParticleIndex_t
         class CDOTA_Modifier_Marci_Guardian_Buff:
             lifesteal_pct = 0x1B18 # float32
             bonus_damage = 0x1B1C # int32
@@ -19162,6 +19382,8 @@ class Schemas:
             vTargetPosition = 0x1B18 # VectorWS
         class CDOTA_Modifier_DarkCarnival_Lich_Hypothermia_Gloat:
             m_NextLaughTime = 0x1B18 # GameTime_t
+        class CDOTA_Ability_Sandstinger_Burrow:
+            pass
         class CDOTA_Modifier_DarkCarnival_Ascension:
             m_flAscensionBonusDamage = 0x1B18 # float32
             m_flAscensionBonusHealth = 0x1B1C # float32
@@ -19173,6 +19395,15 @@ class Schemas:
             m_nTempViewer = 0x1B38 # int32
             m_nModelScale = 0x1B3C # int32
             m_bRespawnCage = 0x1B40 # bool
+        class CDOTA_Modifier_Item_DC_Vindicators_Axe:
+            bonus_damage = 0x1B18 # int32
+            bonus_attack_speed = 0x1B1C # int32
+            lifesteal_percent = 0x1B20 # int32
+            vengeance_bonus_damage = 0x1B24 # int32
+            vengeance_bonus_armor = 0x1B28 # int32
+            bonus_agility = 0x1B2C # int32
+            movement_speed_percent_bonus = 0x1B30 # int32
+            m_nFxIndex = 0x1B34 # ParticleIndex_t
         class CDOTA_Item_DarkCarnival_TomeOfAghanim:
             pass
         class CDOTA_Modifier_Oracle_DivinersDeck_TheWorld_DC:
@@ -19442,6 +19673,8 @@ class Schemas:
             bonus_health = 0x1B1C # int32
         class CDOTA_Modifier_Item_Circlet:
             bonus_all_stats = 0x1B18 # int32
+        class CDOTA_Modifier_Bex_HowlingMass_Transform:
+            m_nCastFXIndex = 0x1B18 # ParticleIndex_t
         class CDOTA_Modifier_Marci_Bodyguarded:
             bodyguard_attack_range_buffer = 0x1B18 # int32
             lifesteal_pct = 0x1B1C # float32
@@ -19518,6 +19751,8 @@ class Schemas:
             m_flChaseTimeRemaining = 0x1B28 # float32
             box_travel_time = 0x1B2C # float32
             chase_hit_radius = 0x1B30 # float32
+        class CDOTA_Ability_SlimeLauncher_AreaIgnite:
+            m_hThinker = 0x580 # CHandle<CBaseEntity>
         class CDOTA_Item_Recipe_DC_Telescope:
             pass
         class CDOTA_Modifier_DC_Tesla_Coil:
@@ -19610,6 +19845,13 @@ class Schemas:
             bonus_intellect = 0x1B1C # int32
             damage_per_burn = 0x1B20 # float32
             feedback_mana_burn = 0x1B24 # float32
+        class CDOTA_Modifier_Bex_Shriek_Radial:
+            radial_blast_radius = 0x1B18 # float32
+            radial_blast_penalty = 0x1B1C # float32
+            damage = 0x1B20 # float32
+            madness = 0x1B24 # float32
+            m_flInterval = 0x1B28 # float32
+            m_nShriekFXIndex = 0x1B40 # ParticleIndex_t
         class CDOTA_Ability_Largo_AmphibianRhapsody_FightSong:
             radius = 0x590 # float32
             battle_burst_duration = 0x594 # float32
@@ -19703,9 +19945,10 @@ class Schemas:
             cleave_ending_width = 0x1B28 # float32
             cleave_distance = 0x1B2C # float32
             damage_bonus = 0x1B30 # float32
-            m_nFXIndex = 0x1B34 # ParticleIndex_t
-            cleave_damage = 0x1B38 # float32
-            cooldown_reduction_per_hero_hit = 0x1B3C # float32
+            str_damage_pct = 0x1B34 # float32
+            m_nFXIndex = 0x1B38 # ParticleIndex_t
+            cleave_damage = 0x1B3C # float32
+            cooldown_reduction_per_hero_hit = 0x1B40 # float32
         class CDOTA_Modifier_MudGolem_CloakAura:
             radius = 0x1B18 # float32
         class CDOTA_Modifier_KoboldTaskmaster_SpeedAura:
@@ -19731,6 +19974,8 @@ class Schemas:
             pass
         class CDOTA_Modifier_Item_OgreAxe:
             bonus_strength = 0x1B18 # int32
+        class CDOTA_Ability_Bex_Madness:
+            pass
         class CDOTA_Modifier_Largo_Song_Speed_Burst:
             movespeed_bonus_burst = 0x1B18 # float32
             num_stacks = 0x1B1C # int32
@@ -19789,6 +20034,7 @@ class Schemas:
             stun_duration = 0x1B24 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_ResoundingGong:
             radial_count = 0x1B20 # int32
+            confusion_duration_pct = 0x1B24 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_AviatorsRadio_CallDown:
             m_flRadius = 0x1B18 # float32
             m_flDamage = 0x1B1C # float32
@@ -20018,7 +20264,7 @@ class Schemas:
         class CDOTA_Item_Polliwog_Charm:
             pass
         class CDOTA_Item_Gungir:
-            pass
+            m_hTravelDamagedUnits = 0x660 # CUtlVector<CHandle<CBaseEntity>>
         class CDOTA_Modifier_Item_Shivas_Guard_Thinker:
             m_fCurRadius = 0x1B18 # float32
             m_fLastThink = 0x1B1C # GameTime_t
@@ -20104,6 +20350,15 @@ class Schemas:
             m_nPortalFXIndex = 0x1B28 # ParticleIndex_t
         class CDOTA_Modifier_DarkCarnival_CosmicJelly_AcidBurst_Fuse:
             m_hKiller = 0x1B18 # CHandle<CDOTA_BaseNPC>
+        class CDOTA_Modifier_DarkCarnival_Elite_Revival:
+            revive_time = 0x1B18 # float32
+            skeleton_count = 0x1B1C # float32
+            skeleton_count_per_ascension = 0x1B20 # float32
+            skeleton_base_ascension = 0x1B24 # float32
+            skeleton_radius = 0x1B28 # float32
+            skeleton_health_pct = 0x1B2C # float32
+            skeleton_damage_pct = 0x1B30 # float32
+            m_bRevived = 0x1B34 # bool
         class CDOTA_Modifier_DarkCarnival_Elite_Shell_Counterspell:
             pass
         class CDOTA_Modifier_Item_DC_CarapaceOfQaldin:
@@ -20234,6 +20489,9 @@ class Schemas:
         class CDOTA_Modifier_Item_DarkCarnival_Relic_TrainingScope:
             captain_agility_gain = 0x1B20 # int32
             captain_damage_gain = 0x1B24 # float32
+            max_stacks_per_round = 0x1B28 # int32
+            m_nCaptainsRound = 0x1B2C # int32
+            m_nCaptainsThisRound = 0x1B30 # int32
         class CDOTA_Modifier_Oracle_DivinersDeck_Death_Next_DC:
             pass
         class CDOTA_Modifier_Oracle_DivinersDeck_TheLovers_DC:
@@ -20690,6 +20948,46 @@ class Schemas:
             m_nManaCost = 0x5D4 # int32
             m_hSourceCaster = 0x5D8 # CHandle<CBaseEntity>
             m_nPreviewFX = 0x5DC # ParticleIndex_t
+        class CDOTA_Modifier_Bex_HowlingMass:
+            damage_tick_rate = 0x1B18 # float32
+            damage_per_second = 0x1B1C # float32
+            madness_per_second = 0x1B20 # float32
+            m_vPreviousLocation = 0x1B24 # VectorWS
+            m_vDesiredLocation = 0x1B30 # VectorWS
+            m_flLastTentacleLaunchTime = 0x1B3C # GameTime_t
+            tentacle_cooldown = 0x1B40 # float32
+            m_nLastSentTentacleIndex = 0x1B60 # int32
+            m_nTentacleToDestroyIndex = 0x1B64 # int32
+            m_vCurrentTentacleLocation = 0x1B68 # VectorWS
+            break_distance = 0x1B74 # int32
+            shield_base = 0x1B78 # int32
+            total_shield = 0x1B7C # int32
+            m_nDamageAbsorbed = 0x1B80 # int32
+            status_resistance = 0x1B84 # int32
+            model_scale_animate_time = 0x1B88 # float32
+            m_bEnableMotionController = 0x1B8C # bool
+            damage_radius = 0x1B90 # float32
+            shriek_radius = 0x1B94 # float32
+            shrieks_per_second = 0x1B98 # float32
+            permanent_radial_shriek = 0x1B9C # int32
+            tentacle_spring_k = 0x1BA0 # float32
+            resistance_coefficient = 0x1BA4 # float32
+            resistance_power = 0x1BA8 # float32
+            constant_movement_force = 0x1BAC # float32
+            resistance_coefficient_while_engorging = 0x1BB0 # float32
+            mass_while_engorging = 0x1BB4 # float32
+            max_velocity = 0x1BB8 # float32
+            m_flLastDamageTime = 0x1BBC # GameTime_t
+            horror_release_threshold = 0x1BC0 # float32
+            m_flBarrierLossAccumulated = 0x1BC4 # float32
+            m_vPosLastTick = 0x1BC8 # VectorWS
+            m_flLastTick = 0x1BD4 # GameTime_t
+            m_arrVelocityTracker = 0x1BD8 # Vector[3]
+            m_bLastTickHadControl = 0x1BFC # bool
+            m_bWasTeleport = 0x1BFD # bool
+            m_bExtendedForEngorge = 0x1BFE # bool
+            m_bInAggressiveStance = 0x1BFF # bool
+            m_qBallOrientation = 0x1C00 # Quaternion
         class CDOTA_Modifier_Muerta_PierceTheVeil:
             bonus_damage = 0x1B18 # int32
             m_InFlightAttackRecords = 0x1B20 # CUtlVector<AttackRecord_t>
@@ -20768,6 +21066,14 @@ class Schemas:
             pass
         class CDOTA_Modifier_Pudge_Swallow_Effect:
             pass
+        class CDOTA_Modifier_Sandstinger_BurrowStrikeEmerge:
+            emerge_delay = 0x1B18 # float32
+            emerge_animation_rate = 0x1B1C # float32
+            attack_damage_pct = 0x1B20 # float32
+            radius = 0x1B24 # float32
+            stun_duration = 0x1B28 # float32
+            knockback_distance = 0x1B2C # float32
+            knockback_height = 0x1B30 # float32
         class CDOTA_Ability_DarkCarnival_Broodmother_SpinWeb:
             pass
         class CDOTA_Modifier_Item_DC_CreedOfOmniscience:
@@ -21118,6 +21424,13 @@ class Schemas:
         class CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam:
             m_nFXIndex = 0x1B20 # ParticleIndex_t
             m_hSigil = 0x1B24 # CHandle<CBaseEntity>
+            punch_chance_pct = 0x1B28 # int32
+            punch_crit_pct = 0x1B2C # float32
+            air_time = 0x1B30 # float32
+            kick_chance_pct = 0x1B34 # int32
+            kick_crit_pct = 0x1B38 # float32
+            m_PunchRecords = 0x1B40 # CUtlVector<AttackRecord_t>
+            m_KickRecords = 0x1B58 # CUtlVector<AttackRecord_t>
         class CDOTA_Modifier_Special_Bonus_Manaloss_Reduction:
             value = 0x1B18 # float32
         class CDOTA_Item_Occult_Bracelet:
@@ -21503,11 +21816,12 @@ class Schemas:
             m_iLastRolledRecord = 0x1B2C # AttackRecord_t
             m_bLastRollSuccess = 0x1B2E # bool
         class CDOTA_Modifier_Oracle_DivinersDeck_Intrinsic_DC:
-            enabled = 0x1B50 # bool
-            cards_pulled = 0x1B54 # int32
-            spell_amplification = 0x1B58 # float32
-            gold_bonus_pct = 0x1B5C # float32
-            int_bonus_pct = 0x1B60 # float32
+            enabled = 0x1B68 # bool
+            cards_pulled = 0x1B6C # int32
+            scepter_bonus_cards = 0x1B70 # int32
+            spell_amplification = 0x1B74 # float32
+            gold_bonus_pct = 0x1B78 # float32
+            int_bonus_pct = 0x1B7C # float32
         class CDOTA_Item_DC_Revenants_Tome:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope:
@@ -21601,7 +21915,7 @@ class Schemas:
             hero_duration = 0x1B18 # float32
             creep_duration = 0x1B1C # float32
             hero_movespeed_percent = 0x1B20 # int32
-            creep_movespeed_percent = 0x1B24 # int32
+            creep_movespeed_percent = 0x1B24 # float32
         class CDOTA_Ability_DoomBringer_Lvl_Pain:
             pass
         class CDOTA_Modifier_FacelessVoid_TimeZone_Effect:
@@ -21616,6 +21930,8 @@ class Schemas:
         class CDOTA_Ability_Beastmaster_DrumsOfSlom_Stop:
             pass
         class CDOTA_Ability_Storm_Spirit_Electric_Rave:
+            pass
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessTimeout:
             pass
         class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_CrystalMaidenFreezingField:
             pass
@@ -21782,6 +22098,27 @@ class Schemas:
         class CDOTA_Modifier_Item_Boots_Of_Bearing_Aura:
             aura_movement_speed = 0x1B18 # int32
             aura_health_regen = 0x1B1C # float32
+        class CDOTA_Modifier_Bex_Engorge:
+            m_vecEngorgedEnemies = 0x1B18 # CUtlVector<CHandle<CBaseEntity>>
+            radius = 0x1B30 # float32
+            modelscale = 0x1B34 # float32
+            break_distance = 0x1B38 # int32
+            m_vPreviousPosition = 0x1B3C # VectorWS
+        class CDOTA_Modifier_Bex_EldritchGrasp_Latch:
+            latch_range = 0x1B18 # float32
+            madness_per_second = 0x1B1C # float32
+            damage_per_second = 0x1B20 # float32
+            latch_first_tick_delay = 0x1B24 # float32
+            latch_tick_count = 0x1B28 # int32
+            duration = 0x1B2C # float32
+            m_flNextTickTime = 0x1B30 # GameTime_t
+            m_flTickInterval = 0x1B34 # float32
+            m_nTicksApplied = 0x1B38 # int32
+            slow_pct = 0x1B3C # float32
+            attackspeed_slow = 0x1B40 # int32
+            m_hGrasper = 0x1B44 # CHandle<CBaseEntity>
+            m_nTentacleFXIndex = 0x1B48 # ParticleIndex_t
+            m_bPullFailure = 0x1B4C # bool
         class CDOTA_Ability_Dawnbreaker_Converge:
             pass
         class CDOTA_Ability_Snapfire_Buckshot:
@@ -21956,6 +22293,8 @@ class Schemas:
             m_bScepterCast = 0x1B48 # bool
             m_bReflection = 0x1B49 # bool
             m_bEndNext = 0x1B4A # bool
+        class CDOTA_Modifier_DarkCarnival_Cogliacci_Defeat:
+            pass
         class CDOTA_Ability_RangedClown_Attack:
             pass
         class CDOTA_Item_DC_LongclawsAmulet:
@@ -22246,6 +22585,16 @@ class Schemas:
             radius = 0x1B54 # float32
         class CDOTA_Modifier_DarkCarnival_AirlockNPCBlind:
             pass
+        class CDOTA_Modifier_DarkCarnival_Elite_Unstable:
+            initial_delay = 0x1B18 # float32
+            interval = 0x1B1C # float32
+            trigger_radius = 0x1B20 # float32
+            fuse_time = 0x1B24 # float32
+            radius = 0x1B28 # float32
+            stun_duration = 0x1B2C # float32
+            damage_pct = 0x1B30 # float32
+            m_bFuseActive = 0x1B34 # bool
+            m_flNextFuseTime = 0x1B38 # GameTime_t
         class CDOTA_Modifier_Item_DarkCarnival_Relic_SunbreezeTwine:
             pass
         class CDOTA_Item_DarkCarnival_Relic_KrawsOldFaithful:
@@ -22316,7 +22665,7 @@ class Schemas:
         class CDOTA_Ability_Bane_Enfeeble:
             pass
         class CDOTA_Ability_DarkCarnival_Aghanim_SpellSwap:
-            m_nChannelFXIndex = 0x5B0 # ParticleIndex_t
+            m_nChannelFXIndex = 0x5C8 # ParticleIndex_t
         class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_AxeCullingBlade:
             pass
         class CDOTA_Modifier_SpiritBreaker_GreaterBash_DC:
@@ -22324,6 +22673,7 @@ class Schemas:
             bonus_chance_pct = 0x1B1C # int32
             bonus_chance_duration = 0x1B20 # float32
             damage = 0x1B24 # float32
+            debuff_immune_bonus_damage_pct = 0x1B28 # float32
         class CDOTA_Modifier_Oracle_RainOfDestiny_DC:
             heal_amp = 0x1B18 # int32
         class CDOTA_Ability_Greevil_Miniboss_Sight:
@@ -22665,6 +23015,8 @@ class Schemas:
             pass
         class CDOTA_Ability_Special_Bonus_Gold_lvl10_l:
             pass
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_WhirlingDeath:
+            pass
         class CDOTA_Modifier_BotChallenge_SkeletonKing_BoneGuard_DamageTracker:
             m_hBoneGuardSourceAbility = 0x1B18 # CHandle<CDOTABaseAbility>
         class CDOTA_Item_Recipe_Wind_Waker:
@@ -22739,6 +23091,8 @@ class Schemas:
             damage_percent = 0x1B18 # float32
             tick_rate = 0x1B1C # float32
             base_damage = 0x1B20 # int32
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_DawnbreakerStarbreaker:
+            pass
         class CDOTA_Modifier_DarkCarnival_RunActivityModifier:
             pass
         class CDOTA_Modifier_Item_DC_Keen_Optic:
@@ -22755,8 +23109,6 @@ class Schemas:
             currentEffectSpeed = 0x1B28 # float32
             particleLingerInfo = 0x1B2C # Vector
             m_nFXIndex = 0x1B38 # ParticleIndex_t
-        class CDOTA_Modifier_Item_DarkCarnival_Relic_WhirlingDeath:
-            pass
         class CDOTA_Item_DarkCarnival_Relic_MoonstriderSaddle:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Boomstick:
@@ -22873,6 +23225,8 @@ class Schemas:
             bonus_cooldown = 0x1B1C # float32
             bonus_health_regen = 0x1B20 # float32
             bonus_mana_regen = 0x1B24 # float32
+        class CDOTA_Modifier_Item_DC_Devils_Will_Mark:
+            pass
         class CDOTA_Item_Recipe_DC_Fairy_Trinket:
             pass
         class CDOTA_Item_DarkCarnival_Relic_WhirlwindRig:
@@ -23014,6 +23368,8 @@ class Schemas:
             heal_pct = 0x1B2C # int32
         class CDOTA_Modifier_Oracle_DivinersDeck_TheFool_DC:
             gold_bonus_pct = 0x1B18 # float32
+        class CDOTA_Ability_DarkCarnival_EventNPC_RubickPortal:
+            pass
         class CDOTA_Modifier_ChangeTreeModel_Thinker:
             m_hTree = 0x1B18 # CHandle<CBaseEntity>
             m_strModel = 0x1B20 # CUtlString
@@ -23113,7 +23469,6 @@ class Schemas:
         class CDOTA_Modifier_Windrunner_Windrun_DC:
             movespeed_bonus_pct = 0x1B18 # int32
             m_bDispellable = 0x1B1C # bool
-            m_nAuraFXIndex = 0x1B20 # ParticleIndex_t
         class CDOTA_Ability_DarkCarnival_Slark_DarkPact:
             pass
         class CDOTA_Modifier_Largo_DC_CatchyLick_Collateral:
@@ -23236,6 +23591,10 @@ class Schemas:
             attackslow = 0x1B1C # int32
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_DisposeSlow:
             movement_slow_pct = 0x1B18 # float32
+        class CDOTA_Modifier_DarkCarnival_Elite_Glimmer:
+            interval = 0x1B18 # float32
+            invis_duration = 0x1B1C # float32
+            fade_time = 0x1B20 # float32
         class CDOTA_Item_DC_OgreSealTotem:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_FragileEgg:
@@ -23275,6 +23634,8 @@ class Schemas:
             base_proc_dmg = 0x1B18 # int32
             proc_dmg_pct = 0x1B1C # int32
         class CDOTA_Item_Recipe_MagicWand:
+            pass
+        class CDOTA_Ability_Bex_Tendril:
             pass
         class CDOTA_Modifier_Muerta_PierceTheVeil_Buff:
             modelscale = 0x1B18 # int32
@@ -23324,6 +23685,7 @@ class Schemas:
             pass
         class CDOTA_Modifier_Ogre_Magi_Item_Multicast:
             strength_for_one_pct = 0x1B18 # float32
+            multicast_radius = 0x1B1C # float32
         class CDOTA_Modifier_Batrider_Stoked:
             duration = 0x1B18 # float32
         class CDOTA_Modifier_QueenOfPain_Arcana_Kill_Effect:
@@ -23475,6 +23837,8 @@ class Schemas:
             pass
         class CDOTA_Modifier_AntiMage_Empowered_ManaBreak_Debuff:
             pass
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphWindrunnerFocusFire:
+            pass
         class CDOTA_Ability_DarkCarnival_Flamethrower:
             speed = 0x580 # int32
             projectile_count = 0x584 # int32
@@ -23494,6 +23858,10 @@ class Schemas:
             pass
         class CDOTA_Ability_Marci_Bodyguard_DC:
             pass
+        class CDOTA_Item_DarkCarnival_Relic_FertileWraps:
+            pass
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_FireRemnant_Immolation:
+            immolation_tick_interval = 0x1B18 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Affix_ChangeAbilityValue:
             unAffixAbilityID = 0x1B18 # AbilityID_t
             nBonusPct = 0x1B1C # int32
@@ -23870,6 +24238,7 @@ class Schemas:
             pass
         class DarkCarnivalPlayerEventOptions_t:
             m_bInteracted = 0x30 # bool
+            m_bShowPointer = 0x31 # bool
             m_vecEventOptions = 0x38 # CUtlVectorEmbeddedNetworkVar<DarkCarnivalEventOption_t>
         class CDOTACustomGameHeroPickRules:
             m_Phase = 0x498 # DOTACustomHeroPickRulesPhase_t
@@ -24083,55 +24452,55 @@ class Schemas:
             m_vecRecipes = 0x168 # CUtlVectorEmbeddedNetworkVar<DarkCarnivalShopItemStatus_t>
             m_vecRelics = 0x1D0 # CUtlVectorEmbeddedNetworkVar<DarkCarnivalRelicStatus_t>
             m_nRespawnsLeft = 0x238 # int32
-            m_nRerollCost = 0x23C # int32
-            m_nFreeRerollsRemaining = 0x240 # int32
-            m_bTomePurchasedThisRound = 0x244 # bool
-            m_bLifePurchasedThisRound = 0x245 # bool
-            m_nAutoReviveGoldCharged = 0x248 # int32
-            m_nTomesPuchased = 0x24C # int32
-            m_nLivesPuchased = 0x250 # int32
-            m_nRerollsPurchased = 0x254 # int32
-            m_nGoldDebt = 0x258 # int32
-            m_nMaxRespawnsBonus = 0x25C # int32
-            m_flLifeCostReductionPct = 0x260 # float32
-            m_nSelectedSouvenir = 0x264 # AbilityID_t
-            m_nCarnivalTickets = 0x268 # int32
-            m_bReadyToAdvance = 0x26C # bool
-            m_bReadyForStrategyTime = 0x26D # bool
-            m_bShardPurchased = 0x26E # bool
-            m_bScepterPurchased = 0x26F # bool
-            m_nLockedShopItemMask = 0x270 # uint32
-            m_nShopRollCount = 0x274 # int32
-            m_bShopOpen = 0x278 # bool
-            m_vIntroDestination = 0x27C # VectorWS
-            m_hActiveEventNPC = 0x288 # CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>
-            m_hAffixViewerItem = 0x28C # CHandle<CBaseEntity>
-            m_sPlayerWarning = 0x290 # CUtlString
-            m_vecItemsInSellback = 0x298 # CNetworkUtlVectorBase<CHandle<CBaseEntity>>
-            m_vecItemPool = 0x2B0 # CNetworkUtlVectorBase<AbilityID_t>
-            m_flLegendaryAffixChance = 0x2C8 # float32
-            m_vecSkippedShopItems = 0x2D0 # CUtlVector<AbilityID_t>
-            m_vecShopItemsRolledThisRound = 0x2E8 # CUtlVector<AbilityID_t>
-            m_vecSeenNotBoughtShopItems = 0x300 # CUtlVector<AbilityID_t>
-            m_vecLockedShopItemsSinceRoll = 0x318 # CUtlVector<AbilityID_t>
-            m_vecAutoCombineAllowedRecipes = 0x330 # CUtlVector<AbilityID_t>
-            m_nLastLimitedTimeOfferItem = 0x348 # AbilityID_t
-            m_vecActiveArcanaCards = 0x350 # CUtlVector<DarkCarnivalGameModeModifierID_t>
-            m_mapRoundArcanaCards = 0x368 # CUtlOrderedMap<int32,DarkCarnivalGameModeModifierID_t>
-            m_mapRoundKills = 0x390 # CUtlOrderedMap<int32,int32>
-            m_mapRoundDeaths = 0x3B8 # CUtlOrderedMap<int32,int32>
-            m_flTomeChance = 0x3E0 # float32
-            m_nBlessingFreeRerollsRemaining = 0x3E4 # int32
-            m_bBlessingFreeRerollsGranted = 0x3E8 # bool
-            m_nFavorFreeRerollsGranted = 0x3EC # int32
-            m_nCarnivalTicketsEarned = 0x3F0 # int32
-            m_vecSeenSouvenirs = 0x3F8 # CUtlVector<AbilityID_t>
-            m_bLoadingFinished = 0x410 # bool
-            m_bOwesLifeForRevive = 0x411 # bool
-            m_hAugmentSmithHeldItem = 0x414 # CHandle<CBaseEntity>
-            m_bEggKeeperDoubleOrNothing = 0x418 # bool
-            m_bWonEggKeeperDoubleOrNothing = 0x419 # bool
-            m_bLastStandingInBigTopBrawl = 0x41A # bool
+            m_bOwesLifeForRevive = 0x23C # bool
+            m_nRerollCost = 0x240 # int32
+            m_nFreeRerollsRemaining = 0x244 # int32
+            m_bTomePurchasedThisRound = 0x248 # bool
+            m_bLifePurchasedThisRound = 0x249 # bool
+            m_nAutoReviveGoldCharged = 0x24C # int32
+            m_nTomesPuchased = 0x250 # int32
+            m_nLivesPuchased = 0x254 # int32
+            m_nRerollsPurchased = 0x258 # int32
+            m_nGoldDebt = 0x25C # int32
+            m_nMaxRespawnsBonus = 0x260 # int32
+            m_flLifeCostReductionPct = 0x264 # float32
+            m_nSelectedSouvenir = 0x268 # AbilityID_t
+            m_nCarnivalTickets = 0x26C # int32
+            m_bReadyToAdvance = 0x270 # bool
+            m_bReadyForStrategyTime = 0x271 # bool
+            m_bShardPurchased = 0x272 # bool
+            m_bScepterPurchased = 0x273 # bool
+            m_nLockedShopItemMask = 0x274 # uint32
+            m_nShopRollCount = 0x278 # int32
+            m_bShopOpen = 0x27C # bool
+            m_vIntroDestination = 0x280 # VectorWS
+            m_hActiveEventNPC = 0x28C # CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>
+            m_hAffixViewerItem = 0x290 # CHandle<CBaseEntity>
+            m_sPlayerWarning = 0x298 # CUtlString
+            m_vecItemsInSellback = 0x2A0 # CNetworkUtlVectorBase<CHandle<CBaseEntity>>
+            m_vecItemPool = 0x2B8 # CNetworkUtlVectorBase<AbilityID_t>
+            m_flLegendaryAffixChance = 0x2D0 # float32
+            m_vecSkippedShopItems = 0x2D8 # CUtlVector<AbilityID_t>
+            m_vecShopItemsRolledThisRound = 0x2F0 # CUtlVector<AbilityID_t>
+            m_vecSeenNotBoughtShopItems = 0x308 # CUtlVector<AbilityID_t>
+            m_vecLockedShopItemsSinceRoll = 0x320 # CUtlVector<AbilityID_t>
+            m_vecAutoCombineAllowedRecipes = 0x338 # CUtlVector<AbilityID_t>
+            m_nLastLimitedTimeOfferItem = 0x350 # AbilityID_t
+            m_vecActiveArcanaCards = 0x358 # CUtlVector<DarkCarnivalGameModeModifierID_t>
+            m_mapRoundArcanaCards = 0x370 # CUtlOrderedMap<int32,DarkCarnivalGameModeModifierID_t>
+            m_mapRoundKills = 0x398 # CUtlOrderedMap<int32,int32>
+            m_mapRoundDeaths = 0x3C0 # CUtlOrderedMap<int32,int32>
+            m_flTomeChance = 0x3E8 # float32
+            m_nBlessingFreeRerollsRemaining = 0x3EC # int32
+            m_bBlessingFreeRerollsGranted = 0x3F0 # bool
+            m_nFavorFreeRerollsGranted = 0x3F4 # int32
+            m_nCarnivalTicketsEarned = 0x3F8 # int32
+            m_vecSeenSouvenirs = 0x400 # CUtlVector<AbilityID_t>
+            m_bLoadingFinished = 0x418 # bool
+            m_hAugmentSmithHeldItem = 0x41C # CHandle<CBaseEntity>
+            m_bEggKeeperDoubleOrNothing = 0x420 # bool
+            m_bWonEggKeeperDoubleOrNothing = 0x421 # bool
+            m_bLastStandingInBigTopBrawl = 0x422 # bool
         class CDOTA_Modifier_Aghsfort_AggroOverride:
             pass
         class CDOTA_Modifier_Aghsfort_TempBuff_CorpseExplosion_Aura:
@@ -24239,7 +24608,7 @@ class Schemas:
             m_hCrystal = 0x1B18 # CHandle<CBaseEntity>
             m_hDisabledAbility = 0x1B1C # CHandle<CBaseEntity>
             m_hDummyAbility = 0x1B20 # CHandle<CBaseEntity>
-            m_nDisabledAbilityIndex = 0x1B24 # int32
+            m_bSwappingAbilities = 0x1B24 # bool
         class CDOTA_Ability_DarkCarnival_Tidehunter_Ravage:
             projectile_width = 0x580 # int32
             duration = 0x584 # float32
@@ -24550,6 +24919,12 @@ class Schemas:
             stun_duration = 0x1B1C # float32
             damage = 0x1B20 # float32
             m_bCancelled = 0x1B24 # bool
+        class CDOTA_Modifier_Item_DC_Vindicators_Axe_Berserk:
+            berserk_bonus_attack_speed = 0x1B18 # int32
+            berserk_bonus_movement_speed = 0x1B1C # int32
+            berserk_bonus_movement_speed_melee = 0x1B20 # int32
+            berserk_slow_resist = 0x1B24 # float32
+            berserk_slow_resist_melee = 0x1B28 # float32
         class CDOTA_Modifier_Item_DC_Enchanted_Quiver:
             bonus_attack_range = 0x1B18 # int32
             bonus_damage = 0x1B1C # int32
@@ -24557,6 +24932,18 @@ class Schemas:
             bonus_attack_damage = 0x1B24 # int32
             bonus_intellect = 0x1B28 # int32
             m_InFlightAttackRecords = 0x1B30 # CUtlVector<AttackRecord_t>
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_ResoundingGong_Madness:
+            confusion_damage_pct = 0x1B18 # float32
+            confusion_attack_speed = 0x1B1C # int32
+            confusion_attack_range_bonus = 0x1B20 # int32
+            confusion_attack_range_min = 0x1B24 # int32
+            confusion_movement_speed_pct = 0x1B28 # int32
+            confusion_force_attack_buffer = 0x1B2C # int32
+            confusion_fake_self_attack_lifetime = 0x1B30 # float32
+            m_hTarget = 0x1B34 # CHandle<CBaseEntity>
+            m_bYieldedForceAttack = 0x1B38 # bool
+            m_iOriginalAttackCapability = 0x1B3C # int32
+            m_nOriginalProjectileSpeed = 0x1B40 # int32
         class CDOTA_Item_DarkCarnival_Relic_RocketRig:
             pass
         class CDOTA_Modifier_Lua_Vertical_Motion:
@@ -24764,6 +25151,7 @@ class Schemas:
             bonus_movespeed_pct = 0x1B20 # float32
             captain_kill_extension = 0x1B24 # float32
             kill_extension = 0x1B28 # float32
+            max_bonus_duration_pct = 0x1B2C # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_RestlessRound_Thinker:
             revenant_height = 0x1B18 # float32
             revenant_hits = 0x1B1C # int32
@@ -25034,6 +25422,8 @@ class Schemas:
             captain_revenant_count = 0x1B28 # int32
         class CDOTA_Modifier_KeeperOfTheLight_RadiantBind_DC_Tracker:
             pass
+        class CDOTA_Item_DarkCarnival_Relic_PulsarExplosion:
+            pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Spellslinger_Restore:
             duration = 0x1B18 # float32
             restore_tickrate = 0x1B1C # float32
@@ -25265,6 +25655,14 @@ class Schemas:
             berserk_slow_resist_melee = 0x1B2C # float32
         class CDOTA_Item_Recipe_CraniumBasher:
             pass
+        class CDOTA_Modifier_Bex_Madness_Tracker:
+            m_flCurrentMadness = 0x1B18 # float32
+            display_overhead_numbers = 0x1B1C # int32
+            display_health_bar_fx = 0x1B20 # int32
+            max_madness = 0x1B24 # float32
+            madness_recovery_delay = 0x1B28 # float32
+            madness_recovery_rate = 0x1B2C # float32
+            magic_resist_debuff_per_stack = 0x1B30 # float32
         class CDOTA_Ability_Largo_AmphibianRhapsody_Song:
             double_song = 0x580 # int32
             song_cost_reduction_per_stack = 0x584 # float32
@@ -25367,8 +25765,6 @@ class Schemas:
             nQuadrant = 0x1B18 # int32
             focusfire_damage_reduction = 0x1B1C # int32
             bonus_range = 0x1B20 # int32
-        class CDOTA_Modifier_Windrunner_ShackleShot_DamageAmp_DC:
-            stun_damage_amp_pct = 0x1B18 # float32
         class CDOTA_Modifier_Windrunner_ShackleShot_DC:
             bounce_dmg = 0x1B18 # float32
             shackle_distance = 0x1B1C # float32
@@ -25447,7 +25843,18 @@ class Schemas:
             m_bUsesTransformedHealth = 0x1D61 # bool
             m_bHasEndingCameraYaw = 0x1D62 # bool
             m_flEndingCameraYaw = 0x1D64 # float32
-            m_BoxBreakWaitEndTime = 0x1D98 # GameTime_t
+            m_bEndingSceneStarted = 0x1D98 # bool
+            m_bHowlingMassRanOver = 0x1D99 # bool
+            m_bAwaitingTransformedIntro = 0x1D9A # bool
+            m_bTransformedIntroStarted = 0x1D9B # bool
+            m_bTransformationHealComplete = 0x1D9C # bool
+            m_flTransformationReactionEndTime = 0x1DA0 # GameTime_t
+            m_flTransformedIntroStartTime = 0x1DA4 # GameTime_t
+            m_flTransformedIntroEndTime = 0x1DA8 # GameTime_t
+            m_BoxBreakWaitEndTime = 0x1DAC # GameTime_t
+            m_nRunOverMadnessFX = 0x1DB0 # ParticleIndex_t
+            m_bTransformed = 0x1DB4 # bool
+            m_flFrustrationGestureStartTime = 0x1DB8 # GameTime_t
         class CDOTA_Modifier_Item_DarkCarnival_Relic_OldPebble:
             bonus_armor = 0x1B20 # float32
             attack_speed_reduction = 0x1B24 # float32
@@ -25492,6 +25899,24 @@ class Schemas:
         class CDOTA_Modifier_Item_CrellasCrozier_Movespeed_Debuff:
             movespeed_steal_pct = 0x1B18 # float32
             m_nFXIndex = 0x1B1C # ParticleIndex_t
+        class CDOTA_Modifier_Bex_HowlingMass_HorrorRetaliate_Tracker:
+            horror_release_interval = 0x1B18 # float32
+            m_vecHorrorTargets = 0x1B20 # CUtlVector<CHandle<CDOTA_BaseNPC>>
+        class CDOTA_Modifier_Bex_Shriek:
+            m_flNextProjectileTime = 0x1B18 # GameTime_t
+            m_flInterval = 0x1B1C # float32
+            m_flFacingTarget = 0x1B20 # float32
+            m_nProjectilesLaunched = 0x1B24 # int32
+            m_nProjectilesToLaunch = 0x1B28 # int32
+            m_hShriekEndPoint = 0x1B2C # CHandle<CBaseEntity>
+            m_nShriekFXIndex = 0x1B30 # ParticleIndex_t
+            projectile_count = 0x1B34 # int32
+            projectile_speed = 0x1B38 # float32
+            projectile_width_start = 0x1B3C # float32
+            projectile_width_end = 0x1B40 # float32
+            projectile_vision = 0x1B44 # float32
+            turn_rate = 0x1B48 # float32
+            min_range = 0x1B4C # float32
         class CDOTA_Modifier_Hoodwink_Boomerang_Invulnerable:
             pass
         class CDOTA_Modifier_Snapfire_GobbleUp_Creep:
@@ -25657,6 +26082,8 @@ class Schemas:
             overload_duration = 0x1B28 # float32
         class CDOTA_Modifier_Mirana_Leap_Root:
             pass
+        class CDOTA_Modifier_DarkCarnival_Aghanim_ReviveCrystal_Prisoner:
+            pass
         class CDOTA_Ability_DarkCarnival_AxeAutomaton_BerserkersCall:
             pass
         class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphUrsaEarthshock:
@@ -25683,6 +26110,8 @@ class Schemas:
             extra_targets = 0x1B20 # int32
         class CDOTA_Item_DarkCarnival_Relic_TinyBoat:
             pass
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam_PunchVisual:
+            punch_air_height = 0x1B18 # float32
         class CDOTA_Modifier_Rune_ExtraDamage:
             m_iAdditionalDamagePct = 0x1B18 # int32
         class CDOTA_Modifier_RootedUndispellable:
@@ -25971,7 +26400,7 @@ class Schemas:
             bonus_armor = 0x1B30 # float32
             bonus_attack_speed = 0x1B34 # int32
         class CDOTA_Modifier_Special_Mars_Spear_Burning_Trail_Burn_DC:
-            shard_dps = 0x1B18 # int32
+            m_flShardDPS = 0x1B18 # float32
             shard_move_slow_pct = 0x1B1C # int32
             shard_interval = 0x1B20 # float32
         class CDOTA_Modifier_BackdoorProtectionActive:
@@ -26105,6 +26534,8 @@ class Schemas:
             m_flWindMax = 0x57C # float32
             m_flWindMapMin = 0x580 # float32
             m_flWindMapMax = 0x584 # float32
+        class CDOTA_Unit_Cogliacci_HowlingMass:
+            pass
         class CDOTA_Unit_DarkCarnival_FrogMystic:
             pass
         class CDOTA_Modifier_ForgargersHealth_Buff:
@@ -26196,6 +26627,8 @@ class Schemas:
             pass
         class CDOTA_Ability_Lion_FingerOfDeath:
             m_nFXIndex = 0x580 # ParticleIndex_t
+        class CDOTA_Modifier_DarkCarnival_Cogliacci_EldritchDeath:
+            pass
         class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_DarkSeerIonShell:
             pass
         class CDOTA_Modifier_Item_DC_WandOfTheBrine:
@@ -26204,12 +26637,19 @@ class Schemas:
             mana_regen_multiplier = 0x1B20 # int32
         class CDOTA_Ability_VoidSpirit_IntrinsicEdge_DC:
             pass
-        class CDOTA_Item_DarkCarnival_Relic_WhirlingDeath:
-            pass
         class CDOTA_Modifier_LegionCommander_GladiatorsUnite_Thinker:
             initial_max_health_heal = 0x1B18 # int32
             radius = 0x1B1C # float32
             m_nFXIndex = 0x1B20 # ParticleIndex_t
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_EngorgersOrb:
+            aoe_per_kill = 0x1B20 # int32
+            captain_duration = 0x1B24 # float32
+            unit_duration = 0x1B28 # float32
+            kill_radius = 0x1B2C # float32
+            max_bonus_duration_pct = 0x1B30 # float32
+            m_bMassActive = 0x1B34 # bool
+        class CDOTA_Item_DarkCarnival_Relic_WhirlingDeath:
+            pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_FrostbiteSkull_Counter:
             base_damage = 0x1B18 # float32
             int_damage_pct = 0x1B1C # float32
@@ -26318,6 +26758,8 @@ class Schemas:
             damage = 0x1B20 # float32
             pulse_interval = 0x1B24 # float32
             num_pulses = 0x1B28 # int32
+        class CDOTA_Item_Recipe_DC_Vindicators_Axe:
+            pass
         class CDOTA_Modifier_DarkCarnival_Retrieval_Object:
             m_hVIP = 0x1B1C # CHandle<CBaseEntity>
             m_hCarrier = 0x1B20 # CHandle<CBaseEntity>
@@ -26567,6 +27009,10 @@ class Schemas:
         class CDOTA_Modifier_CrystalMaiden_FrozenExpanse:
             aoe_bonus = 0x1B18 # float32
             self_cast_range_bonus = 0x1B1C # int32
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_FocusFireShot:
+            shot_radius = 0x1B18 # float32
+            shot_delay = 0x1B1C # float32
+            shot_damage = 0x1B20 # float32
         class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphGyrocopterHomingMissile:
             pass
         class CDOTA_Item_DC_CreedOfOmniscience:
@@ -26842,6 +27288,8 @@ class Schemas:
             animation_rate = 0x1B40 # float32
         class CDOTA_Ability_DarkCarnival_Aghanim_Blink:
             m_vStartLocation = 0x580 # VectorWS
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_FocusFire:
+            shot_interval = 0x1B18 # float32
         class CDOTA_Ability_DarkCarnival_PugnaAutomaton_NetherBlast:
             pass
         class CDOTA_Modifier_Cyclone:
@@ -27242,7 +27690,7 @@ class Schemas:
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps:
             duration = 0x1B20 # float32
         class CDOTA_Modifier_Oracle_DivinersDeck_TheTower_DC:
-            barrier_amount = 0x1B18 # int32
+            barrier_amount = 0x1B18 # float32
             barrier_restore_time = 0x1B1C # float32
             m_nDamageAbsorbed = 0x1B20 # int32
             m_timeLastDamage = 0x1B24 # GameTime_t
@@ -27376,6 +27824,8 @@ class Schemas:
             m_vStartPos = 0x1B38 # VectorWS
         class CDOTA_Modifier_DarkCarnival_HealthLost:
             m_nHealthLostPct = 0x1B18 # int32
+        class CDOTA_Modifier_DarkCarnival_Elite_Stone_Stone:
+            bonus_physical_damage = 0x1B18 # float32
         class CDOTA_Modifier_VoidSpirit_AetherRemnant_Pull_DC:
             m_nPlayerID = 0x1B18 # PlayerID_t
             m_fMovementSpeed = 0x1B1C # float32
@@ -27465,6 +27915,8 @@ class Schemas:
             pass
         class CDOTA_Ability_Bloodseeker_Bloodrage:
             m_hTarget = 0x580 # CHandle<CBaseEntity>
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_BexShriek:
+            pass
         class CDOTA_Modifier_Item_DC_Ballista:
             bonus_attack_damage = 0x1B18 # int32
             bonus_agility = 0x1B1C # int32
@@ -27498,6 +27950,18 @@ class Schemas:
             manacost_reduction = 0x1B20 # float32
         class CDOTA_Modifier_Item_Diadem:
             bonus_all_stats = 0x1B18 # int32
+        class CDOTA_Modifier_Bex_CosmicHorrorBehavior:
+            split = 0x1B18 # bool
+            large = 0x1B19 # bool
+            horror_search_radius = 0x1B1C # float32
+            building_damage_multiplier = 0x1B20 # float32
+            horror_attack_speed = 0x1B24 # int32
+            m_flMadnessOnHit = 0x1B28 # float32
+            m_hPriorityTarget = 0x1B2C # CHandle<CBaseEntity>
+            m_hSecondaryTarget = 0x1B30 # CHandle<CBaseEntity>
+            armor = 0x1B34 # float32
+            magic_resist = 0x1B38 # float32
+            horror_resistance_share_percent = 0x1B3C # float32
         class CDOTA_Modifier_Snapfire_Boomstick:
             damage_amp_min = 0x1B18 # float32
             damage_amp_max = 0x1B1C # float32
@@ -27588,6 +28052,11 @@ class Schemas:
         class CDOTA_Modifier_DarkCarnival_Cogliacci_StolenItems:
             m_hClown = 0x1B18 # CHandle<CBaseEntity>
             m_vClownPosition = 0x1B1C # VectorWS
+        class CDOTA_Modifier_DarkCarnival_NagaSiren_EnsnareThinker:
+            attack_damage_pct = 0x1B18 # float32
+            root_duration = 0x1B1C # float32
+            radius = 0x1B20 # float32
+            m_nMarkerFXIndex = 0x1B24 # ParticleIndex_t
         class CDOTA_Modifier_DarkCarnival_FacelessVoid_TimeZone_Effect:
             enemy_move_slow = 0x1B18 # float32
             enemy_attack_slow = 0x1B1C # float32
@@ -27636,6 +28105,8 @@ class Schemas:
             pass
         class CDOTA_Ability_Special_Bonus_Armor_15:
             pass
+        class CDOTA_Unit_Hero_Bex:
+            pass
         class CDOTA_Unit_Hero_Mars:
             pass
         class CDOTA_Unit_Pugna_Automaton:
@@ -27675,6 +28146,8 @@ class Schemas:
         class CDOTA_Modifier_Eul_Cyclone_Thinker:
             pass
         class CDOTA_Item_Recipe_SheepStick:
+            pass
+        class CDOTA_Modifier_Bex_CosmicHorrors_Rooted:
             pass
         class CDOTA_Modifier_Grimstroke_Scepter_Buff:
             images_movespeed_bonus = 0x1B18 # int32
@@ -27812,6 +28285,14 @@ class Schemas:
             pass
         class CDOTA_Item_OrchidMalevolence:
             pass
+        class CDOTA_Modifier_Bex_TendrilDeath:
+            pass
+        class CDOTA_Modifier_Bex_TendrilBehavior:
+            tentacle_health = 0x1B18 # int32
+            tentacle_armor = 0x1B1C # float32
+            madness_on_hit = 0x1B20 # float32
+            slow_duration = 0x1B24 # float32
+            m_nFXIndex = 0x1B28 # ParticleIndex_t
         class CDOTA_Modifier_Largo_AmphibianRhapsody_Self_Tracker:
             m_nNumSuccess = 0x1B18 # int32
             m_nNumFail = 0x1B1C # int32
@@ -28072,25 +28553,34 @@ class Schemas:
             wheel_wave_interval = 0x5AC # float32
             rear_wheel_distance = 0x5B0 # float32
             m_flWheelLineLength = 0x5B4 # float32
-            m_flWheelCountPct = 0x5B8 # float32
-            m_flEscalationPct = 0x5BC # float32
-            m_flCastEscalationPct = 0x5C0 # float32
-            m_nWavesLeft = 0x5C4 # int32
-            m_NextWave = 0x5C8 # GameTime_t
-            m_NextWheelCreate = 0x5CC # GameTime_t
-            m_nLastWaveSource = 0x600 # int32
+            m_bTransformedWaves = 0x5B8 # bool
+            m_flWheelCountPct = 0x5BC # float32
+            m_flEscalationPct = 0x5C0 # float32
+            m_flCastEscalationPct = 0x5C4 # float32
+            m_nWavesLeft = 0x5C8 # int32
+            m_NextWave = 0x5CC # GameTime_t
+            m_NextWheelCreate = 0x5D0 # GameTime_t
+            m_nLastWaveSource = 0x608 # int32
         class CDOTA_Ability_DarkCarnival_SvenAutomaton_StormHammer:
             bolt_aoe = 0x580 # float32
             bolt_speed = 0x584 # float32
             bolt_stun_duration = 0x588 # float32
             vision_radius = 0x58C # float32
             vision_duration = 0x590 # float32
+        class CDOTA_Modifier_DarkCarnival_Elite_Stone_Gaze:
+            gaze_radius = 0x1B18 # float32
+            vision_cone = 0x1B1C # float32
+            face_duration = 0x1B20 # float32
+            stone_duration = 0x1B24 # float32
+            bonus_physical_damage = 0x1B28 # float32
         class CDOTA_Item_DC_StonyCoat:
             pass
         class CDOTA_Item_DC_IceDragonMaw:
             pass
         class CDOTA_Item_DC_Vambrace:
             m_iStat = 0x660 # int32
+        class CDOTA_Item_Recipe_DC_Apex:
+            pass
         class CDOTA_Item_DarkCarnival_Relic_RiftAidKit:
             pass
         class CDOTA_Item_DC_Proximity_Mine_Tome:
@@ -28099,6 +28589,30 @@ class Schemas:
             pass
         class CDOTA_Modifier_Gyrocopter_RocketBarrage_Turret_DC:
             pass
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_PulsarExplosion_Hammer:
+            m_hHammer = 0x1B18 # CHandle<CDOTABaseAbility>
+            m_bLanded = 0x1B1C # bool
+            m_bReturning = 0x1B1D # bool
+            m_vDirection = 0x1B20 # Vector
+            m_vStart = 0x1B2C # VectorWS
+            m_vLastTrailLocation = 0x1B38 # VectorWS
+            m_flLastThinkTime = 0x1B44 # GameTime_t
+            m_flReturnTime = 0x1B48 # GameTime_t
+            m_flTravelled = 0x1B4C # float32
+            m_flRange = 0x1B50 # float32
+            m_flSpeed = 0x1B54 # float32
+            m_flRadius = 0x1B58 # float32
+            m_flDamage = 0x1B5C # float32
+            m_flFlareRadius = 0x1B60 # float32
+            m_flFlareDuration = 0x1B64 # float32
+            m_flPauseDuration = 0x1B68 # float32
+            m_bTrailStarted = 0x1B6C # bool
+            m_nSolarGuardianRadius = 0x1B70 # int32
+            m_nSolarGuardianEffectivenessPct = 0x1B74 # int32
+            m_hSolarGuardianThinker = 0x1B78 # CHandle<CBaseEntity>
+            m_hOutwardHits = 0x1B80 # CUtlVector<CHandle<CBaseEntity>>
+            m_hReturnHits = 0x1B98 # CUtlVector<CHandle<CBaseEntity>>
+            m_nFXIndex = 0x1BB0 # ParticleIndex_t
         class CDOTA_Ability_ArcWarden_TempestDouble_DC:
             m_hDoubles = 0x580 # CHandle<CBaseEntity>
         class CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Lifestealer_3:
@@ -28155,8 +28669,9 @@ class Schemas:
             damage_duration = 0x1B28 # float32
             m_flDamageInterval = 0x1B2C # float32
             damage_aoe = 0x1B30 # float32
-            m_hTriggerCaster = 0x1B34 # CHandle<CBaseEntity>
-            m_hBuffCaster = 0x1B38 # CHandle<CBaseEntity>
+            high_damage_speech_threshold = 0x1B34 # float32
+            m_hTriggerCaster = 0x1B38 # CHandle<CBaseEntity>
+            m_hBuffCaster = 0x1B3C # CHandle<CBaseEntity>
             m_vecDamageTicks = 0x1B40 # CUtlVector<float32>
             m_bSpokeConcept = 0x1B58 # bool
         class CDOTA_Modifier_Snapfire_FiresnapCookie_ShortHop:
@@ -28243,6 +28758,7 @@ class Schemas:
             explosion_radius = 0x1B24 # float32
             explosion_damage_pct = 0x1B28 # float32
             m_flBarrier = 0x1B2C # float32
+            m_nMaxBarrier = 0x1B30 # int32
         class CDOTA_Modifier_Spawnlord_Master_Stomp:
             armor_reduction_pct = 0x1B18 # int32
         class CDOTA_Modifier_Mutation_Treecutter_Aura:
@@ -28316,20 +28832,32 @@ class Schemas:
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_FreezingFieldSlow:
             movespeed_slow = 0x1B18 # float32
             attack_slow = 0x1B1C # float32
+        class CDOTA_Modifier_SlimeLauncher_AreaIgniteThinker:
+            radius = 0x1B18 # float32
+            area_duration = 0x1B1C # float32
+            area_tick_interval = 0x1B20 # float32
+            linger_duration = 0x1B24 # float32
+            m_bImpacted = 0x1B28 # bool
+            m_nMarkerFXIndex = 0x1B2C # ParticleIndex_t
+            m_nLaunchFXIndex = 0x1B30 # ParticleIndex_t
         class CDOTA_Modifier_DarkCarnival_UndyingClown_Zombie_Body:
             zombie_health = 0x1B18 # int32
         class CDOTA_Modifier_DarkCarnival_ShrineHeal:
-            max_health_pct = 0x1B18 # float32
-            max_mana_pct = 0x1B1C # float32
-            max_health_pct_reduction_per_insanity = 0x1B20 # float32
-            max_mana_pct_reduction_per_insanity = 0x1B24 # float32
-            health_regen_multiplier = 0x1B28 # float32
-            mana_regen_multiplier = 0x1B2C # float32
-            m_flLastHealTime = 0x1B30 # GameTime_t
+            health_restore_pct = 0x1B18 # float32
+            mana_restore_pct = 0x1B1C # float32
+            health_regen_multiplier = 0x1B20 # float32
+            mana_regen_multiplier = 0x1B24 # float32
+            m_flLastHealTime = 0x1B28 # GameTime_t
         class CDOTA_Modifier_Item_DarkCarnival_Relic_DancingDragon:
             bonus_cast_range = 0x1B20 # int32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_SolarMirror:
-            pass
+            sun_strike_bonus_radius = 0x1B20 # float32
+            sun_strike_delay = 0x1B24 # float32
+            sun_strike_charges = 0x1B28 # int32
+            charge_cooldown = 0x1B2C # float32
+            charge_think_interval = 0x1B30 # float32
+            m_flActiveThinkInterval = 0x1B34 # float32
+            m_bChargesEnabled = 0x1B38 # bool
         class CDOTA_Modifier_Item_DarkCarnival_Relic_SeedRepeater:
             acorn_shot_chance_pct = 0x1B20 # int32
         class CDOTA_Modifier_CrystalMaiden_FreezingField_DC:
@@ -28356,9 +28884,10 @@ class Schemas:
             m_flCastRange = 0x1B68 # float32
             m_flCenterMoveSpeed = 0x1B6C # float32
             m_vCenterGoal = 0x1B70 # VectorWS
-            m_hCenter = 0x1B7C # CHandle<CBaseEntity>
-            m_nFXIndex = 0x1B80 # ParticleIndex_t
-            m_hHitEntities = 0x1B98 # CUtlVector<CHandle<CBaseEntity>>
+            m_vCenterTarget = 0x1B7C # VectorWS
+            m_hCenter = 0x1B88 # CHandle<CBaseEntity>
+            m_nFXIndex = 0x1B8C # ParticleIndex_t
+            m_hHitEntities = 0x1BA8 # CUtlVector<CHandle<CBaseEntity>>
         class CDOTA_Modifier_DarkCarnival_PointDefense_VIP:
             pass
         class CDOTA_Ability_DarkCarnival_RollingGlobe_MadDash:
@@ -28698,6 +29227,11 @@ class Schemas:
             pass
         class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphLegionCommanderPressTheAttack:
             pass
+        class CDOTA_Modifier_Item_DC_Vermillion_Robe_Flames:
+            nuke_base_damage = 0x1B18 # float32
+            nuke_max_hp_pct = 0x1B1C # float32
+            nuke_delay = 0x1B20 # float32
+            bonus_aoe_radius = 0x1B24 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_TotalRebuke:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_WingmansBadge_Wingman:
@@ -28869,7 +29403,8 @@ class Schemas:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_KrawsOldFaithful_Image:
             image_slash_delay = 0x1B18 # float32
-            image_raptor_factor_pct = 0x1B1C # float32
+            image_radius_pct = 0x1B1C # float32
+            image_damage_pct = 0x1B20 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_BoneGuard_Skeleton:
             skeleton_acquire_radius = 0x1B18 # float32
             skeleton_follow_distance = 0x1B1C # float32
@@ -29220,9 +29755,11 @@ class Schemas:
             m_vLastPosition = 0x1B38 # VectorWS
             m_bWasMotionControlled = 0x1B44 # bool
             m_nLastGameState = 0x1B48 # int32
-            remnant_duration = 0x1B4C # float32
-            max_remnants = 0x1B50 # int32
-            teleport_distance = 0x1B54 # float32
+            m_nImmolationFXIndex = 0x1B4C # ParticleIndex_t
+            remnant_duration = 0x1B50 # float32
+            max_remnants = 0x1B54 # int32
+            teleport_distance = 0x1B58 # float32
+            immolation_radius = 0x1B5C # float32
         class CFilterMassGreater:
             m_fFilterMass = 0x4D0 # float32
         class CDOTA_Modifier_OgreSealTotem_Slow:
@@ -29293,6 +29830,12 @@ class Schemas:
             creep_lifesteal_reduction_pct = 0x1B24 # int32
             deny_lifesteal_reduction_pct = 0x1B28 # int32
             pure_damage_lifesteal_pct = 0x1B2C # int32
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MarsSpearVolley:
+            m_nNextTarget = 0x1B30 # int32
+            m_nSoldiersSpawned = 0x1B34 # int32
+            m_nSoldierCount = 0x1B38 # int32
+            m_flSoldierInterval = 0x1B3C # float32
+            m_flTelegraphDuration = 0x1B40 # float32
         class CDOTA_Modifier_GigaClown_EarthShock_Thinker:
             impact_radius = 0x1B18 # float32
             shock_interval = 0x1B1C # float32
@@ -30288,14 +30831,15 @@ class Schemas:
             speed = 0x1B30 # int32
         class CDOTA_Ability_Mars_Spear_DC:
             hAlreadyHitList = 0x580 # CUtlVector<CHandle<CBaseEntity>>
-            m_bBoomstickExploded = 0x598 # bool
-            damage = 0x5B0 # int32
-            hImpaledTargetList = 0x5B8 # CUtlVector<CHandle<CBaseEntity>>
-            m_nCaptainsImpaled = 0x5D0 # int32
-            m_nMaxImpaleCaptains = 0x5D4 # int32
-            m_bHadBulwarkEnabled = 0x5D8 # bool
-            m_vLastTrailThinkerLocation = 0x5DC # VectorWS
-            bHasStartedBurning = 0x5E8 # bool
+            hBoomstickHitList = 0x598 # CUtlVector<CHandle<CBaseEntity>>
+            m_bBoomstickExploded = 0x5B0 # bool
+            damage = 0x5C8 # int32
+            hImpaledTargetList = 0x5D0 # CUtlVector<CHandle<CBaseEntity>>
+            m_nCaptainsImpaled = 0x5E8 # int32
+            m_nMaxImpaleCaptains = 0x5EC # int32
+            m_bHadBulwarkEnabled = 0x5F0 # bool
+            m_vLastTrailThinkerLocation = 0x5F4 # VectorWS
+            bHasStartedBurning = 0x600 # bool
         class CDOTA_Modifier_Item_DC_Pyrebrand_Commanders_Aura:
             burn_radius = 0x1B18 # float32
             tick_interval = 0x1B1C # float32
@@ -30311,6 +30855,8 @@ class Schemas:
             replica_duration = 0x1B54 # float32
             captain_replica_health_pct = 0x1B58 # int32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_FireRemnant_Remnant:
+            pass
+        class CDOTA_Item_DC_AghanimScepter:
             pass
         class CDOTA_Ability_Greevil_Miniboss_Green_Overgrowth:
             pass
@@ -30694,7 +31240,13 @@ class Schemas:
         class CDOTA_Item_DarkCarnival_Relic_SplinteredBolt:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff:
-            aura_radius = 0x1B20 # float32
+            base_damage = 0x1B20 # float32
+            int_damage_pct = 0x1B24 # float32
+            radius = 0x1B28 # float32
+            tick_interval = 0x1B2C # float32
+            empower_pct = 0x1B30 # float32
+            m_bBurnActive = 0x1B34 # bool
+            m_flTimeSinceBurn = 0x1B38 # float32
         class CDOTABehaviorCommandMoveToPosition:
             m_MoveTo = 0x68 # CDOTABehaviorMoveTo
             m_vPosition = 0x150 # VectorWS
@@ -30761,9 +31313,10 @@ class Schemas:
             m_flOldPitch = 0x1B24 # float32
             m_qRotation = 0x1B28 # QAngle
             m_nRotations = 0x1B34 # int32
-            m_vDirection = 0x1B38 # Vector
-            m_flEndTime = 0x1B44 # float32
-            air_time = 0x1B48 # float32
+            m_bMotionInterrupted = 0x1B38 # bool
+            m_vDirection = 0x1B3C # Vector
+            m_flEndTime = 0x1B48 # float32
+            air_time = 0x1B4C # float32
         class CDOTA_Ability_Lycan_Pack_Hunter:
             pass
         class CDOTA_Modifier_Gyrocopter_Rocket_Barrage_Movespeed:
@@ -30820,6 +31373,8 @@ class Schemas:
             quiver_bonus_pct = 0x1B20 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_GravediggersCloak:
             max_health_heal_pct = 0x1B20 # float32
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_BloatedBilesac_Slow:
+            slow_pct = 0x1B18 # float32
         class CDOTA_Modifier_Hidden_NoDamage:
             pass
         class CDOTA_Ability_Frogmen_WaterBubble_Base:
@@ -30915,6 +31470,8 @@ class Schemas:
             cooldown_reduction = 0x1B20 # float32
             invis_duration = 0x1B24 # float32
         class CDOTA_Item_DarkCarnival_Relic_AdeptsTalon:
+            pass
+        class CDOTA_Modifier_Dawnbreaker_SolarGuardian_DebuffImmune_DC:
             pass
         class CDOTA_Ability_DarkCarnival_ChillingCane:
             pass
@@ -31086,6 +31643,8 @@ class Schemas:
         class CDOTA_BinaryObject:
             m_bActive = 0x498 # bool
             m_nBinaryID = 0x49C # int32
+        class CDOTA_Unit_DarkCarnival_NagaSiren:
+            pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Bristleback:
             m_flBackDamage = 0x1B20 # float32
             side_damage_reduction = 0x1B24 # float32
@@ -31141,6 +31700,15 @@ class Schemas:
             m_nTotalManaDrained = 0x1B38 # int32
             m_nSelfBuffSerialNumber = 0x1B3C # int32
             m_nTargetDebuffSerialNumber = 0x1B40 # int32
+        class CDOTA_Modifier_DarkCarnival_Aghanim_ReviveCrystal:
+            num_crystal_hits = 0x1B18 # int32
+            revive_crystal_health_bar_offset = 0x1B1C # float32
+            revive_crystal_vision = 0x1B20 # float32
+            revive_crystal_orbit_radius = 0x1B24 # float32
+            revive_crystal_orbit_period = 0x1B28 # float32
+            revive_crystal_height = 0x1B2C # float32
+            m_hPrisoner = 0x1B30 # CHandle<CBaseEntity>
+            m_flRotation = 0x1B34 # float32
         class CDOTA_Modifier_DarkCarnival_Lich_Hypothermia_Slow:
             slow_movement_speed = 0x1B18 # float32
             slow_attack_speed = 0x1B1C # float32
@@ -31159,6 +31727,8 @@ class Schemas:
         class CDOTA_Ability_DarkSeer_WallOfReplica_DC:
             width = 0x580 # float32
             m_vEndpoint = 0x584 # VectorWS
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_GoblinsGreed_Gold:
+            pass
         class CDOTA_Modifier_DarkCarnival_CosmicRoshan_Roar_Thinker:
             m_fLastRadius = 0x1B18 # float32
             m_fCurRadius = 0x1B1C # float32
@@ -31523,6 +32093,8 @@ class Schemas:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_BerserkersKit:
             rage_effect_pct = 0x1B20 # float32
+        class CDOTA_Modifier_Dawnbreaker_FireWreath_IgnoreCelestialHammer:
+            pass
         class CDOTA_Modifier_No_Invisibility:
             pass
         class CLogicProximity:
@@ -31774,6 +32346,9 @@ class Schemas:
             pass
         class CDOTA_Item_Ring_Of_Basilius:
             pass
+        class CDOTA_Ability_Bex_Tendril_Strike:
+            strike_cast_range = 0x580 # float32
+            strike_radius = 0x584 # float32
         class CDOTA_Ability_Ringmaster_TameTheBeasts:
             m_vCrackLocation = 0x580 # VectorWS
             m_pTarget = 0x590 # CDOTA_BaseNPC*
@@ -32052,8 +32627,9 @@ class Schemas:
             hex_duration = 0x1B2C # float32
             cc_immune_damage = 0x1B30 # float32
             burn_duration = 0x1B34 # float32
-            m_ProcAttackRecords = 0x1B38 # CUtlVector<AttackRecord_t>
-            m_nProcTick = 0x1B50 # int32
+            mage_slayer_duration = 0x1B38 # float32
+            m_ProcAttackRecords = 0x1B40 # CUtlVector<AttackRecord_t>
+            m_nProcTick = 0x1B58 # int32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_RampagePaws:
             pass
         class CDOTA_Modifier_Mars_ArenaOfBlood_AnimationAura_DC:
@@ -32290,6 +32866,16 @@ class Schemas:
             str_steal = 0x1B18 # int32
             model_scale_up = 0x1B1C # int32
             m_nHealthToRestore = 0x1B20 # int32
+        class CDOTA_Modifier_DarkCarnival_Elite_Stone_Facing:
+            gaze_radius = 0x1B18 # float32
+            vision_cone = 0x1B1C # float32
+            face_duration = 0x1B20 # float32
+            stone_duration = 0x1B24 # float32
+            bonus_physical_damage = 0x1B28 # float32
+            m_flAccumulatedTime = 0x1B2C # float32
+            m_flLastThink = 0x1B30 # GameTime_t
+            m_nFXIndex = 0x1B34 # ParticleIndex_t
+            m_nDebuffFXIndex = 0x1B38 # ParticleIndex_t
         class CDOTA_Modifier_Item_DC_Proximity_Mine_Tome:
             m_vecMines = 0x1B18 # CUtlVector<CHandle<CBaseEntity>>
             m_vLastPosition = 0x1B30 # VectorWS
@@ -32331,8 +32917,10 @@ class Schemas:
             m_ThinkTimer = 0x1A58 # CountdownTimer
         class CDOTA_Modifier_Item_DarkCarnival_Relic_FatalBonds:
             m_vecBondedUnits = 0x1B20 # CUtlVector<CHandle<CBaseEntity>>
-            bond_duration = 0x1B38 # float32
-            damage_share_pct = 0x1B3C # float32
+            m_nDamageTick = 0x1B50 # int32
+            m_nDamageAppliedThisTick = 0x1B54 # int32
+            bond_duration = 0x1B58 # float32
+            damage_share_pct = 0x1B5C # float32
         class CDOTA_Ability_Grimstroke_DarkArtistry:
             m_vCastDir = 0x580 # Vector
             m_vVectorTargetEndpoint = 0x58C # VectorWS
@@ -32398,6 +32986,8 @@ class Schemas:
             m_hSoulCollectionList = 0x1B40 # CUtlVector<CHandle<CBaseEntity>>
         class CDOTA_Modifier_Item_Mask_Crit_Lifesteal:
             lifesteal_flat = 0x1B18 # int32
+        class CDOTA_Modifier_DarkCarnival_Cogliacci_BounceBurnTick:
+            pass
         class CDOTA_Modifier_DarkCarnival_BossSpawnAnimation:
             pass
         class CDOTA_Item_DC_Penta_Edged_Sword:
@@ -32698,6 +33288,9 @@ class Schemas:
             min_execute_threshold = 0x5B8 # float32
             max_execute_threshold = 0x5BC # float32
             m_nFXIndex = 0x5C0 # ParticleIndex_t
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud_Barrier:
+            m_nBarrierMax = 0x1B18 # int32
+            m_nBarrierRemaining = 0x1B1C # int32
         class CDOTA_Modifier_Item_DC_Bandits_Arbalest:
             bonus_damage = 0x1B18 # int32
             chain_chance = 0x1B1C # int32
@@ -32838,10 +33431,17 @@ class Schemas:
             pass
         class CDOTA_Ability_DarkCarnival_Cogliacci_Transformation:
             pass
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_BexShriek:
+            projectile_count = 0x1B18 # int32
+            projectile_width_start = 0x1B1C # float32
+            projectile_width_end = 0x1B20 # float32
+            turn_rate = 0x1B24 # float32
         class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphKeeperOfTheLightWillOWisp:
             pass
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_EarthshockSlow:
             shock_slow_pct = 0x1B18 # float32
+        class CDOTA_Modifier_Sandstinger_CausticSlow:
+            caustic_slow_pct = 0x1B18 # float32
         class CDOTA_Modifier_HallOfFame_Glow:
             m_vecGlowingPlayerIDs = 0x1B18 # CUtlVector<PlayerID_t>
             m_vecGlowingPlayerIDs2 = 0x1B30 # CUtlVector<PlayerID_t>
@@ -32981,6 +33581,11 @@ class Schemas:
             bubble_heal_per_tick = 0x1B18 # int32
             heal_tick_interval = 0x1B1C # float32
             m_nFXIndex = 0x1B20 # ParticleIndex_t
+        class CDOTA_Modifier_Item_DC_Arcanists_Armor_Barrier:
+            barrier_amount = 0x1B18 # int32
+            barrier_block = 0x1B1C # int32
+            barrier_block_creep = 0x1B20 # int32
+            active_reflection_pct = 0x1B24 # int32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_MiasmaFang_Thinker:
             radius = 0x1B18 # float32
             start_radius = 0x1B1C # float32
@@ -33102,6 +33707,8 @@ class Schemas:
             aoe = 0x1B20 # float32
             charges_per_death = 0x1B24 # int32
             m_nCounter = 0x1B28 # int32
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphMarsSpear:
+            pass
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_PressTheAttack:
             move_speed = 0x1B18 # float32
             hp_regen = 0x1B1C # float32
@@ -33155,6 +33762,10 @@ class Schemas:
             pulse_cooldown_reduction = 0x1B24 # float32
         class CDOTA_Item_DarkCarnival_Relic_StonehallGauntlet:
             pass
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_CurseWhistle:
+            buff_duration = 0x1B20 # float32
+            m_bRadialActive = 0x1B40 # bool
+            m_nRadialWavesHandled = 0x1B44 # int32
         class CDOTA_Modifier_DarkCarnival_PrimalSpring_Thinker:
             impact_radius = 0x1B18 # float32
         class CDOTA_Ability_DarkCarnival_Pie:
@@ -33276,7 +33887,7 @@ class Schemas:
             bonus_outgoing_damage_pct = 0x1B34 # float32
         class CDOTA_Modifier_DarkCarnival_Aghanim_CrystalAttack_Active:
             pulse_radius = 0x1B18 # float32
-            pulse_damage_pct = 0x1B1C # int32
+            pulse_damage_pct = 0x1B1C # float32
             debuff_duration = 0x1B20 # float32
         class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_AgiAdaptiveStrike:
             pass
@@ -33414,9 +34025,10 @@ class Schemas:
             m_flOldPitch = 0x1B24 # float32
             m_qRotation = 0x1B28 # QAngle
             m_nRotations = 0x1B34 # int32
-            m_vDirection = 0x1B38 # Vector
-            m_flEndTime = 0x1B44 # float32
-            push_length = 0x1B48 # float32
+            m_bMotionInterrupted = 0x1B38 # bool
+            m_vDirection = 0x1B3C # Vector
+            m_flEndTime = 0x1B48 # float32
+            push_length = 0x1B4C # float32
         class CDOTA_Modifier_Visage_Silent_As_The_Grave_Bonus:
             bonus_damage = 0x1B18 # int32
         class CDOTA_Modifier_LoneDruid_SavageRoar:
@@ -33559,6 +34171,9 @@ class Schemas:
             pass
         class CDOTA_Modifier_Item_Assault_Cuirass_Negative_Armor_Aura:
             pass
+        class CDOTA_Ability_Bex_CosmicHorrors:
+            m_vecHorrorsLarge = 0x580 # CUtlVector<CHandle<CBaseEntity>>
+            m_vecHorrorsSmall = 0x598 # CUtlVector<CHandle<CBaseEntity>>
         class CDOTA_Modifier_Bristleback_BrawlersGrit:
             max_stacks = 0x1B18 # int32
         class CDOTA_Modifier_Invoker_ChaosMeteor_Burn:
@@ -33765,6 +34380,16 @@ class Schemas:
             wave_count = 0x1B18 # int32
             wave_interval = 0x1B1C # float32
             m_nWavesFired = 0x1B20 # int32
+        class CDOTA_Modifier_Sandstinger_TailSlam:
+            impact_delay = 0x1B18 # float32
+            radius = 0x1B1C # float32
+            attack_damage_pct = 0x1B20 # float32
+            stun_duration = 0x1B24 # float32
+            impact_count = 0x1B28 # int32
+            m_vDirection = 0x1B2C # Vector
+            m_flLength = 0x1B38 # float32
+            m_nTellFXIndex = 0x1B3C # ParticleIndex_t
+            m_nTelegraphFXIndex = 0x1B40 # ParticleIndex_t
         class CDOTA_Modifier_DarkCarnival_UndyingClown_Decay_Slow:
             movement_slow = 0x1B18 # int32
         class CDOTA_Modifier_Item_DC_Trident:
@@ -33781,6 +34406,8 @@ class Schemas:
             slow_resistance = 0x1B40 # int32
             manacost_reduction = 0x1B44 # int32
             cast_speed_pct = 0x1B48 # int32
+        class CDOTA_Item_DC_Apex:
+            m_iStat = 0x660 # int32
         class CDOTA_Ability_Mars_Dauntless_DC:
             pass
         class CDOTA_Ability_Marci_Fetch:
@@ -33886,6 +34513,12 @@ class Schemas:
             m_bIsMeleeAttack = 0x1B6E # bool
         class CDOTA_Ability_DarkCarnival_NyxAssassin_Impale:
             m_vecAlreadyHit = 0x580 # CUtlVector<CHandle<CBaseEntity>>
+        class CDOTA_Modifier_DarkCarnival_Elite_Explosive:
+            splash_radius = 0x1B18 # float32
+            splash_damage_pct = 0x1B1C # float32
+            death_delay = 0x1B20 # float32
+            death_radius = 0x1B24 # float32
+            death_damage_pct = 0x1B28 # float32
         class CDOTA_Modifier_Item_DC_PreservedSkull:
             bonus_intelligence = 0x1B18 # int32
             radius = 0x1B1C # float32
@@ -33896,6 +34529,14 @@ class Schemas:
         class CDOTA_Modifier_Item_DarkCarnival_Relic_KrawsOldFaithful:
             lifesteal_pct = 0x1B20 # int32
             image_duration = 0x1B24 # float32
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_CelestialSaddle_Haste:
+            move_speed_pct = 0x1B18 # float32
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_WhirlingDeath_Armor:
+            armor_stack_duration = 0x1B18 # float32
+            armor_max_stacks = 0x1B1C # int32
+            armor_per_stack = 0x1B20 # float32
+            hp_regen_per_stack = 0x1B24 # float32
+            m_vecStackExpireTimes = 0x1B28 # CUtlVector<GameTime_t>
         class CDOTA_Modifier_Item_DarkCarnival_Relic_FrostbiteSkull_Stack:
             slow_pct = 0x1B18 # float32
         class CDOTA_Modifier_DarkCarnival_TightRope_Jump:
@@ -34238,6 +34879,8 @@ class Schemas:
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_DragonSlaveFlames:
             trail_radius = 0x1B18 # float32
             burn_duration = 0x1B1C # float32
+        class CDOTA_Modifier_Bex_UnstoppableMadness_DC:
+            pass
         class CDOTA_Item_DarkCarnival_Relic_AggronsLuckyTibia:
             pass
         class CDOTA_Modifier_DarkCarnival_RingmasterBox:
@@ -34276,13 +34919,14 @@ class Schemas:
             m_UnknownKeys = 0x48 # KeyValues3
         class CDOTA_Unit_Hero_KeeperOfTheLight:
             pass
+        class CDOTA_Unit_Sandstinger:
+            pass
         class CDOTA_DarkCarnival_FunhouseEventNPC:
             m_bShopMode = 0x1A28 # bool
             m_vecPlayerEventOptions = 0x1A30 # CUtlVectorEmbeddedNetworkVar<DarkCarnivalPlayerEventOptions_t>
-            m_mapPendingPlayerArrowFXIndex = 0x1A98 # CUtlHashtable<PlayerID_t,ParticleIndex_t>
-            m_mapInteractionStartPos = 0x1AB8 # CUtlHashtable<PlayerID_t,VectorWS>
-            m_mapPlayerGivenItem = 0x1AD8 # CUtlHashtable<PlayerID_t,CHandle<CBaseEntity>>
-            m_bOptionalObjectiveReward = 0x1B18 # bool
+            m_bOptionalObjectiveReward = 0x1A98 # bool
+            m_mapInteractionStartPos = 0x1AC0 # CUtlHashtable<PlayerID_t,VectorWS>
+            m_mapPlayerGivenItem = 0x1AE0 # CUtlHashtable<PlayerID_t,CHandle<CBaseEntity>>
         class CFuncPlatRot:
             m_end = 0x970 # QAngle
             m_start = 0x97C # QAngle
@@ -34300,6 +34944,8 @@ class Schemas:
             break_time = 0x1B30 # int32
             break_count = 0x1B34 # int32
             m_flResetTime = 0x1B38 # float32
+        class CDOTA_Modifier_Bex_Howling_Mass_ForceUltDeathAnim:
+            pass
         class CDOTA_Ability_Dawnbreaker_Celestial_Hammer:
             m_nProjectileIndex = 0x580 # int32
             m_nReturnProjectileID = 0x584 # int32
@@ -34385,6 +35031,17 @@ class Schemas:
             m_bHorizontalMotionInterrupted = 0x1B4C # bool
         class CDOTA_Item_DC_Quickening_Charm:
             pass
+        class CDOTA_Modifier_Item_DC_Apex:
+            bonus_primary_stat = 0x1B18 # int32
+            bonus_secondary_stat = 0x1B1C # int32
+            bonus_health = 0x1B20 # int32
+            bonus_health_regen = 0x1B24 # float32
+            bonus_max_mana_percentage = 0x1B28 # int32
+            bonus_mana_regen = 0x1B2C # float32
+            bonus_armor = 0x1B30 # float32
+            bonus_attack_speed = 0x1B34 # int32
+            primary_stat = 0x1B38 # int32
+            primary_stat_universal = 0x1B3C # int32
         class CDOTA_Item_DarkCarnival_Relic_HealingHammer:
             pass
         class CDOTA_Ability_DarkCarnival_Relic_OyoMaltDraught:
@@ -34592,6 +35249,8 @@ class Schemas:
             large_donkies = 0x1B24 # int32
             knockback_dist = 0x1B28 # float32
             knockback_duration = 0x1B2C # float32
+        class CDOTA_Modifier_Item_DC_Vermillion_Robe_Armor_Aura:
+            pass
         class CDOTA_Modifier_Windrunner_Windrun_Invis_Thinker_DC:
             m_nFXIndex = 0x1B18 # ParticleIndex_t
         class CDOTA_Modifier_SpiritBreaker_GreaterBash_CascadingBashesTracker_DC:
@@ -34885,6 +35544,8 @@ class Schemas:
             m_fStackExpireTimes = 0x1B20 # CUtlVector<GameTime_t>
         class CDOTA_Ability_SkeletonKing_Reincarnation:
             m_bShouldUseResources = 0x580 # bool
+        class CDOTA_Ability_DarkCarnival_NagaSiren_Ensnare:
+            pass
         class CDOTA_Item_DC_GlimmerdarkShield:
             pass
         class CDOTA_Ability_VoidSpirit_AetherRemnant_DC:
@@ -35114,9 +35775,16 @@ class Schemas:
         class CDOTA_Modifier_DarkCarnival_LifeStealerAutomaton_RageMeter:
             damage_threshold_pct_of_max = 0x1B18 # float32
             spell_hit_min_damage = 0x1B1C # float32
-            drain_start_pct_per_sec = 0x1B20 # float32
-            drain_max_pct_per_sec = 0x1B24 # float32
-            drain_ramp_time = 0x1B28 # float32
+            drain_delay = 0x1B20 # float32
+            drain_start_pct_per_sec = 0x1B24 # float32
+            drain_max_pct_per_sec = 0x1B28 # float32
+            drain_ramp_time = 0x1B2C # float32
+        class CDOTA_Modifier_SlimeLauncher_AreaIgniteBurn:
+            attack_damage_pct = 0x1B18 # float32
+            burn_interval = 0x1B1C # float32
+            slow_movement_speed_pct = 0x1B20 # int32
+            armor_reduction = 0x1B24 # float32
+            m_flBurnDamage = 0x1B28 # float32
         class CDOTA_Ability_DarkCarnival_UndeadTusk_WalrusKick:
             m_vKickCenter = 0x580 # VectorWS
             m_vKickDir = 0x58C # Vector
@@ -35602,6 +36270,16 @@ class Schemas:
             scepter_remnant_interval = 0x5CC # int32
         class CDOTA_Ability_Nevermore_Shadowraze2:
             pass
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_Starbreaker:
+            duration = 0x1B18 # float32
+            movement_distance = 0x1B1C # float32
+            swipe_radius = 0x1B20 # float32
+            swing_damage = 0x1B24 # float32
+            sweep_slow_duration = 0x1B28 # float32
+            smash_radius = 0x1B2C # float32
+            smash_distance_from_hero = 0x1B30 # float32
+            smash_stun_duration = 0x1B34 # float32
+            total_attacks = 0x1B38 # int32
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_StrMode:
             str_model_scale = 0x1B18 # float32
             morphed_model_scale = 0x1B1C # float32
@@ -35611,6 +36289,8 @@ class Schemas:
             model_scale_transition = 0x1B2C # float32
         class CDOTA_Modifier_DarkCarnival_Lich_ImpendingGaze:
             pass
+        class CDOTA_Modifier_Sandstinger_Burrowed:
+            m_nInGroundFXIndex = 0x1B18 # ParticleIndex_t
         class CDOTA_Ability_Oracle_FalsePromise_DC:
             pass
         class CDOTA_Ability_DarkCarnival_TreeDance:
@@ -35972,8 +36652,10 @@ class Schemas:
             m_hPassengers = 0x1B20 # CUtlVector<CHandle<CBaseEntity>>
             m_vDestination = 0x1B38 # VectorWS
             m_bAirborne = 0x1B44 # bool
+            m_bPendingLaunch = 0x1B45 # bool
             passenger_radius = 0x1B48 # float32
             heal_pct = 0x1B4C # int32
+            bonus_cast_range = 0x1B50 # int32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_ProximityMine_Debuff:
             magic_resist_reduction = 0x1B18 # float32
         class CDOTA_Modifier_ProjectileVisionOnMinimap:
@@ -36436,8 +37118,14 @@ class Schemas:
             pass
         class CDOTA_Item_DC_Explosive_Spring:
             pass
-        class CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud_Evasion:
-            pass
+        class CDOTA_Modifier_DarkCarnival_RubickPortalTravel:
+            m_vDestination = 0x1B18 # VectorWS
+            m_bMoved = 0x1B24 # bool
+            m_nPortalFXIndex = 0x1B28 # ParticleIndex_t
+            portal_duration = 0x1B2C # float32
+            portal_sink_start_time = 0x1B30 # float32
+            portal_move_time = 0x1B34 # float32
+            portal_sink_depth = 0x1B38 # float32
         class CNavSpaceInfo:
             pass
         class CPhysSlideConstraint:
@@ -36668,8 +37356,19 @@ class Schemas:
             burn_duration = 0x1B20 # float32
         class CDOTA_Ability_Mirana_MoonlightShadow:
             pass
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessAttackLogic:
+            bonus_magic_damage = 0x1B18 # float32
+            victim_madness_on_hit = 0x1B1C # float32
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MarsSoldierSpear:
+            hAlreadyHitList = 0x580 # CUtlVector<CHandle<CBaseEntity>>
+            damage = 0x5AC # int32
+            hImpaledTargetList = 0x5B0 # CUtlVector<CHandle<CBaseEntity>>
+            m_nTargetsImpaled = 0x5C8 # int32
+            m_nMaxImpaleTargets = 0x5CC # int32
         class CDOTA_Ability_DarkCarnival_CosmicJelly_AcidBurst:
             pass
+        class CDOTA_Modifier_DarkCarnival_Elite_Glimmer_Invisible:
+            fade_time = 0x1B18 # float32
         class CDOTA_Modifier_DarkCarnival_HugeStuffedAnimal:
             bonus_movement_speed = 0x1B18 # float32
         class CDOTA_Item_DarkCarnival_Relic_ReverberatingGloves:
@@ -36906,6 +37605,13 @@ class Schemas:
             m_flTotalHealing = 0x1B30 # float32
         class CDOTA_Modifier_Morphling_Waveform:
             pass
+        class CDOTA_Modifier_DarkCarnival_Cogliacci_BounceBurnThinker:
+            m_nFXIndex = 0x1B18 # ParticleIndex_t
+            burn_radius = 0x1B1C # float32
+            burn_dps = 0x1B20 # float32
+            burn_tick_interval = 0x1B24 # float32
+        class CDOTA_Modifier_DarkCarnival_AbilityAttackDamage:
+            m_flDamage = 0x1B18 # float32
         class CDOTA_Item_DC_Tranquil_Boots:
             pass
         class CDOTA_Modifier_Item_DC_OgreSealTotem:
@@ -37027,6 +37733,27 @@ class Schemas:
         class CDOTA_Modifier_DarkCarnival_UndyingClown_Zombie_Deathlust:
             bonus_move_speed = 0x1B18 # int32
             bonus_attack_speed = 0x1B1C # int32
+        class CDOTA_Modifier_DarkCarnival_Elite_Clumsy:
+            interval = 0x1B18 # float32
+            radius = 0x1B1C # float32
+            net_delay = 0x1B20 # float32
+            net_radius = 0x1B24 # float32
+            root_duration = 0x1B28 # float32
+            damage_pct = 0x1B2C # float32
+            m_hLastTarget = 0x1B30 # CHandle<CBaseEntity>
+            m_flNextNetTime = 0x1B34 # GameTime_t
+        class CDOTA_Modifier_Item_DC_Arcanists_Armor:
+            bonus_health = 0x1B18 # int32
+            bonus_all_stats = 0x1B1C # int32
+            health_regen = 0x1B20 # float32
+            magic_resistance = 0x1B24 # float32
+            armor = 0x1B28 # float32
+            stack_threshold_damage = 0x1B2C # float32
+            duration = 0x1B30 # float32
+            damage_must_be_player_owned_or_roshan = 0x1B34 # bool
+            wraps_max_stacks = 0x1B38 # int32
+            wraps_stack_restore_time = 0x1B3C # float32
+            m_flNextStackRestoreTime = 0x1B40 # GameTime_t
         class CDOTA_Modifier_DarkCarnival_Slark_Pounce:
             m_flTotalTime = 0x1B18 # float32
             m_flInitialVelocity = 0x1B1C # float32
@@ -37294,12 +38021,19 @@ class Schemas:
         class CDOTA_Modifier_Tidehunter_Gush:
             movement_speed = 0x1B18 # int32
             negative_armor = 0x1B1C # float32
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MarsSoldier:
+            m_nAimFXIndex = 0x1B24 # ParticleIndex_t
+            m_bThrown = 0x1B28 # bool
+            soldier_linger_duration = 0x1B2C # float32
+            m_flSpearFlightTime = 0x1B30 # float32
         class CDOTA_Item_DC_ElvenTunic:
             pass
         class CDOTA_Modifier_Mars_ArenaOfBlood_Kill_Buff_DC:
             arena_kill_buff_damage_pct = 0x1B18 # int32
             arena_kill_buff_heal_pct = 0x1B1C # int32
             allied_reduction_pct = 0x1B20 # int32
+            arena_kill_buff_duration = 0x1B24 # float32
+            m_vecExpirationTimes = 0x1B28 # CUtlVector<GameTime_t>
         class CDOTA_Modifier_LegionCommander_MomentOfCourage_DC:
             trigger_attacks = 0x1B18 # int32
             buff_duration = 0x1B1C # float32
@@ -37354,125 +38088,129 @@ class Schemas:
             m_nCombatXPRolledOverIntoRound = 0xB1C # int32
             m_vecBosses = 0xB20 # CNetworkUtlVectorBase<CHandle<CDOTA_BaseNPC>>
             m_vecStolenItemCarriers = 0xB38 # CNetworkUtlVectorBase<CHandle<CDOTA_BaseNPC>>
-            m_vecStaggeringUnits = 0xB50 # CNetworkUtlVectorBase<CHandle<CDOTA_BaseNPC>>
-            m_vecStolenItems = 0xB68 # CNetworkUtlVectorBase<CHandle<CDOTA_Item>>
-            m_vecEliteObjectives = 0xB80 # CUtlVectorEmbeddedNetworkVar<DarkCarnivalEliteObjective_t>
-            m_vecRoundProgress = 0xBE8 # CUtlVectorEmbeddedNetworkVar<DarkCarnivalRoundProgress_t>
-            m_hBossIntroTarget = 0xC50 # CHandle<CDOTA_BaseNPC>
-            m_flBossIntroCameraYaw = 0xC54 # float32
-            m_bBossIntroCameraYawOverride = 0xC58 # bool
-            m_flBossIntroCameraBlendDuration = 0xC5C # float32
-            m_bBossCinematicShowBossBar = 0xC60 # bool
-            m_flBossIntroStartTime = 0xC64 # GameTime_t
-            m_vIntroCameraPosition = 0xC68 # VectorWS
-            m_eCurrentGameState = 0xC74 # EFunhouseGameState
-            m_vecPlayerData = 0xC78 # CUtlVectorEmbeddedNetworkVar<DarkCarnivalPlayerData_t>
-            m_vecLogicEntities = 0xCE0 # CNetworkUtlVectorBase<CHandle<CDOTA_DarkCarnival_FunhouseLogicEntity>>
-            m_hAffixManager = 0xCF8 # CHandle<CDOTA_DarkCarnival_AffixManager>
-            m_hOptionalObjectiveLogic = 0xCFC # CHandle<CBaseEntity>
-            m_nClientLoadingTimeout = 0xD00 # int32
-            m_bvBlockedTiles = 0xD04 # uint32[128]
-            m_bvPropWallTiles = 0xF04 # uint32[128]
-            m_vecFakeGroundTiles = 0x1108 # CNetworkUtlVectorBase<Vector>
-            m_vecFakeDoors = 0x1120 # CNetworkUtlVectorBase<Vector>
-            m_bHasNewPlayers = 0x1138 # bool
-            m_nEnemiesSpawnedThisRound = 0x1168 # int32
-            m_flFractionalEnemyReduction = 0x11E8 # float32
-            m_bInitialSpawnEnemiesAggroed = 0x1268 # bool
-            m_bPostGameReportValid = 0x13D0 # bool
-            m_bPostGameVictory = 0x13D1 # bool
-            m_bPostGameFirstFormVictory = 0x13D2 # bool
-            m_nPostGameRoundsPlayed = 0x13D4 # int32
-            m_nPostGameAscensionLevel = 0x13D8 # int32
-            m_nEnemiesKilledThisGame = 0x1428 # int32
-            m_nEnemiesSpawnedThisGame = 0x142C # int32
-            m_nGoldRewardedThisGame = 0x1430 # int32
-            m_nXPRewardedThisGame = 0x1434 # int32
-            m_nGoldPoolThisGame = 0x1438 # int32
-            m_nXPPoolThisGame = 0x143C # int32
-            m_nRoundsPlayedThisGame = 0x1440 # int32
-            m_bFirstFormTicketsGranted = 0x1444 # bool
-            m_bSecondFormTicketsGranted = 0x1445 # bool
-            m_bAscensionUnlockTicketsGranted = 0x1446 # bool
-            m_bHeroAvailabilityHasEventData = 0x1447 # bool
-            m_bCogliacciFirstFormDefeated = 0x16A0 # bool
-            m_bAdvanceGameState = 0x16A1 # bool
-            m_flGameStateStartTime = 0x16A4 # GameTime_t
-            m_flAirlockButtonTimerProgress = 0x16A8 # float32
-            m_flAirlockButtonTimerLastUpdateTime = 0x16AC # GameTime_t
-            m_bEventRoundSetupForced = 0x16B0 # bool
-            m_bBossAggroPending = 0x16B1 # bool
-            m_mapSelectedEncounterIDs = 0x16B8 # CUtlOrderedMap<int32,DarkCarnivalEncounterID_t>
-            m_mapRoundMapIDs = 0x16E0 # CUtlOrderedMap<int32,DarkCarnivalMapID_t>
-            m_hAirlockEntranceIndicator = 0x170C # CHandle<CDOTA_BaseNPC>
-            m_vecCurrentAirlockEventNPCs = 0x1710 # CUtlVector<CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>>
-            m_mapGlobalGameAttributes = 0x1728 # CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
-            m_bBossIntroPlayed = 0x1788 # bool
-            m_nBossBattleMusicTrack = 0x178C # int32
-            m_nPreviousBossBattleMusicTrack = 0x1790 # int32
-            m_bRoshanMusicPlaying = 0x1794 # bool
-            m_nDefeatedBossMaxHealth = 0x1798 # int32
-            m_bAllBossesDefeatedThisRound = 0x179C # bool
-            m_sOptionalObjectiveRewardEventNPC = 0x17A0 # CUtlString
-            m_vecUsedOptionalObjectiveVIPs = 0x17A8 # CUtlVector<int32>
-            m_nPendingOptionalObjectiveVIPIndex = 0x17D8 # int32
-            m_nNextEventNPCGoldReward = 0x17DC # int32
-            m_nSouvenirDealerVisits = 0x17E0 # int32
-            m_bBossIntroActive = 0x1804 # bool
-            m_bBossCinematicIsIntro = 0x1805 # bool
-            m_bRoomEntranceDoorOpenForCinematic = 0x1806 # bool
-            m_flBossIntroEndTime = 0x1808 # GameTime_t
-            m_flPreviousAirlockZapTimer = 0x1840 # float32
-            m_bPreviousAirlockSealed = 0x1844 # bool
-            m_nEliteBudgetAct = 0x1848 # int32
-            m_nEliteBudgetRemaining = 0x184C # int32
-            m_nSpawnedEliteTypeMask = 0x1850 # uint32
-            m_bStartedGame = 0x1870 # bool
-            m_vTeleportSource = 0x1874 # VectorWS
-            m_flNextTeleportTime = 0x1880 # GameTime_t
-            m_vecUnitsToTeleport = 0x1888 # CUtlVector<CHandle<CDOTA_BaseNPC>>
-            m_flPlayerIntroStartTime = 0x18A0 # GameTime_t
-            m_hAnnouncer = 0x18A4 # CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
-            m_flAnnouncerHeroPickStartTime = 0x18A8 # GameTime_t
-            m_nAnnouncerEnemyAppearsRound = 0x18AC # int32
-            m_nAnnouncerReadyLinesSpoken = 0x18B0 # uint32
-            m_bAnnouncerSpokePickScreenWaiting = 0x18B4 # bool
-            m_bAnnouncerSaferoomLinePending = 0x18B5 # bool
-            m_flHeroConversationEndTime = 0x18B8 # GameTime_t
-            m_bHeroConversationPending = 0x18BC # bool
-            m_bAnnouncerRoundEndLineClaimed = 0x18BD # bool
-            m_bSpeakingHeroGameEvent = 0x18BE # bool
-            m_nEventID_OnHeroFinishSpawn = 0x18E8 # int32
-            m_nEventID_EntityKilled = 0x18EC # int32
-            m_nEventID_EntityHurt = 0x18F0 # int32
-            m_nEventID_NPCSpawned = 0x18F4 # int32
-            m_nEventID_InventoryItemChange = 0x18F8 # int32
-            m_nEventID_OnTriggerStartTouch = 0x18FC # int32
-            m_nEventID_OnTriggerEndTouch = 0x1900 # int32
-            m_nEventID_GameStateChange = 0x1904 # int32
-            m_nEventID_PlayerUsedAbility = 0x1908 # int32
-            m_nEventID_HeroSelected = 0x190C # int32
-            m_nCustomEventListener_BuyItem = 0x1910 # int32
-            m_nCustomEventListener_RerollShop = 0x1914 # int32
-            m_nCustomEventListener_PurchaseTome = 0x1918 # int32
-            m_nCustomEventListener_PurchaseLife = 0x191C # int32
-            m_nCustomEventListener_DismissAutoReviveNotice = 0x1920 # int32
-            m_nCustomEventListener_PickEventOption = 0x1924 # int32
-            m_nCustomEventListener_GiveEventNPCItem = 0x1928 # int32
-            m_nCustomEventListener_PickEnchantmentTarget = 0x192C # int32
-            m_nCustomEventListener_PurchaseEnchantmentScroll = 0x1930 # int32
-            m_nCustomEventListener_PurchaseLimitedTimeOffer = 0x1934 # int32
-            m_nCustomEventListener_PurchaseShard = 0x1938 # int32
-            m_nCustomEventListener_PurchaseScepter = 0x193C # int32
-            m_nCustomEventListener_ClientLoadingFinished = 0x1940 # int32
-            m_nCustomEventListener_LockItem = 0x1944 # int32
-            m_nCustomEventListener_MoveAffix = 0x1948 # int32
-            m_nCustomEventListener_UseSocketTool = 0x194C # int32
-            m_nCustomEventListener_SetAffixViewerItem = 0x1950 # int32
-            m_nCustomEventListener_OpenShop = 0x1954 # int32
-            m_nCustomEventListener_PingRequest = 0x1958 # int32
-            m_nPurchasingShopItemIndex = 0x195C # int32
-            m_nPurchasingShopComponentIndex = 0x1960 # int32
+            m_vecPointerEventNPCs = 0xB50 # CNetworkUtlVectorBase<CHandle<CDOTA_BaseNPC>>
+            m_vecStaggeringUnits = 0xB68 # CNetworkUtlVectorBase<CHandle<CDOTA_BaseNPC>>
+            m_vecStolenItems = 0xB80 # CNetworkUtlVectorBase<CHandle<CDOTA_Item>>
+            m_vecEliteObjectives = 0xB98 # CUtlVectorEmbeddedNetworkVar<DarkCarnivalEliteObjective_t>
+            m_vecRoundProgress = 0xC00 # CUtlVectorEmbeddedNetworkVar<DarkCarnivalRoundProgress_t>
+            m_hBossIntroTarget = 0xC68 # CHandle<CDOTA_BaseNPC>
+            m_flBossIntroCameraYaw = 0xC6C # float32
+            m_bBossIntroCameraYawOverride = 0xC70 # bool
+            m_flBossIntroCameraBlendDuration = 0xC74 # float32
+            m_bBossIntroCameraHeld = 0xC78 # bool
+            m_bBossCinematicShowBossBar = 0xC79 # bool
+            m_flBossIntroStartTime = 0xC7C # GameTime_t
+            m_vIntroCameraPosition = 0xC80 # VectorWS
+            m_eCurrentGameState = 0xC8C # EFunhouseGameState
+            m_vecPlayerData = 0xC90 # CUtlVectorEmbeddedNetworkVar<DarkCarnivalPlayerData_t>
+            m_vecLogicEntities = 0xCF8 # CNetworkUtlVectorBase<CHandle<CDOTA_DarkCarnival_FunhouseLogicEntity>>
+            m_hAffixManager = 0xD10 # CHandle<CDOTA_DarkCarnival_AffixManager>
+            m_hOptionalObjectiveLogic = 0xD14 # CHandle<CBaseEntity>
+            m_nClientLoadingTimeout = 0xD18 # int32
+            m_bvBlockedTiles = 0xD1C # uint32[128]
+            m_bvPropWallTiles = 0xF1C # uint32[128]
+            m_vecFakeGroundTiles = 0x1120 # CNetworkUtlVectorBase<Vector>
+            m_vecFakeDoors = 0x1138 # CNetworkUtlVectorBase<Vector>
+            m_bHasNewPlayers = 0x1150 # bool
+            m_nEnemiesSpawnedThisRound = 0x1180 # int32
+            m_flFractionalEnemyReduction = 0x1200 # float32
+            m_bInitialSpawnEnemiesAggroed = 0x1280 # bool
+            m_bPostGameReportValid = 0x13E8 # bool
+            m_bPostGameVictory = 0x13E9 # bool
+            m_bPostGameFirstFormVictory = 0x13EA # bool
+            m_bPostGameReachedAghanim = 0x13EB # bool
+            m_nPostGameRoundsPlayed = 0x13EC # int32
+            m_nPostGameAscensionLevel = 0x13F0 # int32
+            m_nEnemiesKilledThisGame = 0x1440 # int32
+            m_nEnemiesSpawnedThisGame = 0x1444 # int32
+            m_nGoldRewardedThisGame = 0x1448 # int32
+            m_nXPRewardedThisGame = 0x144C # int32
+            m_nGoldPoolThisGame = 0x1450 # int32
+            m_nXPPoolThisGame = 0x1454 # int32
+            m_nRoundsPlayedThisGame = 0x1458 # int32
+            m_bFirstFormTicketsGranted = 0x145C # bool
+            m_bSecondFormTicketsGranted = 0x145D # bool
+            m_bAscensionLevelTicketBonusGranted = 0x145E # bool
+            m_bAscensionUnlockTicketsGranted = 0x145F # bool
+            m_bHeroAvailabilityHasEventData = 0x1460 # bool
+            m_bCogliacciFirstFormDefeated = 0x16C0 # bool
+            m_bAdvanceGameState = 0x16C1 # bool
+            m_flGameStateStartTime = 0x16C4 # GameTime_t
+            m_flAirlockButtonTimerProgress = 0x16C8 # float32
+            m_flAirlockButtonTimerLastUpdateTime = 0x16CC # GameTime_t
+            m_bEventRoundSetupForced = 0x16D0 # bool
+            m_bBossAggroPending = 0x16D1 # bool
+            m_mapSelectedEncounterIDs = 0x16D8 # CUtlOrderedMap<int32,DarkCarnivalEncounterID_t>
+            m_mapRoundMapIDs = 0x1700 # CUtlOrderedMap<int32,DarkCarnivalMapID_t>
+            m_hAirlockEntranceIndicator = 0x172C # CHandle<CDOTA_BaseNPC>
+            m_vecCurrentAirlockEventNPCs = 0x1730 # CUtlVector<CHandle<CDOTA_DarkCarnival_FunhouseEventNPC>>
+            m_mapGlobalGameAttributes = 0x1748 # CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
+            m_bBossIntroPlayed = 0x17A8 # bool
+            m_nBossBattleMusicTrack = 0x17AC # int32
+            m_nPreviousBossBattleMusicTrack = 0x17B0 # int32
+            m_bRoshanMusicPlaying = 0x17B4 # bool
+            m_nDefeatedBossMaxHealth = 0x17B8 # int32
+            m_bAllBossesDefeatedThisRound = 0x17BC # bool
+            m_sOptionalObjectiveRewardEventNPC = 0x17C0 # CUtlString
+            m_vecUsedOptionalObjectiveVIPs = 0x17C8 # CUtlVector<int32>
+            m_nPendingOptionalObjectiveVIPIndex = 0x17F8 # int32
+            m_nNextEventNPCGoldReward = 0x17FC # int32
+            m_nSouvenirDealerVisits = 0x1800 # int32
+            m_bBossIntroActive = 0x1828 # bool
+            m_bBossCinematicIsIntro = 0x1829 # bool
+            m_bRoomEntranceDoorOpenForCinematic = 0x182A # bool
+            m_flBossIntroEndTime = 0x182C # GameTime_t
+            m_flPreviousAirlockZapTimer = 0x1860 # float32
+            m_bPreviousAirlockSealed = 0x1864 # bool
+            m_nEliteBudgetAct = 0x1868 # int32
+            m_nEliteBudgetRemaining = 0x186C # int32
+            m_nSpawnedEliteTypeMask = 0x1870 # uint32
+            m_bStartedGame = 0x1890 # bool
+            m_vTeleportSource = 0x1894 # VectorWS
+            m_flNextTeleportTime = 0x18A0 # GameTime_t
+            m_vecUnitsToTeleport = 0x18A8 # CUtlVector<CHandle<CDOTA_BaseNPC>>
+            m_flPlayerIntroStartTime = 0x18C0 # GameTime_t
+            m_hAnnouncer = 0x18C4 # CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
+            m_flAnnouncerHeroPickStartTime = 0x18C8 # GameTime_t
+            m_nAnnouncerEnemyAppearsRound = 0x18CC # int32
+            m_nAnnouncerReadyLinesSpoken = 0x18D0 # uint32
+            m_bAnnouncerSpokePickScreenWaiting = 0x18D4 # bool
+            m_bAnnouncerSaferoomLinePending = 0x18D5 # bool
+            m_flHeroConversationEndTime = 0x18D8 # GameTime_t
+            m_bHeroConversationPending = 0x18DC # bool
+            m_bAnnouncerRoundEndLineClaimed = 0x18DD # bool
+            m_bSpeakingHeroGameEvent = 0x18DE # bool
+            m_nEventID_OnHeroFinishSpawn = 0x1908 # int32
+            m_nEventID_EntityKilled = 0x190C # int32
+            m_nEventID_EntityHurt = 0x1910 # int32
+            m_nEventID_NPCSpawned = 0x1914 # int32
+            m_nEventID_InventoryItemChange = 0x1918 # int32
+            m_nEventID_OnTriggerStartTouch = 0x191C # int32
+            m_nEventID_OnTriggerEndTouch = 0x1920 # int32
+            m_nEventID_GameStateChange = 0x1924 # int32
+            m_nEventID_PlayerUsedAbility = 0x1928 # int32
+            m_nEventID_HeroSelected = 0x192C # int32
+            m_nCustomEventListener_BuyItem = 0x1930 # int32
+            m_nCustomEventListener_RerollShop = 0x1934 # int32
+            m_nCustomEventListener_PurchaseTome = 0x1938 # int32
+            m_nCustomEventListener_PurchaseLife = 0x193C # int32
+            m_nCustomEventListener_DismissAutoReviveNotice = 0x1940 # int32
+            m_nCustomEventListener_PickEventOption = 0x1944 # int32
+            m_nCustomEventListener_GiveEventNPCItem = 0x1948 # int32
+            m_nCustomEventListener_PickEnchantmentTarget = 0x194C # int32
+            m_nCustomEventListener_PurchaseEnchantmentScroll = 0x1950 # int32
+            m_nCustomEventListener_PurchaseLimitedTimeOffer = 0x1954 # int32
+            m_nCustomEventListener_PurchaseShard = 0x1958 # int32
+            m_nCustomEventListener_PurchaseScepter = 0x195C # int32
+            m_nCustomEventListener_ClientLoadingFinished = 0x1960 # int32
+            m_nCustomEventListener_LockItem = 0x1964 # int32
+            m_nCustomEventListener_MoveAffix = 0x1968 # int32
+            m_nCustomEventListener_UseSocketTool = 0x196C # int32
+            m_nCustomEventListener_SetAffixViewerItem = 0x1970 # int32
+            m_nCustomEventListener_OpenShop = 0x1974 # int32
+            m_nCustomEventListener_PingRequest = 0x1978 # int32
+            m_nPurchasingShopItemIndex = 0x197C # int32
+            m_nPurchasingShopComponentIndex = 0x1980 # int32
         class CDOTA_Modifier_KoboldTunneler_ProspectingAura:
             radius = 0x1B18 # float32
         class CDOTA_Modifier_Item_Enhancement_Fierce:
@@ -37556,6 +38294,8 @@ class Schemas:
             effect_time = 0x1B20 # float32
             m_flHeroDeathTime = 0x1B24 # GameTime_t
         class CDOTA_Modifier_SandKing_SandStorm_Invisibility:
+            pass
+        class CDOTA_Modifier_Sandstinger_Unburrowing:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_RiftAidKit_Passenger:
             heal_pct = 0x1B18 # int32
@@ -38090,6 +38830,10 @@ class Schemas:
             bonus_armor = 0x1B1C # int32
         class CDOTA_Item_OgreAxe:
             pass
+        class CDOTA_Modifier_Bex_EldritchGrasp:
+            tentacle_range = 0x1B18 # float32
+            latch_range = 0x1B1C # float32
+            m_vecVictims = 0x1B20 # CUtlVector<CHandle<CBaseEntity>>
         class CDOTA_Modifier_Mars_Dauntless:
             radius = 0x1B18 # float32
         class CDOTA_Ability_Techies_StasisTrap:
@@ -38139,6 +38883,7 @@ class Schemas:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_FluxRepulsor:
             push_damage_multiplier = 0x1B20 # float32
+            bonus_knockback_radius = 0x1B24 # int32
         class CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Hoodwink_SharpshooterPureDamage:
             pass
         class CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Clockwerk:
@@ -38208,6 +38953,12 @@ class Schemas:
             sprout_heal_interval = 0x1B18 # float32
             sprout_heal_per_second = 0x1B1C # float32
             building_healing_pct = 0x1B20 # float32
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessTracker:
+            display_overhead_numbers = 0x1B18 # int32
+            display_health_bar_fx = 0x1B1C # int32
+            max_madness = 0x1B20 # float32
+            madness_recovery_delay = 0x1B24 # float32
+            madness_recovery_rate = 0x1B28 # float32
         class CDOTA_Modifier_DarkCarnival_Primal_Beast_Onslaught_Counter:
             pass
         class CDOTA_Item_Recipe_DC_Conjurers_Catalyst:
@@ -38215,6 +38966,8 @@ class Schemas:
         class CDOTA_Ability_LegionCommander_MomentOfCourage_DC:
             pass
         class CDOTA_Item_DarkCarnival_Relic_AviatorsRadio:
+            pass
+        class CDOTA_Item_DarkCarnival_Relic_SolarBattery:
             pass
         class CDOTA_Modifier_DarkCarnival_Zombie_Modifier:
             pass
@@ -38386,6 +39139,41 @@ class Schemas:
             m_bLaunched = 0x1B60 # bool
         class CDOTA_Modifier_SkeletonKing_Reincarnation_Scepter_RespawnTime:
             duration = 0x1B18 # float32
+        class CDOTA_Modifier_DarkCarnival_Cogliacci_HowlingMass:
+            m_flBallRadius = 0x1B18 # float32
+            m_flBallZDelta = 0x1B1C # float32
+            m_flLastTentacleLaunchTime = 0x1B38 # GameTime_t
+            m_vVelocity = 0x1B3C # Vector
+            m_flWobblePhase = 0x1B48 # float32
+            m_vStartPosition = 0x1B4C # VectorWS
+            m_vDestination = 0x1B58 # VectorWS
+            m_nStage = 0x1B64 # int32
+            m_bRolling = 0x1B68 # bool
+            m_bArrived = 0x1B69 # bool
+            m_bRanOver = 0x1B6A # bool
+            m_flPauseEndTime = 0x1B6C # GameTime_t
+            howling_mass_run_over_radius = 0x1B70 # float32
+            howling_mass_run_through_distance = 0x1B74 # float32
+            howling_mass_pause_distance = 0x1B78 # float32
+            howling_mass_pause_duration = 0x1B7C # float32
+            howling_mass_arrive_distance = 0x1B80 # float32
+            howling_mass_tentacle_spring_k = 0x1B84 # float32
+            howling_mass_constant_movement_force = 0x1B88 # float32
+            howling_mass_resistance_coefficient = 0x1B8C # float32
+            howling_mass_resistance_power = 0x1B90 # float32
+            howling_mass_max_velocity = 0x1B94 # float32
+            howling_mass_tentacle_cooldown = 0x1B98 # float32
+            howling_mass_wobble_fade_start = 0x1B9C # float32
+            howling_mass_wobble_fade_range = 0x1BA0 # float32
+            howling_mass_wobble_amplitude = 0x1BA4 # float32
+            howling_mass_wobble_period = 0x1BA8 # float32
+            howling_mass_wobble_jitter = 0x1BAC # float32
+            howling_mass_tentacle_min_distance = 0x1BB0 # float32
+            howling_mass_tentacle_max_distance = 0x1BB4 # float32
+            howling_mass_tentacle_duration = 0x1BB8 # float32
+            howling_mass_tentacle_pull_delay = 0x1BBC # float32
+            howling_mass_tentacle_strength_ramp_time = 0x1BC0 # float32
+            howling_mass_tentacle_initial_rest_length_mult = 0x1BC4 # float32
         class CDOTA_Modifier_DarkCarnival_AxeAutomaton_BerserkersCall:
             pass
         class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_TrollWarlordFervor:
@@ -38396,6 +39184,12 @@ class Schemas:
             m_nFXIndex = 0x1B18 # ParticleIndex_t
             m_vSourceLocation = 0x1B1C # VectorWS
             m_bVisible = 0x1B28 # bool
+        class CDOTA_Modifier_DarkCarnival_Elite_Decay:
+            aura_radius = 0x1B18 # float32
+            strength_drain_per_second = 0x1B1C # float32
+            min_strength_pct = 0x1B20 # float32
+            strength_recovery_per_second = 0x1B24 # float32
+            min_model_scale_pct = 0x1B28 # float32
         class CDOTA_Modifier_Item_DC_Fairy_Trinket:
             bonus_health = 0x1B18 # int32
             bonus_intellect = 0x1B1C # int32
@@ -38406,7 +39200,8 @@ class Schemas:
             damage_radius = 0x584 # float32
             damage = 0x588 # int32
             max_targets = 0x58C # int32
-            scepter_heal_pct = 0x590 # float32
+            max_hits_per_unit = 0x590 # int32
+            scepter_heal_pct = 0x594 # float32
         class CDOTA_Item_DarkCarnival_Relic_FluxRepulsor:
             pass
         class CDOTA_Item_DarkCarnival_Relic_GorgonsGem:
@@ -39051,7 +39846,9 @@ class Schemas:
             icicle_width = 0x1B28 # float32
             icicle_distance = 0x1B2C # float32
             cold_snap_bounce_radius = 0x1B30 # float32
-            m_bFireCardinal = 0x1B34 # bool
+            ice_wall_damage_pct = 0x1B34 # float32
+            ice_wall_slow_pct = 0x1B38 # float32
+            m_bFireCardinal = 0x1B3C # bool
         class CDOTA_Modifier_Item_DarkCarnival_Relic_NapalmArray_Burn:
             pass
         class CDOTA_Item_DarkCarnival_Relic_ArcticCoat:
@@ -39264,6 +40061,16 @@ class Schemas:
             m_flDamage = 0x580 # float32
         class CDOTA_Modifier_DarkCarnival_Lifestealer_Enraged_Pulse:
             slow = 0x1B18 # int32
+        class CDOTA_Modifier_Item_DC_Vermillion_Robe:
+            bonus_health = 0x1B18 # int32
+            bonus_health_regen = 0x1B1C # float32
+            bonus_armor = 0x1B20 # float32
+            block_damage_ranged = 0x1B24 # int32
+            block_damage_melee = 0x1B28 # int32
+            block_chance = 0x1B2C # int32
+            bonus_damage = 0x1B30 # int32
+            evasion = 0x1B34 # int32
+            m_bOwnerFXActive = 0x1B38 # bool
         class CDOTA_Item_DarkCarnival_Relic_BrightestCore:
             pass
         class CDOTA_Modifier_Item_DC_Scurry_Tome:
@@ -39387,6 +40194,13 @@ class Schemas:
             m_hCurrentBuffHolder = 0x1B38 # CHandle<CDOTA_BaseNPC>
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_PlagueWardStatus:
             pass
+        class CDOTA_Modifier_DarkCarnival_Elite_Decay_Aura:
+            strength_drain_per_second = 0x1B18 # float32
+            min_strength_pct = 0x1B1C # float32
+            strength_recovery_per_second = 0x1B20 # float32
+            min_model_scale_pct = 0x1B24 # float32
+            m_flInitialDrain = 0x1B28 # float32
+            m_flModelScalePct = 0x1B2C # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_SharpShredders:
             base_stacks = 0x1B20 # int32
             m_nPreCastOverpowerStacks = 0x1B24 # int32
@@ -39504,6 +40318,12 @@ class Schemas:
             pass
         class CDOTA_Modifier_VengefulSpirit_Command_Negative_Aura:
             aura_radius = 0x1B18 # float32
+        class CDOTA_Modifier_DarkCarnival_Elite_Revival_Reviving:
+            skeleton_count = 0x1B18 # float32
+            skeleton_radius = 0x1B1C # float32
+            skeleton_health_pct = 0x1B20 # float32
+            skeleton_damage_pct = 0x1B24 # float32
+            m_nSkeletonsSpawned = 0x1B28 # int32
         class CDOTA_Modifier_Windrunner_FocusFire_DC:
             m_hTarget = 0x1B18 # CHandle<CBaseEntity>
             focusfire_damage_reduction = 0x1B1C # int32
@@ -39629,6 +40449,10 @@ class Schemas:
             bonus_throw_range = 0x1B24 # float32
             hold_duration = 0x1B28 # float32
             damage_per_thrown_enemy = 0x1B2C # float32
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff_Empower:
+            empower_pct = 0x1B18 # float32
+            empower_duration = 0x1B1C # float32
+            m_vecExpirationTimes = 0x1B20 # CUtlVector<GameTime_t>
         class CDOTA_Modifier_DarkSeer_NormalPunch_DC_Collision:
             m_flDamage = 0x1B30 # float32
             collision_radius = 0x1B34 # float32
@@ -39784,6 +40608,8 @@ class Schemas:
             pass
         class CDOTA_Modifier_DarkCarnival_Slark_ShadowDance_Aura:
             scepter_aoe = 0x1B18 # int32
+        class CDOTA_Item_DarkCarnival_Relic_EngorgersOrb:
+            pass
         class CDOTA_Modifier_DarkCarnival_RollingGlobe_Fall:
             m_flStartZ = 0x1B18 # float32
             fall_duration = 0x1B1C # float32
@@ -40046,11 +40872,23 @@ class Schemas:
             activation_range = 0x1B20 # float32
             duration = 0x1B24 # float32
             m_bUsed = 0x1B28 # bool
+        class CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery:
+            strength_recovery_per_second = 0x1B18 # float32
+            min_strength_pct = 0x1B1C # float32
+            min_model_scale_pct = 0x1B20 # float32
+            m_flDrain = 0x1B24 # float32
+            m_flModelScalePct = 0x1B28 # float32
+            m_flLastThink = 0x1B2C # GameTime_t
+        class CDOTA_Modifier_DarkCarnival_Elite_Revival_Skeleton:
+            m_flExtraHealth = 0x1B18 # float32
+            m_flBonusDamage = 0x1B1C # float32
         class CDOTA_Modifier_Windrunner_Windrun_ChargeCounter_DC:
             pass
         class CDOTA_Modifier_Muerta_Supernatural_DC:
             spell_amp_per_round = 0x1B18 # float32
             m_bDiedThisRound = 0x1B1C # bool
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_SolarBattery_Active:
+            m_bHadLuminosityAttackBuff = 0x1B18 # bool
         class CDOTA_Item_DarkCarnival_Relic_PocketMirror:
             pass
         class CDOTA_Ability_DarkCarnival_Relic_SideGunner:
@@ -40293,6 +41131,7 @@ class Schemas:
             ally_radius = 0x1B18 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_EmberfallGauntlets_Burn:
             burn_dps = 0x1B18 # float32
+            damage_type = 0x1B1C # int32
         class CDOTA_Item_DarkCarnival_Relic_CounterHelix:
             m_nAttacksRemaining = 0x660 # int32
         class CDOTA_Modifier_Silence:
@@ -40835,6 +41674,8 @@ class Schemas:
             pass
         class CDOTA_Ability_LegionCommander_OverwhelmingOdds_DC:
             pass
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff_Burn:
+            pass
         class CDOTA_Item_DarkCarnival_Relic_PrayerBeads:
             pass
         class CDOTA_Item_DC_Tomokan_Ballista:
@@ -40916,11 +41757,9 @@ class Schemas:
             burn_dps = 0x1B1C # float32
             burn_duration = 0x1B20 # float32
             burn_interval = 0x1B24 # float32
-            chill_slow = 0x1B28 # float32
-            chill_dps = 0x1B2C # float32
-            chill_interval = 0x1B30 # float32
-            chill_duration = 0x1B34 # float32
-            m_vOtherPos = 0x1B38 # VectorWS
+            meteor_damage = 0x1B28 # float32
+            meteor_burn_duration = 0x1B2C # float32
+            m_vOtherPos = 0x1B30 # VectorWS
         class CPathWithDynamicNodes:
             m_vecPathNodes = 0x5A0 # CNetworkUtlVectorBase<CHandle<CPathNode>>
             m_xInitialPathWorldToLocal = 0x5C0 # CTransform
@@ -40988,6 +41827,16 @@ class Schemas:
             stun_duration = 0x1B24 # float32
             stone_duration = 0x1B28 # float32
             m_iIntervalCount = 0x1B2C # int32
+        class CDOTA_Modifier_Ogre_Magi_Multicast_AbilityDraft_Casts:
+            m_hCastAbility = 0x1B18 # CHandle<CBaseEntity>
+            m_hMainTarget = 0x1B1C # CHandle<CBaseEntity>
+            m_hLastTarget = 0x1B20 # CHandle<CBaseEntity>
+            m_vCenter = 0x1B24 # VectorWS
+            m_nTeamFilter = 0x1B30 # int32
+            m_nFlagFilter = 0x1B34 # int32
+            m_nCastsLeft = 0x1B38 # int32
+            ability_draft_multicast_delay = 0x1B3C # float32
+            multicast_radius = 0x1B40 # float32
         class CDOTA_Modifier_DarkSeer_WallOfReplica_Slow:
             movement_slow = 0x1B18 # int32
         class CDOTA_Modifier_NianChargePinned:
@@ -41162,6 +42011,8 @@ class Schemas:
             chain_cooldown = 0x1B38 # float32
             m_InFlightAttackRecords = 0x1B40 # CUtlVector<AttackRecord_t>
             m_ChainTimer = 0x1B58 # CountdownTimer
+        class CDOTA_Ability_Bex_HowlingMass:
+            m_nPreCastFXIndex = 0x580 # ParticleIndex_t
         class CDOTA_Modifier_Kez_TalonToss_Silence:
             pass
         class CDOTA_Modifier_Marci_Lunge_Arc:
@@ -41330,6 +42181,8 @@ class Schemas:
             slow_duration = 0x1B20 # float32
             attack_range_bonus = 0x1B24 # int32
             m_InFlightAttackRecords = 0x1B28 # CUtlVector<AttackRecord_t>
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_FortunesEndRoot:
+            pass
         class CDOTA_Item_DC_Unknown_Antique:
             pass
         class CDOTA_Modifier_Mars_ArenaOfBlood_Thinker_DC:
@@ -41377,6 +42230,7 @@ class Schemas:
             animation_rate = 0x1B38 # float32
             m_bInterrupted = 0x1B3C # bool
             m_bHasBeenDestroyed = 0x1B3D # bool
+            m_bApplyingMotionControllers = 0x1B3E # bool
         class CDOTA_Modifier_Dawnbreaker_Solar_Guardian_LandingStun:
             pass
         class CDOTA_Modifier_Snapfire_LilShredder_Attack:
@@ -41427,6 +42281,8 @@ class Schemas:
             pass
         class CDOTA_Ability_DarkCarnival_FacelessVoid_TimeWalk:
             pass
+        class CDOTA_Modifier_DarkCarnival_Elite_Disable_Debuff:
+            pass
         class CDOTA_Item_Recipe_DC_Trident:
             pass
         class CDOTA_Item_DC_BogduggsCudgel:
@@ -41437,10 +42293,11 @@ class Schemas:
             forward_angle = 0x1B20 # float32
             side_angle = 0x1B24 # float32
             redirect_speed_penatly = 0x1B28 # float32
-            redirect_close_range = 0x1B2C # float32
-            attack_redirection_grace_distance = 0x1B30 # int32
-            forced_movement_immunity = 0x1B34 # bool
-            m_vFacing = 0x1B38 # Vector
+            bonus_armor = 0x1B2C # float32
+            redirect_close_range = 0x1B30 # float32
+            attack_redirection_grace_distance = 0x1B34 # int32
+            forced_movement_immunity = 0x1B38 # bool
+            m_vFacing = 0x1B3C # Vector
         class CDOTA_Modifier_Mars_ArenaOfBlood_VisionObstructionAura_DC:
             radius = 0x1B18 # float32
         class CDOTA_Modifier_Marci_Grapple_DC_Thrown:
@@ -41677,17 +42534,21 @@ class Schemas:
         class CDOTA_Modifier_DarkCarnival_Slark_SaltwaterShiv:
             m_bShivAttack = 0x1B18 # bool
             duration = 0x1B1C # float32
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_DancingDragon_Strike:
+            m_flPowerPct = 0x1B18 # float32
+            m_flRadius = 0x1B1C # float32
         class CDOTA_Item_DC_Acorn_Shot_Tome:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash:
             swiftslash_attack_speed = 0x1B18 # float32
             swiftslash_radius = 0x1B1C # float32
             swiftslash_attack_rate_multiplier = 0x1B20 # float32
-            m_hTarget = 0x1B24 # CHandle<CBaseEntity>
-            m_nJumps = 0x1B28 # int32
-            m_bFirstHit = 0x1B2C # bool
-            m_bEndNext = 0x1B2D # bool
-            m_fNextAttackTime = 0x1B30 # GameTime_t
+            post_swiftslash_invulnerability_duration = 0x1B24 # float32
+            m_hTarget = 0x1B28 # CHandle<CBaseEntity>
+            m_nJumps = 0x1B2C # int32
+            m_bFirstHit = 0x1B30 # bool
+            m_bEndNext = 0x1B31 # bool
+            m_fNextAttackTime = 0x1B34 # GameTime_t
         class CDOTA_Modifier_DarkCarnival_TightRope_Reviving:
             m_vTargetPos = 0x1B18 # VectorWS
             m_flDepth = 0x1B24 # float32
@@ -41761,6 +42622,15 @@ class Schemas:
             speed_bonus = 0x1B18 # int32
         class CDOTA_Modifier_Enigma_DemonicConversion_ModelScale:
             self_modelscale = 0x1B18 # float32
+        class CDOTA_Modifier_DarkCarnival_Elite_Disable:
+            interval = 0x1B18 # float32
+            search_radius = 0x1B1C # float32
+            wave_speed = 0x1B20 # float32
+            wave_distance = 0x1B24 # float32
+            wave_radius = 0x1B28 # float32
+            disable_duration = 0x1B2C # float32
+            damage_pct = 0x1B30 # float32
+            m_flNextBlastTime = 0x1B34 # GameTime_t
         class CDOTA_Item_DC_PawOfLucius:
             pass
         class CDOTA_Item_Recipe_DC_Tranquil_Boots:
@@ -41846,7 +42716,7 @@ class Schemas:
             long_travel_time = 0x1B1C # float32
             path_radius = 0x1B20 # float32
             burst_radius = 0x1B24 # float32
-            damage = 0x1B28 # float32
+            remnant_primary_pct = 0x1B28 # float32
             m_hRemnant = 0x1B2C # CHandle<CBaseEntity>
             m_flCurrentSpeed = 0x1B30 # float32
             m_vecHitEnemies = 0x1B38 # CUtlVector<CHandle<CBaseEntity>>
@@ -41991,6 +42861,8 @@ class Schemas:
             m_hSourceAbility = 0x580 # CHandle<CDOTABaseAbility>
         class CDOTA_Ability_AntiMage_ManaVoid:
             pass
+        class CDOTA_Ability_DarkCarnival_MorphlingAutomaton_MorphOracleFortunesEnd:
+            pass
         class CDOTA_Modifier_DarkCarnival_SvenAutomaton_SelfStun:
             pass
         class CDOTA_Modifier_DarkCarnival_FrogShaman_Swing:
@@ -42014,6 +42886,8 @@ class Schemas:
             think_interval = 0x1B24 # float32
             m_flActiveThinkInterval = 0x1B28 # float32
         class CDOTA_Item_Recipe_DC_Ofrenda:
+            pass
+        class CDOTA_Modifier_Item_DarkCarnival_Relic_PulsarExplosion:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_DamathryxBelt_Heal:
             heal_amount = 0x1B18 # float32
@@ -42288,7 +43162,9 @@ class Schemas:
             m_bShouldDrawPath = 0x17D0 # bool
             m_nScepterUpgradeID = 0x17D4 # uint32
             m_nShardUpgradeID = 0x17D8 # uint32
-            m_bHasConsideredNPCController = 0x17DC # bool
+            m_bIsCurrentlyThinking = 0x17DC # bool
+            m_bRemoveWhenThinkEnds = 0x17DD # bool
+            m_bHasConsideredNPCController = 0x17DE # bool
             m_strLastKillerAbility = 0x17E8 # CUtlString
             m_anglediff = 0x17F0 # int32
             m_NetworkActivity = 0x17F4 # int32
@@ -42409,6 +43285,8 @@ class Schemas:
             m_flCurTime = 0x1B28 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_CelestialSaddle:
             solar_bind_duration = 0x1B20 # float32
+            move_speed_duration = 0x1B24 # float32
+            m_hTrackedProjectile = 0x1B28 # int32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_DezunCharm:
             barrier_per_weave_stack = 0x1B20 # float32
             barrier_duration = 0x1B24 # float32
@@ -42533,6 +43411,12 @@ class Schemas:
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_PlagueWardGale:
             gale_interval = 0x1B18 # float32
             acquisition_range = 0x1B1C # float32
+        class CDOTA_Ability_Sandstinger_TailSlam:
+            pass
+        class CDOTA_Modifier_DarkCarnival_Elite_Frenzy_Aura:
+            attack_speed = 0x1B18 # float32
+            move_speed_pct = 0x1B1C # float32
+            lifesteal_pct = 0x1B20 # float32
         class CDOTA_Modifier_Item_DC_Explosive_Spring_Hop:
             m_vStartPosition = 0x1B18 # VectorWS
             m_vLandPosition = 0x1B24 # VectorWS
@@ -42551,7 +43435,7 @@ class Schemas:
         class CDOTA_Modifier_Item_DarkCarnival_Relic_SawedOffBarrel:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Colosseum:
-            pass
+            bonus_duration = 0x1B20 # float32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_NothlSigil:
             pass
         class CDOTA_Ability_Launchpad:
@@ -42610,6 +43494,41 @@ class Schemas:
             m_vPathingListenerPos = 0x618 # VectorWS
             m_vPathingDirection = 0x624 # Vector
             m_nPathingSourceIndex = 0x630 # int32
+        class CBasePlayerWeaponVData:
+            m_szClassName = 0x10 # CUtlString
+            m_szWorldModel = 0x18 # CResourceNameTyped<CWeakHandle<InfoForResourceTypeCModel>>
+            m_szWorldModelAg2Override = 0xF8 # CResourceNameTyped<CWeakHandle<InfoForResourceTypeCModel>>
+            m_sToolsOnlyOwnerModelName = 0x1D8 # CResourceNameTyped<CWeakHandle<InfoForResourceTypeCModel>>
+            m_bBuiltRightHanded = 0x2B8 # bool
+            m_bAllowFlipping = 0x2B9 # bool
+            m_sMuzzleAttachment = 0x2C0 # CAttachmentNameSymbolWithStorage
+            m_szMuzzleFlashParticle = 0x2E0 # CResourceNameTyped<CWeakHandle<InfoForResourceTypeIParticleSystemDefinition>>
+            m_szMuzzleFlashParticleConfig = 0x3C0 # CUtlString
+            m_szBarrelSmokeParticle = 0x3C8 # CResourceNameTyped<CWeakHandle<InfoForResourceTypeIParticleSystemDefinition>>
+            m_nMuzzleSmokeShotThreshold = 0x4A8 # uint8
+            m_flMuzzleSmokeTimeout = 0x4AC # float32
+            m_flMuzzleSmokeDecrementRate = 0x4B0 # float32
+            m_bGenerateMuzzleLight = 0x4B4 # bool
+            m_bShouldAnimateInWorld = 0x4B5 # bool
+            m_bLinkedCooldowns = 0x4B6 # bool
+            m_iFlags = 0x4B7 # ItemFlagTypes_t
+            m_iWeight = 0x4B8 # int32
+            m_bAutoSwitchTo = 0x4BC # bool
+            m_bAutoSwitchFrom = 0x4BD # bool
+            m_nPrimaryAmmoType = 0x4BE # AmmoIndex_t
+            m_nSecondaryAmmoType = 0x4BF # AmmoIndex_t
+            m_iMaxClip1 = 0x4C0 # int32
+            m_iMaxClip2 = 0x4C4 # int32
+            m_iDefaultClip1 = 0x4C8 # int32
+            m_iDefaultClip2 = 0x4CC # int32
+            m_bReserveAmmoAsClips = 0x4D0 # bool
+            m_bTreatAsSingleClip = 0x4D1 # bool
+            m_bKeepLoadedAmmo = 0x4D2 # bool
+            m_iRumbleEffect = 0x4D4 # RumbleEffect_t
+            m_flDropSpeed = 0x4D8 # float32
+            m_iSlot = 0x4DC # int32
+            m_iPosition = 0x4E0 # int32
+            m_aShootSounds = 0x4E8 # CUtlOrderedMap<WeaponSound_t,CSoundEventName>
         class CDOTA_Unit_Hero_PhantomAssassin:
             m_nFXDeath = 0x2148 # ParticleIndex_t
         class CDOTA_Modifier_AlphaWolf_CommandAura:
@@ -42715,6 +43634,8 @@ class Schemas:
             dispel_count = 0x1B24 # int32
         class CDOTA_Modifier_Item_DarkCarnival_Relic_WingmansBadge:
             wingman_count = 0x1B20 # int32
+            max_spawned_wingmen = 0x1B24 # int32
+            max_rocket_fx_per_tick = 0x1B28 # int32
         class CDOTA_Ability_ArcWarden_MagneticField_DC:
             pass
         class CDOTA_Modifier_Item_DarkCarnival_Relic_Curiosity_Counter:
@@ -42854,6 +43775,17 @@ class Schemas:
             multishot_arrow_bonus = 0x1B18 # int32
             end_height = 0x1B1C # int32
             attack_range_bonus = 0x1B20 # int32
+        class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_MadnessDebuff:
+            force_attack_buffer = 0x1B18 # int32
+            attack_speed = 0x1B1C # int32
+            attack_damage_pct = 0x1B20 # int32
+            attack_range_bonus = 0x1B24 # int32
+            attack_range_min = 0x1B28 # int32
+            movement_speed_pct = 0x1B2C # int32
+            attack_projectile_speed = 0x1B30 # int32
+            tick_interval = 0x1B34 # float32
+            pierces_debuff_immunity = 0x1B38 # bool
+            fake_self_attack_lifetime = 0x1B3C # float32
         class CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_HomingMissile:
             model_scale = 0x1B18 # float32
             hero_damage = 0x1B1C # int32
@@ -42876,8 +43808,14 @@ class Schemas:
             pass
         class CDOTA_Item_DarkCarnival_Relic_SpareCoil:
             pass
+        class CDOTA_Item_DarkCarnival_Relic_CurseWhistle:
+            pass
         class CDOTA_Modifier_DarkCarnival_PlayerBattle_DamageTally:
             m_hArena = 0x1B18 # CHandle<CDOTA_DarkCarnival_FunhouseEvent_PlayerBattleArena>
+            m_flDamageDealt = 0x1B1C # float32
+            m_nGoldEarned = 0x1B20 # int32
+            m_nPreDamageRecord = 0x1B24 # AttackRecord_t
+            m_flPreDamageManaAndBarrier = 0x1B28 # float32
         class CMarkupVolumeTagged:
             m_GroupNames = 0x8C0 # CUtlVector<CGlobalSymbol>
             m_Tags = 0x8D8 # CUtlVector<CGlobalSymbol>
@@ -42948,6 +43886,8 @@ class Schemas:
             bonus_health = 0x1B20 # int32
             bonus_mana = 0x1B24 # int32
         class CDOTA_Item_Recipe_OrchidMalevolence:
+            pass
+        class CDOTA_Modifier_Bex_HowlingMass_Ejection_Knockback:
             pass
         class CDOTA_Ability_MonkeyKing_QuadrupleTap:
             pass
@@ -43091,6 +44031,7 @@ class Schemas:
             cleave_distance = 0x1B1C # float32
             cleave_starting_width = 0x1B20 # float32
             cleave_ending_width = 0x1B24 # float32
+            cleave_attacks = 0x1B28 # int32
         class CDOTA_Item_DarkCarnival_Relic_DrumMagazine:
             pass
         class CDOTA_Ability_DarkCarnival_PrimalSpring:
@@ -43514,10 +44455,6 @@ class Schemas:
             pass
         class CStopwatch:
             m_flInterval = 0xC # float32
-        class DarkCarnivalRewardSplit_t:
-            m_nEndOfRoundPct = 0x0 # int32
-            m_nKillsPct = 0x4 # int32
-            m_nStarsPct = 0x8 # int32
         class CFailableAchievement:
             m_bActivated = 0xC0 # bool
             m_bFailed = 0xC1 # bool
@@ -43587,6 +44524,13 @@ class Schemas:
             m_bStatusEffect = 0x9 # bool
             m_bHeroEffect = 0xA # bool
             m_bOverheadEffectOffset = 0xB # bool
+        class CDOTADarkCarnivalMapPieceDoorway:
+            m_nX = 0x0 # int32
+            m_nY = 0x4 # int32
+            m_nWidth = 0x8 # int32
+            m_nHeight = 0xC # int32
+            m_bAllowEntrance = 0x10 # bool
+            m_bAllowExit = 0x11 # bool
         class sMuertaPartingShotSoulDef:
             hHeroOwner = 0x0 # CHandle<CBaseEntity>
             hSoulClone = 0x4 # CHandle<CBaseEntity>
@@ -43971,6 +44915,29 @@ class Schemas:
             m_bIsLaneCreep = 0x19 # bool
         class CVectorExponentialMovingAverage:
             pass
+        class DarkCarnivalGameModeModifier_t:
+            m_unGameModeModifierID = 0x0 # DarkCarnivalGameModeModifierID_t
+            m_eModifierType = 0x10 # EDarkCarnivalGameModeModifierType
+            m_mapGameModeAttributes = 0x18 # CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
+            m_mapModifierFunctions = 0x40 # CUtlOrderedMap<modifierfunction,float32>
+            m_mapModifierStates = 0x68 # CUtlOrderedMap<modifierstate,bool>
+            m_bHidden = 0x90 # bool
+            m_sBlessingType = 0x98 # CUtlString
+            m_flMeleeAttackRangeScale = 0xA0 # float32
+            m_CardImageName = 0xA8 # CPanoramaImageName
+            m_bPermanent = 0xB8 # bool
+            m_eEliteType = 0xBC # EEnemyEliteType
+            m_sTitleLocToken = 0xC0 # CUtlString
+            m_sExtraModifierName = 0xC8 # CUtlString
+            m_ExtraModifierParams = 0xD0 # DarkCarnivalExtraModifierParams_t
+            m_bAllowedOnTrash = 0xE8 # bool
+            m_nEliteRequiredAscension = 0xEC # int32
+            m_eEldritchSource = 0xF0 # EDarkCarnivalEldritchSource
+            m_nRequiredAscension = 0xF4 # int32
+            m_mapModifierFunctionsPerAscension = 0xF8 # CUtlOrderedMap<modifierfunction,float32>
+            m_mapGameModeAttributesPerAscension = 0x120 # CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
+            m_mapModifierFunctionsPerRarity = 0x148 # CUtlOrderedMap<modifierfunction,float32>
+            m_mapGameModeAttributesPerRarity = 0x170 # CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
         class CDOTA_ArcanaDataEntity_Base:
             __m_pChainEntity = 0x8 # CNetworkVarChainer
         class CDOTAMusicProbabilityEntry:

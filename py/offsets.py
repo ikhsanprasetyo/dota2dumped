@@ -1,16 +1,16 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-12-07 23:58:31.972661800 +07:00
+# 2026-12-12 12:25:46.229136900 +07:00
 
 class Offsets:
     # Module: client.dll
     class ClientDll:
-        dwEntityList = 0x7176FB0
-        dwGameEntitySystem = 0x7176FB0
+        dwEntityList = 0x725F580
+        dwGameEntitySystem = 0x725F580
         dwGameEntitySystem_highestEntityIndex = 0x20C0
-        dwGlobalVars = 0x659B540
-        dwLocalPlayerPawn = 0x6DDEE78
-        dwPrediction = 0x6DDED90
-        dwViewRender = 0x6DE57B8
+        dwGlobalVars = 0x666C850
+        dwLocalPlayerPawn = 0x6EC7348
+        dwPrediction = 0x6EC7260
+        dwViewRender = 0x6ECE398
     # Module: engine2.dll
     class Engine2Dll:
         dwBuildNumber = 0x62287C
