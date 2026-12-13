@@ -1509,10 +1509,6 @@
           {
             "name": "MGetKV3ClassDefaults",
             "type": "Unknown"
-          },
-          {
-            "name": "EDarkCarnivalMapCellEdgeTerrain_OutOfBounds",
-            "type": "Unknown"
           }
         ],
         "parent": null
@@ -18709,6 +18705,7 @@
       },
       "CDOTA_DarkCarnival_FunhouseEventNPC_AugmentSmith": {
         "fields": {
+          "m_bInstantReturn": 6945,
           "m_bReturnVisit": 6944
         },
         "metadata": [],
@@ -84056,11 +84053,6 @@
           "WORLDTEXT_VERTICAL_ALIGN_TOP": 0
         },
         "type": "uint32"
-      },
-      "___0b_": {
-        "alignment": 0,
-        "members": {},
-        "type": "unknown"
       },
       "attackfail": {
         "alignment": 4,

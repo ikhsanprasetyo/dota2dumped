@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-12 12:25:46.229136900 +07:00
+// 2026-12-13 09:56:08.943644 +07:00
 
 #pragma once
 
@@ -10,7 +10,7 @@ namespace source2_dumper {
     namespace schemas {
         // Module: server.dll
         // Class count: 9170
-        // Enum count: 465
+        // Enum count: 464
         namespace server_dll {
             // Alignment: 4
             // Member count: 4
@@ -63820,9 +63820,10 @@ namespace source2_dumper {
                 constexpr std::ptrdiff_t m_bShowPlacementRadius = 0x1A28; // bool
             }
             // Parent: None
-            // Field count: 1
+            // Field count: 2
             namespace CDOTA_DarkCarnival_FunhouseEventNPC_AugmentSmith {
                 constexpr std::ptrdiff_t m_bReturnVisit = 0x1B20; // bool
+                constexpr std::ptrdiff_t m_bInstantReturn = 0x1B21; // bool
             }
             // Parent: None
             // Field count: 0
@@ -68983,7 +68984,6 @@ namespace source2_dumper {
             //
             // Metadata:
             // MGetKV3ClassDefaults
-            // EDarkCarnivalMapCellEdgeTerrain_OutOfBounds
             namespace CDOTADarkCarnivalMapPieceDoorway {
                 constexpr std::ptrdiff_t m_nX = 0x0; // int32
                 constexpr std::ptrdiff_t m_nY = 0x4; // int32

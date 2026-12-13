@@ -1,5 +1,5 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-12-12 12:25:46.229136900 +07:00
+# 2026-12-13 09:56:08.943644 +07:00
 
 class Schemas:
     # Module: server.dll
@@ -8555,8 +8555,6 @@ class Schemas:
             MOVETYPE_OBSERVER = 0x8
             MOVETYPE_CUSTOM = 0x9
             MOVETYPE_LAST = 0xA
-        class ___0b_:
-            pass
         class CDOTA_Unit_DarkCarnival_CosmicJelly:
             m_hAcidPool = 0x1BE8 # CHandle<CDOTA_BaseNPC>
         class CDOTA_Modifier_AghsFort_Arcanist_Potion:
@@ -41283,6 +41281,7 @@ class Schemas:
             m_bShowPlacementRadius = 0x1A28 # bool
         class CDOTA_DarkCarnival_FunhouseEventNPC_AugmentSmith:
             m_bReturnVisit = 0x1B20 # bool
+            m_bInstantReturn = 0x1B21 # bool
         class CInfoPlayerStartGoodGuys:
             pass
         class CDOTA_Ability_Invoker_ColdSnap_DC:

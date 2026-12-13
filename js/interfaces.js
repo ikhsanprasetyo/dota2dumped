@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-12 12:25:46.229136900 +07:00
+// 2026-12-13 09:56:08.943644 +07:00
 
 export const Interfaces = {
     animationsystem_dll: {
@@ -128,14 +128,14 @@ export const Interfaces = {
         SchemaSystem_001: 0x6A920,
     },
     server_dll: {
-        EntitySubclassUtilsV001: 0x5720060,
-        NavGameTest001: 0x59E9230,
-        ServerToolsInfo_001: 0x5978368,
-        Source2GameClients001: 0x5976E90,
-        Source2GameDirector001: 0x618C6E0,
-        Source2GameEntities001: 0x5977B10,
-        Source2Server001: 0x5977960,
-        Source2ServerConfig001: 0x605F128,
+        EntitySubclassUtilsV001: 0x5721060,
+        NavGameTest001: 0x59EA230,
+        ServerToolsInfo_001: 0x5979368,
+        Source2GameClients001: 0x5977E90,
+        Source2GameDirector001: 0x618D6E0,
+        Source2GameEntities001: 0x5978B10,
+        Source2Server001: 0x5978960,
+        Source2ServerConfig001: 0x60600F8,
     },
     soundsystem_dll: {
         SoundBugBugService001_Client: 0x5484D0,

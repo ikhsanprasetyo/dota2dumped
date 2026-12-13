@@ -125,14 +125,14 @@
     "SchemaSystem_001": 436512
   },
   "server.dll": {
-    "EntitySubclassUtilsV001": 91357280,
-    "NavGameTest001": 94278192,
-    "ServerToolsInfo_001": 93815656,
-    "Source2GameClients001": 93810320,
-    "Source2GameDirector001": 102287072,
-    "Source2GameEntities001": 93813520,
-    "Source2Server001": 93813088,
-    "Source2ServerConfig001": 101052712
+    "EntitySubclassUtilsV001": 91361376,
+    "NavGameTest001": 94282288,
+    "ServerToolsInfo_001": 93819752,
+    "Source2GameClients001": 93814416,
+    "Source2GameDirector001": 102291168,
+    "Source2GameEntities001": 93817616,
+    "Source2Server001": 93817184,
+    "Source2ServerConfig001": 101056760
   },
   "soundsystem.dll": {
     "SoundBugBugService001_Client": 5539024,

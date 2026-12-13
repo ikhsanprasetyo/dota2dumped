@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-12 12:25:46.229136900 +07:00
+// 2026-12-13 09:56:08.943644 +07:00
 
 namespace Source2Dumper.Interfaces {
     // Module: animationsystem.dll
@@ -150,14 +150,14 @@ namespace Source2Dumper.Interfaces {
     }
     // Module: server.dll
     public static class ServerDll {
-        public const nint EntitySubclassUtilsV001 = 0x5720060;
-        public const nint NavGameTest001 = 0x59E9230;
-        public const nint ServerToolsInfo_001 = 0x5978368;
-        public const nint Source2GameClients001 = 0x5976E90;
-        public const nint Source2GameDirector001 = 0x618C6E0;
-        public const nint Source2GameEntities001 = 0x5977B10;
-        public const nint Source2Server001 = 0x5977960;
-        public const nint Source2ServerConfig001 = 0x605F128;
+        public const nint EntitySubclassUtilsV001 = 0x5721060;
+        public const nint NavGameTest001 = 0x59EA230;
+        public const nint ServerToolsInfo_001 = 0x5979368;
+        public const nint Source2GameClients001 = 0x5977E90;
+        public const nint Source2GameDirector001 = 0x618D6E0;
+        public const nint Source2GameEntities001 = 0x5978B10;
+        public const nint Source2Server001 = 0x5978960;
+        public const nint Source2ServerConfig001 = 0x60600F8;
     }
     // Module: soundsystem.dll
     public static class SoundsystemDll {

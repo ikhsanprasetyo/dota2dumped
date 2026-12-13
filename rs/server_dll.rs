@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-12 12:25:46.229136900 +07:00
+// 2026-12-13 09:56:08.943644 +07:00
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
@@ -7,7 +7,7 @@ pub mod source2_dumper {
     pub mod schemas {
         // Module: server.dll
         // Class count: 9170
-        // Enum count: 465
+        // Enum count: 464
         pub mod server_dll {
             // Alignment: 4
             // Member count: 4
@@ -64248,9 +64248,10 @@ pub mod source2_dumper {
                 pub const m_bShowPlacementRadius: usize = 0x1A28; // bool
             }
             // Parent: None
-            // Field count: 1
+            // Field count: 2
             pub mod CDOTA_DarkCarnival_FunhouseEventNPC_AugmentSmith {
                 pub const m_bReturnVisit: usize = 0x1B20; // bool
+                pub const m_bInstantReturn: usize = 0x1B21; // bool
             }
             // Parent: None
             // Field count: 0
@@ -69411,7 +69412,6 @@ pub mod source2_dumper {
             //
             // Metadata:
             // MGetKV3ClassDefaults
-            // EDarkCarnivalMapCellEdgeTerrain_OutOfBounds
             pub mod CDOTADarkCarnivalMapPieceDoorway {
                 pub const m_nX: usize = 0x0; // int32
                 pub const m_nY: usize = 0x4; // int32

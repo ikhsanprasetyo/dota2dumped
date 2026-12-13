@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-12 12:25:46.229136900 +07:00
+// 2026-12-13 09:56:08.943644 +07:00
 
 export const Schemas = {
     server_dll: {
@@ -9017,8 +9017,6 @@ export const Schemas = {
             MOVETYPE_OBSERVER: 0x8,
             MOVETYPE_CUSTOM: 0x9,
             MOVETYPE_LAST: 0xA,
-        },
-        ___0b_: {
         },
         CDOTA_Unit_DarkCarnival_CosmicJelly: {
             m_hAcidPool: 0x1BE8, // CHandle<CDOTA_BaseNPC>
@@ -46169,6 +46167,7 @@ export const Schemas = {
         },
         CDOTA_DarkCarnival_FunhouseEventNPC_AugmentSmith: {
             m_bReturnVisit: 0x1B20, // bool
+            m_bInstantReturn: 0x1B21, // bool
         },
         CInfoPlayerStartGoodGuys: {
         },

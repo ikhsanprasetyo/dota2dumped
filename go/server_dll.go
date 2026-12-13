@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-12 12:25:46.229136900 +07:00
+// 2026-12-13 09:56:08.943644 +07:00
 
 package schemas
 
@@ -28561,6 +28561,7 @@ const (
     ServerDll_CDOTABehaviorCompanion_m_PositionFuzziness = 0x168 // CountdownTimer
     ServerDll_CDOTA_NPC_TechiesMines_m_bShowPlacementRadius = 0x1A28 // bool
     ServerDll_CDOTA_DarkCarnival_FunhouseEventNPC_AugmentSmith_m_bReturnVisit = 0x1B20 // bool
+    ServerDll_CDOTA_DarkCarnival_FunhouseEventNPC_AugmentSmith_m_bInstantReturn = 0x1B21 // bool
     ServerDll_CDOTA_Ability_Invoker_ColdSnap_DC_m_nCastQuasLevel = 0x590 // int32
     ServerDll_CDOTA_Ability_Invoker_ColdSnap_DC_m_flCastSpellAmp = 0x594 // float32
     ServerDll_CDOTA_Ability_Invoker_ColdSnap_DC_m_flCastSpellLifesteal = 0x598 // float32

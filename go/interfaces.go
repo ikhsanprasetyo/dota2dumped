@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-12 12:25:46.229136900 +07:00
+// 2026-12-13 09:56:08.943644 +07:00
 
 package interfaces
 
@@ -87,14 +87,14 @@ const (
     ScenesystemDll_SceneSystem_002 = 0xA22AB0
     ScenesystemDll_SceneUtils_001 = 0x76E300
     SchemasystemDll_SchemaSystem_001 = 0x6A920
-    ServerDll_EntitySubclassUtilsV001 = 0x5720060
-    ServerDll_NavGameTest001 = 0x59E9230
-    ServerDll_ServerToolsInfo_001 = 0x5978368
-    ServerDll_Source2GameClients001 = 0x5976E90
-    ServerDll_Source2GameDirector001 = 0x618C6E0
-    ServerDll_Source2GameEntities001 = 0x5977B10
-    ServerDll_Source2Server001 = 0x5977960
-    ServerDll_Source2ServerConfig001 = 0x605F128
+    ServerDll_EntitySubclassUtilsV001 = 0x5721060
+    ServerDll_NavGameTest001 = 0x59EA230
+    ServerDll_ServerToolsInfo_001 = 0x5979368
+    ServerDll_Source2GameClients001 = 0x5977E90
+    ServerDll_Source2GameDirector001 = 0x618D6E0
+    ServerDll_Source2GameEntities001 = 0x5978B10
+    ServerDll_Source2Server001 = 0x5978960
+    ServerDll_Source2ServerConfig001 = 0x60600F8
     SoundsystemDll_SoundBugBugService001_Client = 0x5484D0
     SoundsystemDll_SoundOpSystem001 = 0x5483B0
     SoundsystemDll_SoundOpSystemEdit001 = 0x5482C0

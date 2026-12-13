@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-12 12:25:46.229136900 +07:00
+// 2026-12-13 09:56:08.943644 +07:00
 
 #![allow(non_upper_case_globals, unused)]
 
@@ -153,14 +153,14 @@ pub mod source2_dumper {
         }
         // Module: server.dll
         pub mod server_dll {
-            pub const EntitySubclassUtilsV001: usize = 0x5720060;
-            pub const NavGameTest001: usize = 0x59E9230;
-            pub const ServerToolsInfo_001: usize = 0x5978368;
-            pub const Source2GameClients001: usize = 0x5976E90;
-            pub const Source2GameDirector001: usize = 0x618C6E0;
-            pub const Source2GameEntities001: usize = 0x5977B10;
-            pub const Source2Server001: usize = 0x5977960;
-            pub const Source2ServerConfig001: usize = 0x605F128;
+            pub const EntitySubclassUtilsV001: usize = 0x5721060;
+            pub const NavGameTest001: usize = 0x59EA230;
+            pub const ServerToolsInfo_001: usize = 0x5979368;
+            pub const Source2GameClients001: usize = 0x5977E90;
+            pub const Source2GameDirector001: usize = 0x618D6E0;
+            pub const Source2GameEntities001: usize = 0x5978B10;
+            pub const Source2Server001: usize = 0x5978960;
+            pub const Source2ServerConfig001: usize = 0x60600F8;
         }
         // Module: soundsystem.dll
         pub mod soundsystem_dll {
