@@ -1,19 +1,19 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-13 09:56:08.943644 +07:00
+// 2026-12-19 11:19:01.468566100 +07:00
 
 export const Offsets = {
     client_dll: {
-        dwEntityList: 0x725F580,
-        dwGameEntitySystem: 0x725F580,
+        dwEntityList: 0x7262740,
+        dwGameEntitySystem: 0x7262740,
         dwGameEntitySystem_highestEntityIndex: 0x20C0,
-        dwGlobalVars: 0x666C850,
-        dwLocalPlayerPawn: 0x6EC7348,
-        dwPrediction: 0x6EC7260,
-        dwViewRender: 0x6ECE398,
+        dwGlobalVars: 0x666F7A8,
+        dwLocalPlayerPawn: 0x6ECA498,
+        dwPrediction: 0x6ECA3B0,
+        dwViewRender: 0x6ED14F8,
     },
     engine2_dll: {
         dwBuildNumber: 0x62287C,
-        dwNetworkGameClient: 0x91A3E0,
+        dwNetworkGameClient: 0x91A400,
         dwNetworkGameClient_clientTickCount: 0x3A0,
         dwNetworkGameClient_deltaTick: 0x254,
         dwNetworkGameClient_isBackgroundMap: 0x2C1447,
@@ -21,8 +21,8 @@ export const Offsets = {
         dwNetworkGameClient_maxClients: 0x240,
         dwNetworkGameClient_serverTickCount: 0x254,
         dwNetworkGameClient_signOnState: 0x238,
-        dwWindowHeight: 0x91EB84,
-        dwWindowWidth: 0x91EB80,
+        dwWindowHeight: 0x91EB9C,
+        dwWindowWidth: 0x91EB98,
     },
     inputsystem_dll: {
         dwInputSystem: 0x46D50,

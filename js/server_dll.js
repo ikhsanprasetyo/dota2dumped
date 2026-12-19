@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-13 09:56:08.943644 +07:00
+// 2026-12-19 11:19:01.468566100 +07:00
 
 export const Schemas = {
     server_dll: {
@@ -3600,7 +3600,7 @@ export const Schemas = {
             DOTA_CLICK_BEHAVIOR_MOVE: 0x1,
             DOTA_CLICK_BEHAVIOR_ATTACK: 0x2,
             DOTA_CLICK_BEHAVIOR_CAST: 0x3,
-            DOTA_CLICK_BEHAVIOR_DROP_ITEM: 0x4,
+            DOTA_CLICK_BEHAVIOR_UNUSED2: 0x4,
             DOTA_CLICK_BEHAVIOR_DROP_SHOP_ITEM: 0x5,
             DOTA_CLICK_BEHAVIOR_DRAG: 0x6,
             DOTA_CLICK_BEHAVIOR_LEARN_ABILITY: 0x7,
@@ -9172,8 +9172,8 @@ export const Schemas = {
             m_pOwner: 0x150, // CBaseAnimatingController*
         },
         CDOTA_Unit_Hero_Razor: {
-            m_nTargetAngle: 0x2148, // int32
-            m_nTargetRange: 0x214C, // int32
+            m_nTargetAngle: 0x2150, // int32
+            m_nTargetRange: 0x2154, // int32
         },
         CDOTA_Modifier_AghsFort_Creature_Phoenix_Sun: {
             aura_radius: 0x1B18, // float32
@@ -10132,7 +10132,7 @@ export const Schemas = {
             m_flValue: 0x34, // float32
         },
         CDOTA_Unit_Hero_FacelessVoid: {
-            m_vecStanceDestinationPoint: 0x2148, // VectorWS
+            m_vecStanceDestinationPoint: 0x2150, // VectorWS
         },
         CDOTA_Unit_DarkCarnival_PrimalBeast: {
         },
@@ -11534,10 +11534,10 @@ export const Schemas = {
             m_OnGameStarted: 0x510, // CEntityIOOutput
         },
         CDOTA_Unit_Hero_Oracle: {
-            m_nFXDeath: 0x2148, // ParticleIndex_t
+            m_nFXDeath: 0x2150, // ParticleIndex_t
         },
         CDOTA_Unit_Hero_Juggernaut: {
-            m_unOmniKills: 0x2148, // uint32
+            m_unOmniKills: 0x2150, // uint32
         },
         CDOTA_Unit_DarkCarnival_MonkeyKing: {
             m_flNextTreeHopTime: 0x1BE8, // GameTime_t
@@ -11666,6 +11666,8 @@ export const Schemas = {
             m_bMoving: 0x1B48, // bool
             m_bReturning: 0x1B49, // bool
             m_vDestination: 0x1B4C, // VectorWS
+            m_vLastStart: 0x1B58, // VectorWS
+            m_flStuckTime: 0x1B64, // float32
         },
         CDOTA_Item_DarkCarnival_Relic_FrostyLocket: {
         },
@@ -11773,6 +11775,8 @@ export const Schemas = {
         },
         CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets_Attack: {
             bonus_attack_speed: 0x1B18, // float32
+            bonus_move_speed: 0x1B1C, // float32
+            bonus_proc_chance_pct: 0x1B20, // float32
         },
         CDOTA_Modifier_DarkCarnival_TightRope_Ready: {
         },
@@ -12068,18 +12072,14 @@ export const Schemas = {
             m_flArmorDuration: 0x684, // float32
         },
         CDOTA_Modifier_Illusion: {
-            outgoing_damage: 0x1B18, // int32
-            outgoing_damage_structure: 0x1B1C, // int32
-            outgoing_damage_roshan: 0x1B20, // int32
-            incoming_damage: 0x1B24, // int32
-            illusion_effectiveness: 0x1B28, // float32
-            bounty_base: 0x1B2C, // int32
-            bounty_growth: 0x1B30, // int32
-            fixed_day_vision: 0x1B34, // int32
-            fixed_night_vision: 0x1B38, // int32
-            m_strIllusionType: 0x1B40, // CUtlString
-            m_szIllusionLabel: 0x1B48, // char[64]
-            m_bHidden: 0x1B88, // bool
+            incoming_damage: 0x1B18, // int32
+            bounty_base: 0x1B1C, // int32
+            bounty_growth: 0x1B20, // int32
+            fixed_day_vision: 0x1B24, // int32
+            fixed_night_vision: 0x1B28, // int32
+            m_strIllusionType: 0x1B30, // CUtlString
+            m_szIllusionLabel: 0x1B38, // char[64]
+            m_bHidden: 0x1B78, // bool
         },
         CDOTA_Ability_SatyrSoulstealer_ManaBurn: {
             hNeutralTarget: 0x580, // CHandle<CBaseEntity>
@@ -12113,7 +12113,7 @@ export const Schemas = {
         CDOTA_Unit_Falconers_Glove_Hawk: {
         },
         CDOTA_Unit_Hero_Lion: {
-            m_unFingerPrestigeKills: 0x2148, // uint32
+            m_unFingerPrestigeKills: 0x2150, // uint32
         },
         CDOTA_BaseNPC_Effigy_BattleCup: {
         },
@@ -12245,7 +12245,7 @@ export const Schemas = {
         CDOTA_Unit_Hero_Zuus: {
         },
         CDOTA_Unit_Hero_VengefulSpirit: {
-            m_bArcanaEquipped: 0x2148, // bool
+            m_bArcanaEquipped: 0x2150, // bool
         },
         CTriggerDetectBulletFire: {
             m_bPlayerFireOnly: 0xA30, // bool
@@ -12385,7 +12385,7 @@ export const Schemas = {
         CDOTA_Ability_Special_Bonus_Corruption_5: {
         },
         CDOTA_Unit_Hero_DarkSeer: {
-            m_nNormalPunchBuffIndex: 0x2148, // ParticleIndex_t
+            m_nNormalPunchBuffIndex: 0x2150, // ParticleIndex_t
         },
         CDOTA_Modifier_BerserkerTroll_Break: {
             duration: 0x1B18, // float32
@@ -14050,7 +14050,7 @@ export const Schemas = {
             m_CurrentHeroAvailable: 0x4390, // bool[256]
         },
         CDOTA_Unit_Hero_Winter_Wyvern: {
-            m_nFXDeath: 0x2148, // ParticleIndex_t
+            m_nFXDeath: 0x2150, // ParticleIndex_t
         },
         CDOTA_Unit_Hero_Visage: {
         },
@@ -14363,7 +14363,7 @@ export const Schemas = {
             m_flGoalCaptureProgress: 0x1BA8, // float32
         },
         CDOTA_Unit_Hero_Kunkka: {
-            m_nFXIndex: 0x2148, // int32
+            m_nFXIndex: 0x2150, // int32
         },
         CDOTA_DarkCarnival_FunhouseEventNPC_Splashy: {
         },
@@ -14467,22 +14467,22 @@ export const Schemas = {
         CDOTA_Ability_Special_Bonus_Strength_8: {
         },
         CDOTA_Unit_Hero_MonkeyKing: {
-            m_nTreeDisguise: 0x2148, // uint32
-            m_nPerchedTree: 0x214C, // uint32
-            m_vLastPos: 0x2150, // VectorWS
-            m_bIsOnCloud: 0x215C, // bool
-            m_fTotalDistOnCloud: 0x2160, // float32
-            m_fTotalDistoffCloud: 0x2164, // float32
-            m_fBackOnCloudThresh: 0x2168, // float32
+            m_nTreeDisguise: 0x2150, // uint32
+            m_nPerchedTree: 0x2154, // uint32
+            m_vLastPos: 0x2158, // VectorWS
+            m_bIsOnCloud: 0x2164, // bool
+            m_fTotalDistOnCloud: 0x2168, // float32
+            m_fTotalDistoffCloud: 0x216C, // float32
+            m_fBackOnCloudThresh: 0x2170, // float32
         },
         CDOTA_Unit_Earth_Spirit_Stone: {
         },
         CDOTA_Unit_Hero_Spectre: {
-            m_bArcanaKillstreakCompleted: 0x2148, // bool
-            m_unCurrentArcanaKillStreak: 0x2149, // uint8
-            m_unBestArcanaKillStreak: 0x214A, // uint8
-            m_nVictimPlayerID: 0x214C, // PlayerID_t
-            m_bArcanaKillstreakRecordBroken: 0x2150, // bool
+            m_bArcanaKillstreakCompleted: 0x2150, // bool
+            m_unCurrentArcanaKillStreak: 0x2151, // uint8
+            m_unBestArcanaKillStreak: 0x2152, // uint8
+            m_nVictimPlayerID: 0x2154, // PlayerID_t
+            m_bArcanaKillstreakRecordBroken: 0x2158, // bool
         },
         CDOTA_Unit_Hero_QueenOfPain: {
         },
@@ -14956,12 +14956,12 @@ export const Schemas = {
             m_flEventRoundWindDownEndTime: 0x51C, // GameTime_t
         },
         CDOTA_Unit_Hero_Phoenix: {
-            m_nFXAmbientSpirits: 0x2148, // ParticleIndex_t
-            m_bDetermineAmbientEffect: 0x214C, // bool
+            m_nFXAmbientSpirits: 0x2150, // ParticleIndex_t
+            m_bDetermineAmbientEffect: 0x2154, // bool
         },
         CDOTA_Unit_SpiritBear: {
-            m_bShouldRespawn: 0x2148, // bool
-            m_bStolen: 0x2149, // bool
+            m_bShouldRespawn: 0x2150, // bool
+            m_bStolen: 0x2151, // bool
         },
         CDOTA_BaseNPC_CustomEffigy: {
             m_unStatusEffectIndex: 0x1B40, // uint32
@@ -16067,6 +16067,7 @@ export const Schemas = {
             m_vSinkStart: 0x1B28, // VectorWS
             m_SinkStartTime: 0x1B34, // GameTime_t
             m_flSinkDuration: 0x1B38, // float32
+            m_bCollected: 0x1B3C, // bool
         },
         CDOTA_Ability_Special_Bonus_Unique_Pangolier: {
         },
@@ -16521,8 +16522,8 @@ export const Schemas = {
             m_vecOldViewAngles: 0x240, // QAngle
         },
         CDOTA_Unit_Hero_Dawnbreaker: {
-            m_nAttackState: 0x2148, // int32
-            m_flLastAttackAnimAdvanceTime: 0x214C, // GameTime_t
+            m_nAttackState: 0x2150, // int32
+            m_flLastAttackAnimAdvanceTime: 0x2154, // GameTime_t
         },
         CRagdollPropAlias_physics_prop_ragdoll: {
         },
@@ -18838,6 +18839,9 @@ export const Schemas = {
         },
         CDOTA_Ability_Special_Bonus_All_Stats_4: {
         },
+        CNoiseStreamData: {
+            m_Stream: 0x0, // NoiseStreamDef_t
+        },
         CDOTA_BaseNPC_Seasonal_TI11_Balloon_Dire: {
         },
         CDOTA_Unit_Hero_Beastmaster: {
@@ -19233,7 +19237,7 @@ export const Schemas = {
         CDOTA_BaseNPC_Tusk_Sigil: {
         },
         CDOTA_Unit_Hero_Earthshaker: {
-            m_nFXDeath: 0x2148, // ParticleIndex_t
+            m_nFXDeath: 0x2150, // ParticleIndex_t
         },
         CDOTA_Item_Courier: {
         },
@@ -19698,9 +19702,9 @@ export const Schemas = {
             m_flSmoothHalfLife: 0x754, // float32
         },
         CDOTA_Unit_Hero_Terrorblade: {
-            m_nFXDeath: 0x2148, // ParticleIndex_t
-            m_szResponseCriteria: 0x2150, // CUtlString
-            m_nArcanaColor: 0x2158, // uint32
+            m_nFXDeath: 0x2150, // ParticleIndex_t
+            m_szResponseCriteria: 0x2158, // CUtlString
+            m_nArcanaColor: 0x2160, // uint32
         },
         CDOTA_HeroTrigger: {
         },
@@ -20220,7 +20224,7 @@ export const Schemas = {
             m_InZone3: 0x4E0, // CEntityIOOutput
         },
         CDOTA_Unit_Hero_PhantomLancer: {
-            m_bInventoryEnabled: 0x2148, // bool
+            m_bInventoryEnabled: 0x2150, // bool
         },
         CDOTAPropPlusPlayerGuildBanner: {
             m_nPlayerID: 0xBE0, // int32
@@ -21330,6 +21334,7 @@ export const Schemas = {
             m_nTempViewer: 0x1B38, // int32
             m_nModelScale: 0x1B3C, // int32
             m_bRespawnCage: 0x1B40, // bool
+            m_bContainsElite: 0x1B41, // bool
         },
         CDOTA_Modifier_Item_DC_Vindicators_Axe: {
             bonus_damage: 0x1B18, // int32
@@ -22130,77 +22135,78 @@ export const Schemas = {
             m_flIntellectGain: 0x1AF0, // float32
             m_flLastExtraHealth: 0x1AF4, // float32
             m_flLastMaxHealth: 0x1AF8, // float32
-            m_flLastSuggestionTime: 0x1AFC, // float32
-            m_bItemsAddedToLoadout: 0x1B00, // bool
-            m_bPregameItemsAddedToLoadout: 0x1B01, // bool
-            m_hNewARDMHero: 0x1B04, // CHandle<CBaseEntity>
-            m_fBuybackCooldown: 0x1B08, // GameTime_t
-            m_fBuybackGoldLimit: 0x1B0C, // GameTime_t
-            m_nLastHealedAmount: 0x1B10, // int32
-            m_flLastHealedTime: 0x1B14, // float32
-            m_hLastHealEntity: 0x1B18, // CHandle<CBaseEntity>
-            m_vRespawnPosition: 0x1B1C, // VectorWS
-            m_HeroDamageInfoArray: 0x1B28, // CUtlVector<CDOTA_BaseNPC_Hero::sHeroDamageInfo>
-            m_vecRecentModifiers: 0x1B40, // CUtlVector<CDOTA_BaseNPC_Hero::sHeroRecentModifierInfo>
-            m_fMostRecentDamageTime: 0x1B58, // GameTime_t
-            m_iAbilityPoints: 0x1B5C, // int32
-            m_iTotalAbilityPoints: 0x1B60, // int32
-            m_iAghanimsAbilityPoints: 0x1B64, // int32
-            m_iTotalAghanimsAbilityPoints: 0x1B68, // int32
-            m_iCurrentXP: 0x1B6C, // int32
-            m_flRespawnTime: 0x1B70, // GameTime_t
-            m_flRespawnTimePenalty: 0x1B74, // float32
-            m_flTimeUntilRespawn: 0x1B78, // float32
-            m_flScriptRespawnTime: 0x1B7C, // float32
-            m_flPendingRespawnTime: 0x1B80, // float32
-            m_bScriptDisableRespawns: 0x1B84, // bool
-            m_iPlayerID: 0x1B88, // PlayerID_t
-            m_iHeroFacetKey: 0x1B90, // HeroFacetKey_t
-            m_iEconSpecifyingPlayerID: 0x1B98, // PlayerID_t
-            m_iHeroID: 0x1B9C, // HeroID_t
-            m_hReplicatingOtherHeroModel: 0x1BA0, // CHandle<CDOTA_BaseNPC_Hero>
-            m_RespawnMusicTimer: 0x1BE8, // CountdownTimer
-            m_HeroKillTimer: 0x1C00, // CountdownTimer
-            m_MultipleHeroKillTimer: 0x1C18, // CountdownTimer
-            m_MultipleLastHitTimer: 0x1C30, // CountdownTimer
-            m_iMultipleKillCount: 0x1C48, // int32
-            m_flKillStreakStartTime: 0x1C4C, // float32
-            m_bDisableWearables: 0x1C50, // bool
-            m_hTogglableWearable: 0x1C54, // CHandle<CDOTAWearableItem>[150]
-            m_KillInfo: 0x1EB0, // CDOTA_BaseNPC_Hero::KillInfo_t
-            m_DirectorAbilityActivity: 0x1ED0, // CountdownTimer
-            m_bReincarnating: 0x1EE8, // bool
-            m_bCustomKillEffect: 0x1EE9, // bool
-            m_flSpawnedAt: 0x1EEC, // GameTime_t
-            m_hFacetAbilities: 0x1EF0, // CNetworkUtlVectorBase<CHandle<CBaseEntity>>
-            m_vecHiddenLoadoutSlots: 0x1F08, // CNetworkUtlVectorBase<int32>
-            m_PurchaseItemTimer: 0x1F20, // CountdownTimer
-            m_NeutralItemTimer: 0x1F38, // CountdownTimer
-            m_RetrieveItemsFromStashTimer: 0x1F50, // CountdownTimer
-            m_RequestGoToSecretShopTimer: 0x1F68, // CountdownTimer
-            m_iNextItemToPurchase: 0x1F80, // int32
-            m_bDoesNextItemCompleteRecipe: 0x1F84, // bool
-            m_Loadout: 0x1F88, // CUtlVector<sLoadoutItem>
-            m_BuildingOrBuilt: 0x1FA0, // CUtlVector<std::pair<AbilityID_t,bool>>
-            m_TPScroll: 0x1FB8, // sLoadoutItem
-            m_Smoke: 0x1FD0, // sLoadoutItem
-            m_Dust: 0x1FE8, // sLoadoutItem
-            m_Gem: 0x2000, // sLoadoutItem
-            m_SentryWard: 0x2018, // sLoadoutItem
-            m_ObserverWard: 0x2030, // sLoadoutItem
-            m_bAutoPurchaseItems: 0x2048, // bool
-            m_bBuybackDisabled: 0x2049, // bool
-            m_hPets: 0x2050, // CUtlVector<CHandle<CDOTA_BaseNPC_Pet>>
-            m_bPreventPetSpawn: 0x2068, // bool
-            m_MusicProbabilityGank: 0x2070, // CDOTAMusicProbabilityEntry
-            m_strCustomKillEffect: 0x20C0, // CUtlString
-            m_strCustomHexModel: 0x20C8, // CUtlString
-            m_nKillStreakFX: 0x20D0, // ParticleIndex_t
-            m_vecItemPurchaseHistory: 0x20D8, // CUtlVector<sAcquireHistory>
-            m_vecAbilitySkillHistory: 0x20F0, // CUtlVector<sAcquireHistory>
-            m_vecNeutralItemEquippedHistory: 0x2108, // CUtlVector<sAcquireHistory>
-            m_vecExpiredIllusions: 0x2128, // CUtlVector<CHandle<CDOTA_BaseNPC_Hero>>
-            m_flLastTimeLookedAtByDirector: 0x2144, // float32
+            m_flMaxHealthBeforeExtraHealthPercentage: 0x1AFC, // float32
+            m_flLastSuggestionTime: 0x1B00, // float32
+            m_bItemsAddedToLoadout: 0x1B04, // bool
+            m_bPregameItemsAddedToLoadout: 0x1B05, // bool
+            m_hNewARDMHero: 0x1B08, // CHandle<CBaseEntity>
+            m_fBuybackCooldown: 0x1B0C, // GameTime_t
+            m_fBuybackGoldLimit: 0x1B10, // GameTime_t
+            m_nLastHealedAmount: 0x1B14, // int32
+            m_flLastHealedTime: 0x1B18, // float32
+            m_hLastHealEntity: 0x1B1C, // CHandle<CBaseEntity>
+            m_vRespawnPosition: 0x1B20, // VectorWS
+            m_HeroDamageInfoArray: 0x1B30, // CUtlVector<CDOTA_BaseNPC_Hero::sHeroDamageInfo>
+            m_vecRecentModifiers: 0x1B48, // CUtlVector<CDOTA_BaseNPC_Hero::sHeroRecentModifierInfo>
+            m_fMostRecentDamageTime: 0x1B60, // GameTime_t
+            m_iAbilityPoints: 0x1B64, // int32
+            m_iTotalAbilityPoints: 0x1B68, // int32
+            m_iAghanimsAbilityPoints: 0x1B6C, // int32
+            m_iTotalAghanimsAbilityPoints: 0x1B70, // int32
+            m_iCurrentXP: 0x1B74, // int32
+            m_flRespawnTime: 0x1B78, // GameTime_t
+            m_flRespawnTimePenalty: 0x1B7C, // float32
+            m_flTimeUntilRespawn: 0x1B80, // float32
+            m_flScriptRespawnTime: 0x1B84, // float32
+            m_flPendingRespawnTime: 0x1B88, // float32
+            m_bScriptDisableRespawns: 0x1B8C, // bool
+            m_iPlayerID: 0x1B90, // PlayerID_t
+            m_iHeroFacetKey: 0x1B98, // HeroFacetKey_t
+            m_iEconSpecifyingPlayerID: 0x1BA0, // PlayerID_t
+            m_iHeroID: 0x1BA4, // HeroID_t
+            m_hReplicatingOtherHeroModel: 0x1BA8, // CHandle<CDOTA_BaseNPC_Hero>
+            m_RespawnMusicTimer: 0x1BF0, // CountdownTimer
+            m_HeroKillTimer: 0x1C08, // CountdownTimer
+            m_MultipleHeroKillTimer: 0x1C20, // CountdownTimer
+            m_MultipleLastHitTimer: 0x1C38, // CountdownTimer
+            m_iMultipleKillCount: 0x1C50, // int32
+            m_flKillStreakStartTime: 0x1C54, // float32
+            m_bDisableWearables: 0x1C58, // bool
+            m_hTogglableWearable: 0x1C5C, // CHandle<CDOTAWearableItem>[150]
+            m_KillInfo: 0x1EB8, // CDOTA_BaseNPC_Hero::KillInfo_t
+            m_DirectorAbilityActivity: 0x1ED8, // CountdownTimer
+            m_bReincarnating: 0x1EF0, // bool
+            m_bCustomKillEffect: 0x1EF1, // bool
+            m_flSpawnedAt: 0x1EF4, // GameTime_t
+            m_hFacetAbilities: 0x1EF8, // CNetworkUtlVectorBase<CHandle<CBaseEntity>>
+            m_vecHiddenLoadoutSlots: 0x1F10, // CNetworkUtlVectorBase<int32>
+            m_PurchaseItemTimer: 0x1F28, // CountdownTimer
+            m_NeutralItemTimer: 0x1F40, // CountdownTimer
+            m_RetrieveItemsFromStashTimer: 0x1F58, // CountdownTimer
+            m_RequestGoToSecretShopTimer: 0x1F70, // CountdownTimer
+            m_iNextItemToPurchase: 0x1F88, // int32
+            m_bDoesNextItemCompleteRecipe: 0x1F8C, // bool
+            m_Loadout: 0x1F90, // CUtlVector<sLoadoutItem>
+            m_BuildingOrBuilt: 0x1FA8, // CUtlVector<std::pair<AbilityID_t,bool>>
+            m_TPScroll: 0x1FC0, // sLoadoutItem
+            m_Smoke: 0x1FD8, // sLoadoutItem
+            m_Dust: 0x1FF0, // sLoadoutItem
+            m_Gem: 0x2008, // sLoadoutItem
+            m_SentryWard: 0x2020, // sLoadoutItem
+            m_ObserverWard: 0x2038, // sLoadoutItem
+            m_bAutoPurchaseItems: 0x2050, // bool
+            m_bBuybackDisabled: 0x2051, // bool
+            m_hPets: 0x2058, // CUtlVector<CHandle<CDOTA_BaseNPC_Pet>>
+            m_bPreventPetSpawn: 0x2070, // bool
+            m_MusicProbabilityGank: 0x2078, // CDOTAMusicProbabilityEntry
+            m_strCustomKillEffect: 0x20C8, // CUtlString
+            m_strCustomHexModel: 0x20D0, // CUtlString
+            m_nKillStreakFX: 0x20D8, // ParticleIndex_t
+            m_vecItemPurchaseHistory: 0x20E0, // CUtlVector<sAcquireHistory>
+            m_vecAbilitySkillHistory: 0x20F8, // CUtlVector<sAcquireHistory>
+            m_vecNeutralItemEquippedHistory: 0x2110, // CUtlVector<sAcquireHistory>
+            m_vecExpiredIllusions: 0x2130, // CUtlVector<CHandle<CDOTA_BaseNPC_Hero>>
+            m_flLastTimeLookedAtByDirector: 0x214C, // float32
         },
         CDOTA_Ability_Invoker_ChaosMeteor_DC: {
             area_of_effect: 0x590, // float32
@@ -24109,9 +24115,10 @@ export const Schemas = {
         },
         CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope: {
             spell_amp_per_captain: 0x1B20, // float32
-            max_spell_amp_per_round: 0x1B24, // float32
-            m_nCaptainsRound: 0x1B28, // int32
-            m_nCaptainsThisRound: 0x1B2C, // int32
+            max_captains_per_round: 0x1B24, // int32
+            manacost_reduction_pct: 0x1B28, // float32
+            m_nCaptainsRound: 0x1B2C, // int32
+            m_nCaptainsThisRound: 0x1B30, // int32
         },
         CDOTA_Item_DarkCarnival_Relic_Froglings: {
         },
@@ -25744,10 +25751,10 @@ export const Schemas = {
         CDOTA_Unit_Fountain: {
         },
         CDOTA_Unit_Hero_Tiny: {
-            m_hTreeWearable: 0x2148, // CHandle<CBaseEntity>
-            m_nFXIndexScepterAmbient: 0x214C, // ParticleIndex_t
-            m_hIllusionOwner: 0x2150, // CHandle<CDOTA_BaseNPC>
-            m_bIllusionHasTree: 0x2154, // bool
+            m_hTreeWearable: 0x2150, // CHandle<CBaseEntity>
+            m_nFXIndexScepterAmbient: 0x2154, // ParticleIndex_t
+            m_hIllusionOwner: 0x2158, // CHandle<CDOTA_BaseNPC>
+            m_bIllusionHasTree: 0x215C, // bool
         },
         CDOTA_NPC_DataDriven: {
         },
@@ -26876,7 +26883,7 @@ export const Schemas = {
             m_pGameRules: 0x498, // CDOTAGameRules*
         },
         CDOTA_Unit_Hero_Nevermore: {
-            m_nFXDeath: 0x2148, // ParticleIndex_t
+            m_nFXDeath: 0x2150, // ParticleIndex_t
         },
         CDOTA_Modifier_Item_DarkCarnival_Relic_LightningHands: {
             m_InFlightAttackRecords: 0x1B20, // CUtlVector<AttackRecord_t>
@@ -30799,6 +30806,7 @@ export const Schemas = {
         },
         CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps: {
             duration: 0x1B20, // float32
+            strength_pct: 0x1B24, // float32
         },
         CDOTA_Modifier_Oracle_DivinersDeck_TheTower_DC: {
             barrier_amount: 0x1B18, // float32
@@ -33311,8 +33319,8 @@ export const Schemas = {
         CDOTA_Unit_Hero_Brewmaster: {
         },
         CDOTA_Unit_Hero_Windrunner: {
-            m_nTargetAngle: 0x2148, // int32
-            m_nFXDeath: 0x214C, // ParticleIndex_t
+            m_nTargetAngle: 0x2150, // int32
+            m_nFXDeath: 0x2154, // ParticleIndex_t
         },
         CDOTA_Stone_Of_Recall: {
         },
@@ -33688,9 +33696,15 @@ export const Schemas = {
         CDOTA_Modifier_Item_DarkCarnival_Relic_AetherEchoes: {
             remnant_duration: 0x1B20, // float32
             remnant_effectiveness_pct: 0x1B24, // float32
-            m_vLastOrigin: 0x1B28, // VectorWS
-            m_vDissimilateStart: 0x1B34, // VectorWS
-            m_bDissimilating: 0x1B40, // bool
+            teleport_distance: 0x1B28, // float32
+            m_vLastOrigin: 0x1B2C, // VectorWS
+            m_vOutOfGameStart: 0x1B38, // VectorWS
+            m_vDissimilateStart: 0x1B44, // VectorWS
+            m_bDissimilating: 0x1B50, // bool
+            m_bDissimilateExitPending: 0x1B51, // bool
+            m_bWasOutOfGame: 0x1B52, // bool
+            m_bWasMotionControlled: 0x1B53, // bool
+            m_nLastGameState: 0x1B54, // int32
         },
         CDOTA_Item_DarkCarnival_Relic_BombasticOrdnance: {
         },
@@ -34848,7 +34862,7 @@ export const Schemas = {
             m_nLootCount: 0x6DC, // int32
         },
         CDOTA_Unit_Hero_Muerta: {
-            m_hDoubleShotTarget: 0x2148, // CHandle<CBaseEntity>
+            m_hDoubleShotTarget: 0x2150, // CHandle<CBaseEntity>
         },
         CDOTA_Modifier_EnragedWildkin_ToughnessAura_Bonus: {
             bonus_armor: 0x1B18, // int32
@@ -35390,13 +35404,13 @@ export const Schemas = {
         CDOTA_Ability_CDOTA_Ability_Special_Bonus_Unique_Meepo_4: {
         },
         CDOTA_Unit_Hero_Grimstroke: {
-            m_nFXDeath: 0x2148, // ParticleIndex_t
+            m_nFXDeath: 0x2150, // ParticleIndex_t
         },
         CDOTA_Unit_Hero_Rubick: {
-            m_stolenAbilityColorHSV1: 0x2148, // Vector
-            m_stolenAbilityColorHSV2: 0x2154, // Vector
-            m_stolenAbilityFXColorHSV: 0x2160, // Vector
-            m_bHasInitializedAbilityColors: 0x216C, // bool
+            m_stolenAbilityColorHSV1: 0x2150, // Vector
+            m_stolenAbilityColorHSV2: 0x215C, // Vector
+            m_stolenAbilityFXColorHSV: 0x2168, // Vector
+            m_bHasInitializedAbilityColors: 0x2174, // bool
         },
         CDOTA_Modifier_Foragers_Kit_Thinker: {
             tree_radius: 0x1B18, // int32
@@ -35787,6 +35801,7 @@ export const Schemas = {
         },
         CDOTA_Modifier_Item_DarkCarnival_Relic_BerserkersKit: {
             rage_effect_pct: 0x1B20, // float32
+            m_bCreatingKitAttack: 0x1B24, // bool
         },
         CDOTA_Modifier_Dawnbreaker_FireWreath_IgnoreCelestialHammer: {
         },
@@ -36225,7 +36240,7 @@ export const Schemas = {
             m_iEffectName: 0x6C, // uint16
         },
         CDOTA_Unit_Hero_Obsidian_Destroyer: {
-            m_nFXDeath: 0x2148, // ParticleIndex_t
+            m_nFXDeath: 0x2150, // ParticleIndex_t
         },
         CDOTA_BaseNPC_Invoker_Forged_Spirit: {
         },
@@ -36444,9 +36459,9 @@ export const Schemas = {
             m_nVisionRange: 0x49C, // int32
         },
         CDOTA_Unit_Hero_ArcWarden: {
-            m_nTalkFXIndex: 0x2148, // ParticleIndex_t
-            m_nFXDeath: 0x214C, // ParticleIndex_t
-            m_nTempestFX: 0x2150, // ParticleIndex_t
+            m_nTalkFXIndex: 0x2150, // ParticleIndex_t
+            m_nFXDeath: 0x2154, // ParticleIndex_t
+            m_nTempestFX: 0x2158, // ParticleIndex_t
         },
         CDOTA_Unit_Hero_Clinkz: {
         },
@@ -36554,9 +36569,9 @@ export const Schemas = {
         CDOTA_Ability_Special_Bonus_Status_Resistance_10: {
         },
         CDOTA_Unit_Hero_SkeletonKing: {
-            m_nSkeletonWarriors: 0x2148, // int32
-            m_vecInitialHeroKillBitmask: 0x214C, // int32[6]
-            m_vecInGameHeroKillBitmask: 0x2164, // int32[6]
+            m_nSkeletonWarriors: 0x2150, // int32
+            m_vecInitialHeroKillBitmask: 0x2154, // int32[6]
+            m_vecInGameHeroKillBitmask: 0x216C, // int32[6]
         },
         CDOTA_Modifier_OgreSeal_Flop: {
             m_flTotalTime: 0x1B18, // float32
@@ -36873,14 +36888,14 @@ export const Schemas = {
             m_unSecondOutpostChannelerMask: 0x14, // uint32
         },
         CDOTA_Unit_Hero_Wisp: {
-            m_nAmbientFXIndex: 0x2148, // ParticleIndex_t
-            m_nStunnedFXIndex: 0x214C, // ParticleIndex_t
-            m_nTalkFXIndex: 0x2150, // ParticleIndex_t
-            m_nIllusionFXIndex: 0x2154, // ParticleIndex_t
-            m_bParticleHexed: 0x2158, // bool
-            m_bParticleStunned: 0x2159, // bool
-            m_bDetermineAmbientEffect: 0x215A, // bool
-            m_flPrevHealth: 0x215C, // float32
+            m_nAmbientFXIndex: 0x2150, // ParticleIndex_t
+            m_nStunnedFXIndex: 0x2154, // ParticleIndex_t
+            m_nTalkFXIndex: 0x2158, // ParticleIndex_t
+            m_nIllusionFXIndex: 0x215C, // ParticleIndex_t
+            m_bParticleHexed: 0x2160, // bool
+            m_bParticleStunned: 0x2161, // bool
+            m_bDetermineAmbientEffect: 0x2162, // bool
+            m_flPrevHealth: 0x2164, // float32
         },
         CDOTA_DarkCarnival_ChannelOutpost: {
             m_flCaptureProgress: 0x1A28, // float32
@@ -38105,10 +38120,10 @@ export const Schemas = {
         CDOTA_Unit_Hero_Gyrocopter: {
         },
         CDOTA_Unit_TargetDummy: {
-            m_flDamageTaken: 0x2148, // float32
-            m_flLastHit: 0x214C, // float32
-            m_flStartDamageTime: 0x2150, // GameTime_t
-            m_flLastTargetDummyDamageTime: 0x2154, // GameTime_t
+            m_flDamageTaken: 0x2150, // float32
+            m_flLastHit: 0x2154, // float32
+            m_flStartDamageTime: 0x2158, // GameTime_t
+            m_flLastTargetDummyDamageTime: 0x215C, // GameTime_t
         },
         CDOTA_Unit_Miniboss: {
             m_nVisualTeam: 0x1A28, // int32
@@ -39299,8 +39314,8 @@ export const Schemas = {
         CDOTA_Unit_Grimstroke_InkCreature: {
         },
         CDOTA_Unit_Hero_Meepo: {
-            m_bRecursionGuard: 0x2148, // bool
-            m_nWhichMeepo: 0x2168, // int32
+            m_bRecursionGuard: 0x2150, // bool
+            m_nWhichMeepo: 0x2170, // int32
         },
         CDOTA_Modifier_Watch_Tower_Invulnerable_Temporary: {
         },
@@ -39404,6 +39419,7 @@ export const Schemas = {
         },
         CDOTA_Ability_CrystalMaiden_Frostbite_DC: {
             m_hProjectileTarget: 0x580, // CHandle<CBaseEntity>
+            m_bProjectileTargetIsEnemy: 0x584, // bool
         },
         CDOTA_Item_DarkCarnival_Relic_HolyPersuasion: {
         },
@@ -39445,7 +39461,7 @@ export const Schemas = {
         CDOTA_Unit_Hero_Rattletrap: {
         },
         CDOTA_Unit_Hero_Pugna: {
-            m_nAimAngle: 0x2148, // int32
+            m_nAimAngle: 0x2150, // int32
         },
         CDOTA_BaseNPC_Filler: {
         },
@@ -40133,7 +40149,7 @@ export const Schemas = {
         CDOTA_Ability_Special_Bonus_Gold_lvl20_r: {
         },
         CDOTA_Unit_Hero_Techies: {
-            m_bLastDeathFromSuicide: 0x2148, // bool
+            m_bLastDeathFromSuicide: 0x2150, // bool
         },
         CDOTA_Unit_Hero_DeathProphet: {
         },
@@ -42591,10 +42607,11 @@ export const Schemas = {
             m_bCogliacciFirstFormDefeated: 0x16C0, // bool
             m_bAdvanceGameState: 0x16C1, // bool
             m_flGameStateStartTime: 0x16C4, // GameTime_t
-            m_flAirlockButtonTimerProgress: 0x16C8, // float32
-            m_flAirlockButtonTimerLastUpdateTime: 0x16CC, // GameTime_t
-            m_bEventRoundSetupForced: 0x16D0, // bool
-            m_bBossAggroPending: 0x16D1, // bool
+            m_flWaitingForPlayerStartTime: 0x16C8, // GameTime_t
+            m_flAirlockButtonTimerProgress: 0x16CC, // float32
+            m_flAirlockButtonTimerLastUpdateTime: 0x16D0, // GameTime_t
+            m_bEventRoundSetupForced: 0x16D4, // bool
+            m_bBossAggroPending: 0x16D5, // bool
             m_mapSelectedEncounterIDs: 0x16D8, // CUtlOrderedMap<int32,DarkCarnivalEncounterID_t>
             m_mapRoundMapIDs: 0x1700, // CUtlOrderedMap<int32,DarkCarnivalMapID_t>
             m_hAirlockEntranceIndicator: 0x172C, // CHandle<CDOTA_BaseNPC>
@@ -42628,13 +42645,13 @@ export const Schemas = {
             m_hAnnouncer: 0x18C4, // CHandle<CDOTA_Unit_CustomGameAnnouncerCogliacci>
             m_flAnnouncerHeroPickStartTime: 0x18C8, // GameTime_t
             m_nAnnouncerEnemyAppearsRound: 0x18CC, // int32
-            m_nAnnouncerReadyLinesSpoken: 0x18D0, // uint32
-            m_bAnnouncerSpokePickScreenWaiting: 0x18D4, // bool
-            m_bAnnouncerSaferoomLinePending: 0x18D5, // bool
-            m_flHeroConversationEndTime: 0x18D8, // GameTime_t
-            m_bHeroConversationPending: 0x18DC, // bool
-            m_bAnnouncerRoundEndLineClaimed: 0x18DD, // bool
-            m_bSpeakingHeroGameEvent: 0x18DE, // bool
+            m_bAnnouncerSpokeWaitingLine: 0x18D0, // bool
+            m_bAnnouncerSpokePickScreenWaiting: 0x18D1, // bool
+            m_bAnnouncerSaferoomLinePending: 0x18D2, // bool
+            m_flHeroConversationEndTime: 0x18D4, // GameTime_t
+            m_bHeroConversationPending: 0x18D8, // bool
+            m_bAnnouncerRoundEndLineClaimed: 0x18D9, // bool
+            m_bSpeakingHeroGameEvent: 0x18DA, // bool
             m_nEventID_OnHeroFinishSpawn: 0x1908, // int32
             m_nEventID_EntityKilled: 0x190C, // int32
             m_nEventID_EntityHurt: 0x1910, // int32
@@ -42812,7 +42829,7 @@ export const Schemas = {
         CIngameEvent_FV2019: {
         },
         CDOTA_Unit_Hero_Legion_Commander: {
-            m_unDuelsWon: 0x2148, // uint32
+            m_unDuelsWon: 0x2150, // uint32
         },
         CDOTA_Modifier_MudGolem_CloakAura_Bonus: {
             bonus_magical_armor: 0x1B18, // int32
@@ -44578,7 +44595,7 @@ export const Schemas = {
         CDOTA_BaseNPC_Seasonal_TI9_Drums: {
         },
         CDOTA_Unit_Hero_Skywrath_Mage: {
-            m_bArcanaEquipped: 0x2148, // bool
+            m_bArcanaEquipped: 0x2150, // bool
         },
         CDOTA_Modifier_Special_Bonus_Haste: {
             value: 0x1B18, // float32
@@ -45712,6 +45729,9 @@ export const Schemas = {
             duration: 0x1B24, // float32
             m_bUsed: 0x1B28, // bool
         },
+        CDOTA_Modifier_DarkCarnival_BossTrueSight: {
+            m_flRadius: 0x1B18, // float32
+        },
         CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery: {
             strength_recovery_per_second: 0x1B18, // float32
             min_strength_pct: 0x1B1C, // float32
@@ -45736,6 +45756,12 @@ export const Schemas = {
         CDOTA_Item_DarkCarnival_Relic_PocketMirror: {
         },
         CDOTA_Ability_DarkCarnival_Relic_SideGunner: {
+        },
+        CDOTA_Modifier_Illusion_Damage: {
+            outgoing_damage: 0x1B18, // int32
+            outgoing_damage_structure: 0x1B1C, // int32
+            outgoing_damage_roshan: 0x1B20, // int32
+            illusion_effectiveness: 0x1B24, // float32
         },
         CDOTA_Ability_OgreSealPup_DisapprovalAura: {
         },
@@ -47645,8 +47671,8 @@ export const Schemas = {
         CDOTA_Unit_Hero_Pangolier: {
         },
         CDOTA_Unit_Hero_CrystalMaiden: {
-            m_iParticleMouthIndex: 0x2148, // int32
-            m_iParticleHandRIndex: 0x214C, // int32
+            m_iParticleMouthIndex: 0x2150, // int32
+            m_iParticleHandRIndex: 0x2154, // int32
         },
         CTriggerImpact: {
             m_flMagnitude: 0xA48, // float32
@@ -48641,44 +48667,8 @@ export const Schemas = {
             m_vPathingDirection: 0x624, // Vector
             m_nPathingSourceIndex: 0x630, // int32
         },
-        CBasePlayerWeaponVData: {
-            m_szClassName: 0x10, // CUtlString
-            m_szWorldModel: 0x18, // CResourceNameTyped<CWeakHandle<InfoForResourceTypeCModel>>
-            m_szWorldModelAg2Override: 0xF8, // CResourceNameTyped<CWeakHandle<InfoForResourceTypeCModel>>
-            m_sToolsOnlyOwnerModelName: 0x1D8, // CResourceNameTyped<CWeakHandle<InfoForResourceTypeCModel>>
-            m_bBuiltRightHanded: 0x2B8, // bool
-            m_bAllowFlipping: 0x2B9, // bool
-            m_sMuzzleAttachment: 0x2C0, // CAttachmentNameSymbolWithStorage
-            m_szMuzzleFlashParticle: 0x2E0, // CResourceNameTyped<CWeakHandle<InfoForResourceTypeIParticleSystemDefinition>>
-            m_szMuzzleFlashParticleConfig: 0x3C0, // CUtlString
-            m_szBarrelSmokeParticle: 0x3C8, // CResourceNameTyped<CWeakHandle<InfoForResourceTypeIParticleSystemDefinition>>
-            m_nMuzzleSmokeShotThreshold: 0x4A8, // uint8
-            m_flMuzzleSmokeTimeout: 0x4AC, // float32
-            m_flMuzzleSmokeDecrementRate: 0x4B0, // float32
-            m_bGenerateMuzzleLight: 0x4B4, // bool
-            m_bShouldAnimateInWorld: 0x4B5, // bool
-            m_bLinkedCooldowns: 0x4B6, // bool
-            m_iFlags: 0x4B7, // ItemFlagTypes_t
-            m_iWeight: 0x4B8, // int32
-            m_bAutoSwitchTo: 0x4BC, // bool
-            m_bAutoSwitchFrom: 0x4BD, // bool
-            m_nPrimaryAmmoType: 0x4BE, // AmmoIndex_t
-            m_nSecondaryAmmoType: 0x4BF, // AmmoIndex_t
-            m_iMaxClip1: 0x4C0, // int32
-            m_iMaxClip2: 0x4C4, // int32
-            m_iDefaultClip1: 0x4C8, // int32
-            m_iDefaultClip2: 0x4CC, // int32
-            m_bReserveAmmoAsClips: 0x4D0, // bool
-            m_bTreatAsSingleClip: 0x4D1, // bool
-            m_bKeepLoadedAmmo: 0x4D2, // bool
-            m_iRumbleEffect: 0x4D4, // RumbleEffect_t
-            m_flDropSpeed: 0x4D8, // float32
-            m_iSlot: 0x4DC, // int32
-            m_iPosition: 0x4E0, // int32
-            m_aShootSounds: 0x4E8, // CUtlOrderedMap<WeaponSound_t,CSoundEventName>
-        },
         CDOTA_Unit_Hero_PhantomAssassin: {
-            m_nFXDeath: 0x2148, // ParticleIndex_t
+            m_nFXDeath: 0x2150, // ParticleIndex_t
         },
         CDOTA_Modifier_AlphaWolf_CommandAura: {
             radius: 0x1B18, // float32
@@ -49536,6 +49526,9 @@ export const Schemas = {
             m_sText: 0x8, // CUtlString
             m_flGameTime: 0x10, // GameTime_t
         },
+        PingWheelMessageID_t: {
+            m_Value: 0x0, // uint32
+        },
         CHorizontalMotionController: {
         },
         CPlayerControllerComponent: {
@@ -49747,6 +49740,9 @@ export const Schemas = {
         },
         CVectorMovingAverage: {
         },
+        GuildID_t: {
+            m_Value: 0x0, // uint32
+        },
         sAcquireHistory: {
             m_nAbilityID: 0x0, // AbilityID_t
             m_nLevel: 0x4, // int32
@@ -49800,6 +49796,9 @@ export const Schemas = {
             hDestPath: 0x10, // CHandle<CPathMover>
             flDestT: 0x14, // float32
             bDestReversing: 0x18, // bool
+        },
+        HeroFacetID_t: {
+            m_Value: 0x0, // uint32
         },
         CDOTA_BuffParticle: {
             m_iIndex: 0x0, // ParticleIndex_t
@@ -49871,6 +49870,9 @@ export const Schemas = {
         },
         globalentitydatabase_t: {
             m_list: 0x60, // CUtlVector<globalentity_t>
+        },
+        attrib_definition_index_db32_t: {
+            m_Value: 0x0, // uint32
         },
         DotaModifierPathNode_t: {
             m_vPosition: 0x0, // Vector
@@ -50043,6 +50045,9 @@ export const Schemas = {
             m_bUpdatedSoundOrigin: 0xA4, // bool
             m_iszClassName: 0xA8, // CUtlSymbolLarge
         },
+        style_index_t: {
+            m_Value: 0x0, // uint8
+        },
         DOTAAbilityDefinition_t: {
             m_sAbilityName: 0x0, // CUtlString
             m_sBaseAbilityName: 0x8, // CUtlString
@@ -50172,6 +50177,9 @@ export const Schemas = {
             m_controllers: 0x0, // CUtlVector<CAnimGraphControllerBase*>
             m_bGraphBindingsCreated: 0x90, // bool
         },
+        item_definition_index_t: {
+            m_Value: 0x0, // uint32
+        },
         DOTACavernCrawlMapResult_t: {
             m_nCompletedPathID: 0x0, // CavernCrawlPathID_t
             m_nClaimedRoomID: 0x1, // CavernCrawlRoomID_t
@@ -50199,6 +50207,9 @@ export const Schemas = {
             m_vecX: 0x10, // CNetworkedQuantizedFloat
             m_vecY: 0x18, // CNetworkedQuantizedFloat
             m_vecZ: 0x20, // CNetworkedQuantizedFloat
+        },
+        item_steam_cache_version_t: {
+            m_Value: 0x0, // uint8
         },
         sSpiritDef: {
             pSpirit: 0x0, // CDOTA_BaseNPC*
@@ -50237,29 +50248,8 @@ export const Schemas = {
         },
         CVectorExponentialMovingAverage: {
         },
-        DarkCarnivalGameModeModifier_t: {
-            m_unGameModeModifierID: 0x0, // DarkCarnivalGameModeModifierID_t
-            m_eModifierType: 0x10, // EDarkCarnivalGameModeModifierType
-            m_mapGameModeAttributes: 0x18, // CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
-            m_mapModifierFunctions: 0x40, // CUtlOrderedMap<modifierfunction,float32>
-            m_mapModifierStates: 0x68, // CUtlOrderedMap<modifierstate,bool>
-            m_bHidden: 0x90, // bool
-            m_sBlessingType: 0x98, // CUtlString
-            m_flMeleeAttackRangeScale: 0xA0, // float32
-            m_CardImageName: 0xA8, // CPanoramaImageName
-            m_bPermanent: 0xB8, // bool
-            m_eEliteType: 0xBC, // EEnemyEliteType
-            m_sTitleLocToken: 0xC0, // CUtlString
-            m_sExtraModifierName: 0xC8, // CUtlString
-            m_ExtraModifierParams: 0xD0, // DarkCarnivalExtraModifierParams_t
-            m_bAllowedOnTrash: 0xE8, // bool
-            m_nEliteRequiredAscension: 0xEC, // int32
-            m_eEldritchSource: 0xF0, // EDarkCarnivalEldritchSource
-            m_nRequiredAscension: 0xF4, // int32
-            m_mapModifierFunctionsPerAscension: 0xF8, // CUtlOrderedMap<modifierfunction,float32>
-            m_mapGameModeAttributesPerAscension: 0x120, // CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
-            m_mapModifierFunctionsPerRarity: 0x148, // CUtlOrderedMap<modifierfunction,float32>
-            m_mapGameModeAttributesPerRarity: 0x170, // CUtlOrderedMap<EDarkCarnivalGameModeAttribute,float32>
+        ChatWheelMessageID_t: {
+            m_Value: 0x0, // uint32
         },
         CDOTA_ArcanaDataEntity_Base: {
             __m_pChainEntity: 0x8, // CNetworkVarChainer
@@ -50271,6 +50261,9 @@ export const Schemas = {
         WeightedSuggestion_t: {
             nSuggestion: 0x0, // int32
             fWeight: 0x4, // float32
+        },
+        AttackRecord_t: {
+            m_Value: 0x0, // uint16
         },
         sRevenantDef: {
             pRevenant: 0x0, // CDOTA_BaseNPC*
@@ -50303,6 +50296,9 @@ export const Schemas = {
         Extent: {
             lo: 0x0, // VectorWS
             hi: 0xC, // VectorWS
+        },
+        HeroPersona_t: {
+            m_Value: 0x0, // int8
         },
         sSpiritInfo: {
             vTargetLoc: 0x4, // VectorWS
@@ -50359,6 +50355,9 @@ export const Schemas = {
             m_iTeam: 0x8, // int32
             m_iUnitControlled: 0xC, // CEntityIndex
             m_bWantsRandomHero: 0x10, // bool
+        },
+        HeroFacetKey_t: {
+            m_Value: 0x0, // uint64
         },
         CreatureStateData_t: {
             pszName: 0x0, // char*
@@ -50458,6 +50457,10 @@ export const Schemas = {
             m_vecY: 0x20, // CNetworkedQuantizedFloat
             m_vecZ: 0x28, // CNetworkedQuantizedFloat
         },
+        DarkCarnivalOptionalObjectiveRoundGroup_t: {
+            m_vecRounds: 0x0, // CUtlVector<int32>
+            m_nObjectiveCount: 0x18, // int32
+        },
         CNavVolumeCalculatedVector: {
         },
         CLocalNPCObstructionsCache: {
@@ -50476,6 +50479,9 @@ export const Schemas = {
             m_bSpecialPathing: 0x1B, // bool
             m_iTreePlanterTeam: 0x1C, // int32
             m_unOccluderID: 0x20, // uint32
+        },
+        attrib_definition_index_t: {
+            m_Value: 0x0, // uint16
         },
         CavernCrawlPath_t: {
             m_nStartingRoomID: 0x0, // CavernCrawlRoomID_t

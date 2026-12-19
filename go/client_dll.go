@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-13 09:56:08.943644 +07:00
+// 2026-12-19 11:19:01.468566100 +07:00
 
 package schemas
 
@@ -2693,6 +2693,8 @@ const (
     ClientDll_CDOTA_Modifier_PhantomLancer_Juxtapose_Cache_m_nControllingPlayer = 0x1B18 // PlayerID_t
     ClientDll_CDOTA_Modifier_PhantomLancer_Juxtapose_Cache_m_bBlocksCreepSpawn = 0x1B1C // bool
     ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets_Attack_bonus_attack_speed = 0x1B18 // float32
+    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets_Attack_bonus_move_speed = 0x1B1C // float32
+    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets_Attack_bonus_proc_chance_pct = 0x1B20 // float32
     ClientDll_C_DOTA_PortraitBuilding_m_nAmbientFXIndex = 0xC10 // ParticleIndex_t
     ClientDll_C_DOTA_PortraitBuilding_m_nFXIndex = 0xC18 // CStrongHandle<InfoForResourceTypeIParticleSystemDefinition>
     ClientDll_C_DOTA_PortraitBuilding_m_ParticleTintColor = 0xC20 // Color
@@ -2804,18 +2806,14 @@ const (
     ClientDll_CDOTA_Modifier_DarkCarnival_Aghanim_CrystalAttack_Debuff_armor_reduction_pct = 0x1B1C // int32
     ClientDll_CDOTA_Modifier_DarkCarnival_Aghanim_CrystalAttack_Debuff_m_nArmorReductionPerStack = 0x1B20 // int32
     ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_ShadowWave_Armor_armor_change = 0x1B18 // float32
-    ClientDll_CDOTA_Modifier_Illusion_outgoing_damage = 0x1B18 // int32
-    ClientDll_CDOTA_Modifier_Illusion_outgoing_damage_structure = 0x1B1C // int32
-    ClientDll_CDOTA_Modifier_Illusion_outgoing_damage_roshan = 0x1B20 // int32
-    ClientDll_CDOTA_Modifier_Illusion_incoming_damage = 0x1B24 // int32
-    ClientDll_CDOTA_Modifier_Illusion_illusion_effectiveness = 0x1B28 // float32
-    ClientDll_CDOTA_Modifier_Illusion_bounty_base = 0x1B2C // int32
-    ClientDll_CDOTA_Modifier_Illusion_bounty_growth = 0x1B30 // int32
-    ClientDll_CDOTA_Modifier_Illusion_fixed_day_vision = 0x1B34 // int32
-    ClientDll_CDOTA_Modifier_Illusion_fixed_night_vision = 0x1B38 // int32
-    ClientDll_CDOTA_Modifier_Illusion_m_strIllusionType = 0x1B40 // CUtlString
-    ClientDll_CDOTA_Modifier_Illusion_m_szIllusionLabel = 0x1B48 // char[64]
-    ClientDll_CDOTA_Modifier_Illusion_m_bHidden = 0x1B88 // bool
+    ClientDll_CDOTA_Modifier_Illusion_incoming_damage = 0x1B18 // int32
+    ClientDll_CDOTA_Modifier_Illusion_bounty_base = 0x1B1C // int32
+    ClientDll_CDOTA_Modifier_Illusion_bounty_growth = 0x1B20 // int32
+    ClientDll_CDOTA_Modifier_Illusion_fixed_day_vision = 0x1B24 // int32
+    ClientDll_CDOTA_Modifier_Illusion_fixed_night_vision = 0x1B28 // int32
+    ClientDll_CDOTA_Modifier_Illusion_m_strIllusionType = 0x1B30 // CUtlString
+    ClientDll_CDOTA_Modifier_Illusion_m_szIllusionLabel = 0x1B38 // char[64]
+    ClientDll_CDOTA_Modifier_Illusion_m_bHidden = 0x1B78 // bool
     ClientDll_CDOTA_BaseNPC_Effigy_AghsFort_m_unStatusEffectIndex = 0x1BB0 // uint32
     ClientDll_C_DOTA_Ability_Meepo_DividedWeStand_m_nWhichDividedWeStand = 0x6A8 // int32
     ClientDll_C_DOTA_Ability_Meepo_DividedWeStand_m_nNumDividedWeStand = 0x6AC // int32
@@ -7546,7 +7544,8 @@ const (
     ClientDll_CDOTA_Modifier_Oracle_DivinersDeck_Intrinsic_DC_gold_bonus_pct = 0x1B78 // float32
     ClientDll_CDOTA_Modifier_Oracle_DivinersDeck_Intrinsic_DC_int_bonus_pct = 0x1B7C // float32
     ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope_spell_amp_per_captain = 0x1B18 // float32
-    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope_max_spell_amp_per_round = 0x1B1C // float32
+    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope_max_captains_per_round = 0x1B1C // int32
+    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope_manacost_reduction_pct = 0x1B20 // float32
     ClientDll_C_DOTA_Ability_LoneDruid_SpiritBear_Return_m_nFXCaster = 0x6A8 // ParticleIndex_t
     ClientDll_C_DOTA_Ability_LoneDruid_SpiritBear_Return_m_nFXOrigin = 0x6AC // ParticleIndex_t
     ClientDll_CDOTA_DarkCarnival_HeroCannonballTarget_m_flModelHeight = 0xC10 // float32
@@ -11036,6 +11035,7 @@ const (
     ClientDll_CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_ShrapnelPatch_radius = 0x1B18 // float32
     ClientDll_CDOTA_Modifier_DarkCarnival_MorphlingAutomaton_ShrapnelPatch_m_bExploded = 0x1B1C // bool
     ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps_duration = 0x1B18 // float32
+    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps_strength_pct = 0x1B1C // float32
     ClientDll_CDOTA_Modifier_Oracle_DivinersDeck_TheTower_DC_barrier_amount = 0x1B18 // float32
     ClientDll_CDOTA_Modifier_Oracle_DivinersDeck_TheTower_DC_barrier_restore_time = 0x1B1C // float32
     ClientDll_CDOTA_Modifier_Oracle_DivinersDeck_TheTower_DC_m_nDamageAbsorbed = 0x1B20 // int32
@@ -12408,6 +12408,7 @@ const (
     ClientDll_CDOTA_Modifier_DarkCarnival_Cogliacci_WhoopeeArc_whoopee_arc_height = 0x1B18 // float32
     ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_AetherEchoes_remnant_duration = 0x1B18 // float32
     ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_AetherEchoes_remnant_effectiveness_pct = 0x1B1C // float32
+    ClientDll_CDOTA_Modifier_Item_DarkCarnival_Relic_AetherEchoes_teleport_distance = 0x1B20 // float32
     ClientDll_DarkCarnivalRoundProgress_t_m_nStarsEarned = 0x30 // int32
     ClientDll_DarkCarnivalRoundProgress_t_m_nMaxStars = 0x34 // int32
     ClientDll_C_DOTA_Unit_Hero_Legion_Commander_m_unDuelsWon = 0x1F10 // uint32
@@ -14679,6 +14680,7 @@ const (
     ClientDll_C_DOTA_Ability_Hoodwink_Bushwhack_m_nProjectileHandle = 0x6AC // int32
     ClientDll_C_DOTA_Ability_Hoodwink_Bushwhack_m_nFXIndex = 0x6B0 // ParticleIndex_t
     ClientDll_CDOTA_Ability_CrystalMaiden_Frostbite_DC_m_hProjectileTarget = 0x6A8 // CHandle<C_BaseEntity>
+    ClientDll_CDOTA_Ability_CrystalMaiden_Frostbite_DC_m_bProjectileTargetIsEnemy = 0x6AC // bool
     ClientDll_CDOTA_Modifier_UpgradedBarricade_armor_bonus_per_upgrade = 0x1B18 // int32
     ClientDll_CDOTA_Modifier_UpgradedBarricade_hp_bonus_per_upgrade = 0x1B1C // int32
     ClientDll_CDOTA_Modifier_Foragers_Kit_tree_radius = 0x1B18 // int32
@@ -17070,6 +17072,7 @@ const (
     ClientDll_CDOTA_Modifier_SnailTrebuchet_RockVolley_rock_count = 0x1B1C // int32
     ClientDll_CDOTA_Modifier_SnailTrebuchet_RockVolley_cluster_radius = 0x1B20 // float32
     ClientDll_CDOTA_Modifier_SnailTrebuchet_RockVolley_cluster_radius_min = 0x1B24 // float32
+    ClientDll_CDOTA_Modifier_DarkCarnival_BossTrueSight_m_flRadius = 0x1B18 // float32
     ClientDll_CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery_strength_recovery_per_second = 0x1B18 // float32
     ClientDll_CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery_min_strength_pct = 0x1B1C // float32
     ClientDll_CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery_min_model_scale_pct = 0x1B20 // float32
@@ -17079,6 +17082,10 @@ const (
     ClientDll_CDOTA_Modifier_DarkCarnival_Elite_Revival_Skeleton_m_flExtraHealth = 0x1B18 // float32
     ClientDll_CDOTA_Modifier_DarkCarnival_Elite_Revival_Skeleton_m_flBonusDamage = 0x1B1C // float32
     ClientDll_CDOTA_Modifier_Muerta_Supernatural_DC_spell_amp_per_round = 0x1B18 // float32
+    ClientDll_CDOTA_Modifier_Illusion_Damage_outgoing_damage = 0x1B18 // int32
+    ClientDll_CDOTA_Modifier_Illusion_Damage_outgoing_damage_structure = 0x1B1C // int32
+    ClientDll_CDOTA_Modifier_Illusion_Damage_outgoing_damage_roshan = 0x1B20 // int32
+    ClientDll_CDOTA_Modifier_Illusion_Damage_illusion_effectiveness = 0x1B24 // float32
     ClientDll_C_DOTA_BaseNPC_CreatureDC_m_bIsElite = 0x1B6C // bool
     ClientDll_C_DOTA_BaseNPC_CreatureDC_m_nEliteNameIndex = 0x1B70 // int32
     ClientDll_C_DOTA_BaseNPC_CreatureDC_m_nEliteSurnameIndex = 0x1B74 // int32
@@ -18558,6 +18565,8 @@ const (
     ClientDll_CSurvivorsPowerUp_Stampede_m_pParticle = 0x720 // CNewParticleEffect*
     ClientDll_CSurvivorsAttackParticleInfo_unParticleID = 0x0 // SurvivorsParticleID_t
     ClientDll_CSurvivorsAttackParticleInfo_flTimeLeft = 0x4 // float32
+    ClientDll_CSurvivorsAttributeValue_m_eType = 0x0 // SurvivorsAttributeType_t
+    ClientDll_CSurvivorsAttributeValue_m_flValue = 0x4 // float32
     ClientDll_CrownfallCreditsAABB_t_x = 0x0 // int32
     ClientDll_CrownfallCreditsAABB_t_y = 0x4 // int32
     ClientDll_CrownfallCreditsAABB_t_w = 0x8 // int32

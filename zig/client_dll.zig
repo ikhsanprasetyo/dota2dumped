@@ -1,11 +1,11 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-13 09:56:08.943644 +07:00
+// 2026-12-19 11:19:01.468566100 +07:00
 
 pub const source2_dumper = struct {
     pub const schemas = struct {
         // Module: client.dll
-        // Class count: 8847
-        // Enum count: 121
+        // Class count: 8850
+        // Enum count: 118
         pub const client_dll = struct {
             // Alignment: 4
             // Member count: 5
@@ -5660,9 +5660,11 @@ pub const source2_dumper = struct {
                 pub const m_bBlocksCreepSpawn: usize = 0x1B1C; // bool
             };
             // Parent: None
-            // Field count: 1
+            // Field count: 3
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets_Attack = struct {
                 pub const bonus_attack_speed: usize = 0x1B18; // float32
+                pub const bonus_move_speed: usize = 0x1B1C; // float32
+                pub const bonus_proc_chance_pct: usize = 0x1B20; // float32
             };
             // Parent: None
             // Field count: 0
@@ -6060,20 +6062,16 @@ pub const source2_dumper = struct {
                 pub const armor_change: usize = 0x1B18; // float32
             };
             // Parent: None
-            // Field count: 12
+            // Field count: 8
             pub const CDOTA_Modifier_Illusion = struct {
-                pub const outgoing_damage: usize = 0x1B18; // int32
-                pub const outgoing_damage_structure: usize = 0x1B1C; // int32
-                pub const outgoing_damage_roshan: usize = 0x1B20; // int32
-                pub const incoming_damage: usize = 0x1B24; // int32
-                pub const illusion_effectiveness: usize = 0x1B28; // float32
-                pub const bounty_base: usize = 0x1B2C; // int32
-                pub const bounty_growth: usize = 0x1B30; // int32
-                pub const fixed_day_vision: usize = 0x1B34; // int32
-                pub const fixed_night_vision: usize = 0x1B38; // int32
-                pub const m_strIllusionType: usize = 0x1B40; // CUtlString
-                pub const m_szIllusionLabel: usize = 0x1B48; // char[64]
-                pub const m_bHidden: usize = 0x1B88; // bool
+                pub const incoming_damage: usize = 0x1B18; // int32
+                pub const bounty_base: usize = 0x1B1C; // int32
+                pub const bounty_growth: usize = 0x1B20; // int32
+                pub const fixed_day_vision: usize = 0x1B24; // int32
+                pub const fixed_night_vision: usize = 0x1B28; // int32
+                pub const m_strIllusionType: usize = 0x1B30; // CUtlString
+                pub const m_szIllusionLabel: usize = 0x1B38; // char[64]
+                pub const m_bHidden: usize = 0x1B78; // bool
             };
             // Parent: None
             // Field count: 0
@@ -21537,10 +21535,11 @@ pub const source2_dumper = struct {
                 pub const int_bonus_pct: usize = 0x1B7C; // float32
             };
             // Parent: None
-            // Field count: 2
+            // Field count: 3
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope = struct {
                 pub const spell_amp_per_captain: usize = 0x1B18; // float32
-                pub const max_spell_amp_per_round: usize = 0x1B1C; // float32
+                pub const max_captains_per_round: usize = 0x1B1C; // int32
+                pub const manacost_reduction_pct: usize = 0x1B20; // float32
             };
             // Parent: None
             // Field count: 0
@@ -31011,9 +31010,10 @@ pub const source2_dumper = struct {
                 pub const m_bExploded: usize = 0x1B1C; // bool
             };
             // Parent: None
-            // Field count: 1
+            // Field count: 2
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps = struct {
                 pub const duration: usize = 0x1B18; // float32
+                pub const strength_pct: usize = 0x1B1C; // float32
             };
             // Parent: None
             // Field count: 4
@@ -34873,10 +34873,11 @@ pub const source2_dumper = struct {
                 pub const whoopee_arc_height: usize = 0x1B18; // float32
             };
             // Parent: None
-            // Field count: 2
+            // Field count: 3
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_AetherEchoes = struct {
                 pub const remnant_duration: usize = 0x1B18; // float32
                 pub const remnant_effectiveness_pct: usize = 0x1B1C; // float32
+                pub const teleport_distance: usize = 0x1B20; // float32
             };
             // Parent: None
             // Field count: 0
@@ -41956,9 +41957,10 @@ pub const source2_dumper = struct {
             pub const C_DOTA_Ability_DarkCarnival_MorphlingAutomaton_SniperShrapnel = struct {
             };
             // Parent: None
-            // Field count: 1
+            // Field count: 2
             pub const CDOTA_Ability_CrystalMaiden_Frostbite_DC = struct {
                 pub const m_hProjectileTarget: usize = 0x6A8; // CHandle<C_BaseEntity>
+                pub const m_bProjectileTargetIsEnemy: usize = 0x6AC; // bool
             };
             // Parent: None
             // Field count: 0
@@ -49704,6 +49706,11 @@ pub const source2_dumper = struct {
             pub const CDOTA_Modifier_DarkCarnival_Shrine = struct {
             };
             // Parent: None
+            // Field count: 1
+            pub const CDOTA_Modifier_DarkCarnival_BossTrueSight = struct {
+                pub const m_flRadius: usize = 0x1B18; // float32
+            };
+            // Parent: None
             // Field count: 6
             pub const CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery = struct {
                 pub const strength_recovery_per_second: usize = 0x1B18; // float32
@@ -49731,6 +49738,14 @@ pub const source2_dumper = struct {
             // Parent: None
             // Field count: 0
             pub const CDOTA_Modifier_Item_DarkCarnival_Relic_SolarBattery_Active = struct {
+            };
+            // Parent: None
+            // Field count: 4
+            pub const CDOTA_Modifier_Illusion_Damage = struct {
+                pub const outgoing_damage: usize = 0x1B18; // int32
+                pub const outgoing_damage_structure: usize = 0x1B1C; // int32
+                pub const outgoing_damage_roshan: usize = 0x1B20; // int32
+                pub const illusion_effectiveness: usize = 0x1B24; // float32
             };
             // Parent: None
             // Field count: 0
@@ -54282,6 +54297,15 @@ pub const source2_dumper = struct {
             pub const CSurvivorsAttackParticleInfo = struct {
                 pub const unParticleID: usize = 0x0; // SurvivorsParticleID_t
                 pub const flTimeLeft: usize = 0x4; // float32
+            };
+            // Parent: None
+            // Field count: 2
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            pub const CSurvivorsAttributeValue = struct {
+                pub const m_eType: usize = 0x0; // SurvivorsAttributeType_t
+                pub const m_flValue: usize = 0x4; // float32
             };
             // Parent: None
             // Field count: 4

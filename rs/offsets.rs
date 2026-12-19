@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-13 09:56:08.943644 +07:00
+// 2026-12-19 11:19:01.468566100 +07:00
 
 #![allow(non_upper_case_globals, unused)]
 
@@ -7,18 +7,18 @@ pub mod source2_dumper {
     pub mod offsets {
         // Module: client.dll
         pub mod client_dll {
-            pub const dwEntityList: usize = 0x725F580;
-            pub const dwGameEntitySystem: usize = 0x725F580;
+            pub const dwEntityList: usize = 0x7262740;
+            pub const dwGameEntitySystem: usize = 0x7262740;
             pub const dwGameEntitySystem_highestEntityIndex: usize = 0x20C0;
-            pub const dwGlobalVars: usize = 0x666C850;
-            pub const dwLocalPlayerPawn: usize = 0x6EC7348;
-            pub const dwPrediction: usize = 0x6EC7260;
-            pub const dwViewRender: usize = 0x6ECE398;
+            pub const dwGlobalVars: usize = 0x666F7A8;
+            pub const dwLocalPlayerPawn: usize = 0x6ECA498;
+            pub const dwPrediction: usize = 0x6ECA3B0;
+            pub const dwViewRender: usize = 0x6ED14F8;
         }
         // Module: engine2.dll
         pub mod engine2_dll {
             pub const dwBuildNumber: usize = 0x62287C;
-            pub const dwNetworkGameClient: usize = 0x91A3E0;
+            pub const dwNetworkGameClient: usize = 0x91A400;
             pub const dwNetworkGameClient_clientTickCount: usize = 0x3A0;
             pub const dwNetworkGameClient_deltaTick: usize = 0x254;
             pub const dwNetworkGameClient_isBackgroundMap: usize = 0x2C1447;
@@ -26,8 +26,8 @@ pub mod source2_dumper {
             pub const dwNetworkGameClient_maxClients: usize = 0x240;
             pub const dwNetworkGameClient_serverTickCount: usize = 0x254;
             pub const dwNetworkGameClient_signOnState: usize = 0x238;
-            pub const dwWindowHeight: usize = 0x91EB84;
-            pub const dwWindowWidth: usize = 0x91EB80;
+            pub const dwWindowHeight: usize = 0x91EB9C;
+            pub const dwWindowWidth: usize = 0x91EB98;
         }
         // Module: inputsystem.dll
         pub mod inputsystem_dll {

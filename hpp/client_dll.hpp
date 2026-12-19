@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-13 09:56:08.943644 +07:00
+// 2026-12-19 11:19:01.468566100 +07:00
 
 #pragma once
 
@@ -9,8 +9,8 @@
 namespace source2_dumper {
     namespace schemas {
         // Module: client.dll
-        // Class count: 8847
-        // Enum count: 121
+        // Class count: 8850
+        // Enum count: 118
         namespace client_dll {
             // Alignment: 4
             // Member count: 5
@@ -5666,9 +5666,11 @@ namespace source2_dumper {
                 constexpr std::ptrdiff_t m_bBlocksCreepSpawn = 0x1B1C; // bool
             }
             // Parent: None
-            // Field count: 1
+            // Field count: 3
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets_Attack {
                 constexpr std::ptrdiff_t bonus_attack_speed = 0x1B18; // float32
+                constexpr std::ptrdiff_t bonus_move_speed = 0x1B1C; // float32
+                constexpr std::ptrdiff_t bonus_proc_chance_pct = 0x1B20; // float32
             }
             // Parent: None
             // Field count: 0
@@ -6066,20 +6068,16 @@ namespace source2_dumper {
                 constexpr std::ptrdiff_t armor_change = 0x1B18; // float32
             }
             // Parent: None
-            // Field count: 12
+            // Field count: 8
             namespace CDOTA_Modifier_Illusion {
-                constexpr std::ptrdiff_t outgoing_damage = 0x1B18; // int32
-                constexpr std::ptrdiff_t outgoing_damage_structure = 0x1B1C; // int32
-                constexpr std::ptrdiff_t outgoing_damage_roshan = 0x1B20; // int32
-                constexpr std::ptrdiff_t incoming_damage = 0x1B24; // int32
-                constexpr std::ptrdiff_t illusion_effectiveness = 0x1B28; // float32
-                constexpr std::ptrdiff_t bounty_base = 0x1B2C; // int32
-                constexpr std::ptrdiff_t bounty_growth = 0x1B30; // int32
-                constexpr std::ptrdiff_t fixed_day_vision = 0x1B34; // int32
-                constexpr std::ptrdiff_t fixed_night_vision = 0x1B38; // int32
-                constexpr std::ptrdiff_t m_strIllusionType = 0x1B40; // CUtlString
-                constexpr std::ptrdiff_t m_szIllusionLabel = 0x1B48; // char[64]
-                constexpr std::ptrdiff_t m_bHidden = 0x1B88; // bool
+                constexpr std::ptrdiff_t incoming_damage = 0x1B18; // int32
+                constexpr std::ptrdiff_t bounty_base = 0x1B1C; // int32
+                constexpr std::ptrdiff_t bounty_growth = 0x1B20; // int32
+                constexpr std::ptrdiff_t fixed_day_vision = 0x1B24; // int32
+                constexpr std::ptrdiff_t fixed_night_vision = 0x1B28; // int32
+                constexpr std::ptrdiff_t m_strIllusionType = 0x1B30; // CUtlString
+                constexpr std::ptrdiff_t m_szIllusionLabel = 0x1B38; // char[64]
+                constexpr std::ptrdiff_t m_bHidden = 0x1B78; // bool
             }
             // Parent: None
             // Field count: 0
@@ -21543,10 +21541,11 @@ namespace source2_dumper {
                 constexpr std::ptrdiff_t int_bonus_pct = 0x1B7C; // float32
             }
             // Parent: None
-            // Field count: 2
+            // Field count: 3
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope {
                 constexpr std::ptrdiff_t spell_amp_per_captain = 0x1B18; // float32
-                constexpr std::ptrdiff_t max_spell_amp_per_round = 0x1B1C; // float32
+                constexpr std::ptrdiff_t max_captains_per_round = 0x1B1C; // int32
+                constexpr std::ptrdiff_t manacost_reduction_pct = 0x1B20; // float32
             }
             // Parent: None
             // Field count: 0
@@ -31017,9 +31016,10 @@ namespace source2_dumper {
                 constexpr std::ptrdiff_t m_bExploded = 0x1B1C; // bool
             }
             // Parent: None
-            // Field count: 1
+            // Field count: 2
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps {
                 constexpr std::ptrdiff_t duration = 0x1B18; // float32
+                constexpr std::ptrdiff_t strength_pct = 0x1B1C; // float32
             }
             // Parent: None
             // Field count: 4
@@ -34879,10 +34879,11 @@ namespace source2_dumper {
                 constexpr std::ptrdiff_t whoopee_arc_height = 0x1B18; // float32
             }
             // Parent: None
-            // Field count: 2
+            // Field count: 3
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_AetherEchoes {
                 constexpr std::ptrdiff_t remnant_duration = 0x1B18; // float32
                 constexpr std::ptrdiff_t remnant_effectiveness_pct = 0x1B1C; // float32
+                constexpr std::ptrdiff_t teleport_distance = 0x1B20; // float32
             }
             // Parent: None
             // Field count: 0
@@ -41962,9 +41963,10 @@ namespace source2_dumper {
             namespace C_DOTA_Ability_DarkCarnival_MorphlingAutomaton_SniperShrapnel {
             }
             // Parent: None
-            // Field count: 1
+            // Field count: 2
             namespace CDOTA_Ability_CrystalMaiden_Frostbite_DC {
                 constexpr std::ptrdiff_t m_hProjectileTarget = 0x6A8; // CHandle<C_BaseEntity>
+                constexpr std::ptrdiff_t m_bProjectileTargetIsEnemy = 0x6AC; // bool
             }
             // Parent: None
             // Field count: 0
@@ -49710,6 +49712,11 @@ namespace source2_dumper {
             namespace CDOTA_Modifier_DarkCarnival_Shrine {
             }
             // Parent: None
+            // Field count: 1
+            namespace CDOTA_Modifier_DarkCarnival_BossTrueSight {
+                constexpr std::ptrdiff_t m_flRadius = 0x1B18; // float32
+            }
+            // Parent: None
             // Field count: 6
             namespace CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery {
                 constexpr std::ptrdiff_t strength_recovery_per_second = 0x1B18; // float32
@@ -49737,6 +49744,14 @@ namespace source2_dumper {
             // Parent: None
             // Field count: 0
             namespace CDOTA_Modifier_Item_DarkCarnival_Relic_SolarBattery_Active {
+            }
+            // Parent: None
+            // Field count: 4
+            namespace CDOTA_Modifier_Illusion_Damage {
+                constexpr std::ptrdiff_t outgoing_damage = 0x1B18; // int32
+                constexpr std::ptrdiff_t outgoing_damage_structure = 0x1B1C; // int32
+                constexpr std::ptrdiff_t outgoing_damage_roshan = 0x1B20; // int32
+                constexpr std::ptrdiff_t illusion_effectiveness = 0x1B24; // float32
             }
             // Parent: None
             // Field count: 0
@@ -54288,6 +54303,15 @@ namespace source2_dumper {
             namespace CSurvivorsAttackParticleInfo {
                 constexpr std::ptrdiff_t unParticleID = 0x0; // SurvivorsParticleID_t
                 constexpr std::ptrdiff_t flTimeLeft = 0x4; // float32
+            }
+            // Parent: None
+            // Field count: 2
+            //
+            // Metadata:
+            // MGetKV3ClassDefaults
+            namespace CSurvivorsAttributeValue {
+                constexpr std::ptrdiff_t m_eType = 0x0; // SurvivorsAttributeType_t
+                constexpr std::ptrdiff_t m_flValue = 0x4; // float32
             }
             // Parent: None
             // Field count: 4

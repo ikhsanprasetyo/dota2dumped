@@ -1,5 +1,5 @@
 # Generated using https://github.com/ikhsanprasetyo/source2-dumper
-# 2026-12-13 09:56:08.943644 +07:00
+# 2026-12-19 11:19:01.468566100 +07:00
 
 class Interfaces:
     # Module: animationsystem.dll
@@ -8,47 +8,47 @@ class Interfaces:
         AnimationSystem_001 = 0x843FC8
     # Module: client.dll
     class ClientDll:
-        ClientToolsInfo_001 = 0x6670BF0
-        DOTA_CLIENT_GCCLIENT = 0x707E270
-        PanoramaUIClient001 = 0x66F8EE0
-        PlayButtonService001 = 0x66DB0D8
-        Source2Client002 = 0x6EC1D00
-        Source2ClientConfig001 = 0x6E56830
-        Source2ClientPrediction001 = 0x6EC7260
-        Source2ClientUI001 = 0x668F9F0
+        ClientToolsInfo_001 = 0x6673E70
+        DOTA_CLIENT_GCCLIENT = 0x70813E0
+        PanoramaUIClient001 = 0x66FC190
+        PlayButtonService001 = 0x66DE338
+        Source2Client002 = 0x6EC4E60
+        Source2ClientConfig001 = 0x6E59780
+        Source2ClientPrediction001 = 0x6ECA3B0
+        Source2ClientUI001 = 0x6692C80
     # Module: engine2.dll
     class Engine2Dll:
         BenchmarkService001 = 0x6285A0
         BugBugService001 = 0x6286A0
-        BugService001 = 0x8DAC00
-        ClientServerEngineLoopService_001 = 0x91C660
-        ClientServerSharedHandleSystem001 = 0x91BBB0
+        BugService001 = 0x8DAC20
+        ClientServerEngineLoopService_001 = 0x91C680
+        ClientServerSharedHandleSystem001 = 0x91BBD0
         EngineGameUI001 = 0x625FD0
-        EngineServiceMgr001 = 0x91BE70
-        GameEventSystemClientV001 = 0x91C150
-        GameEventSystemServerV001 = 0x91C280
+        EngineServiceMgr001 = 0x91BE90
+        GameEventSystemClientV001 = 0x91C170
+        GameEventSystemServerV001 = 0x91C2A0
         GameResourceServiceClientV001 = 0x6286E0
         GameResourceServiceServerV001 = 0x628740
-        GameUIService_001 = 0x8DB050
+        GameUIService_001 = 0x8DB070
         HostStateMgr001 = 0x628B80
         INETSUPPORT_001 = 0x621490
-        InputService_001 = 0x8DB330
+        InputService_001 = 0x8DB350
         KeyValueCache001 = 0x628C30
-        MapListService_001 = 0x91A1A0
-        NetworkClientService_001 = 0x91A340
-        NetworkP2PService_001 = 0x91A680
-        NetworkServerService_001 = 0x91A830
+        MapListService_001 = 0x91A1C0
+        NetworkClientService_001 = 0x91A360
+        NetworkP2PService_001 = 0x91A6A0
+        NetworkServerService_001 = 0x91A850
         NetworkService_001 = 0x6288B0
-        RenderService_001 = 0x91AAA0
-        ScreenshotService001 = 0x91AD60
+        RenderService_001 = 0x91AAC0
+        ScreenshotService001 = 0x91AD80
         SimpleEngineLoopService_001 = 0x628CC0
-        SoundService_001 = 0x91AF10
+        SoundService_001 = 0x91AF30
         Source2EngineToClient001 = 0x625940
         Source2EngineToClientStringTable001 = 0x6259A0
         Source2EngineToServer001 = 0x625A18
         Source2EngineToServerStringTable001 = 0x625A40
         SplitScreenService_001 = 0x6288F0
-        StatsService_001 = 0x91B3F0
+        StatsService_001 = 0x91B410
         ToolService_001 = 0x6289F0
         VProfService_001 = 0x628A30
     # Module: filesystem_stdio.dll
@@ -129,14 +129,14 @@ class Interfaces:
         SchemaSystem_001 = 0x6A920
     # Module: server.dll
     class ServerDll:
-        EntitySubclassUtilsV001 = 0x5721060
-        NavGameTest001 = 0x59EA230
-        ServerToolsInfo_001 = 0x5979368
-        Source2GameClients001 = 0x5977E90
-        Source2GameDirector001 = 0x618D6E0
-        Source2GameEntities001 = 0x5978B10
-        Source2Server001 = 0x5978960
-        Source2ServerConfig001 = 0x60600F8
+        EntitySubclassUtilsV001 = 0x5724040
+        NavGameTest001 = 0x59ED5D0
+        ServerToolsInfo_001 = 0x597C6D8
+        Source2GameClients001 = 0x597B200
+        Source2GameDirector001 = 0x6190B90
+        Source2GameEntities001 = 0x597BE80
+        Source2Server001 = 0x597BCD0
+        Source2ServerConfig001 = 0x6064128
     # Module: soundsystem.dll
     class SoundsystemDll:
         SoundBugBugService001_Client = 0x5484D0

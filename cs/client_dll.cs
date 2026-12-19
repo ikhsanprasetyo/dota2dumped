@@ -1,10 +1,10 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-13 09:56:08.943644 +07:00
+// 2026-12-19 11:19:01.468566100 +07:00
 
 namespace Source2Dumper.Schemas {
     // Module: client.dll
-    // Class count: 8847
-    // Enum count: 121
+    // Class count: 8850
+    // Enum count: 118
     public static class ClientDll {
         // Alignment: 4
         // Member count: 5
@@ -5660,9 +5660,11 @@ namespace Source2Dumper.Schemas {
             public const nint m_bBlocksCreepSpawn = 0x1B1C; // bool
         }
         // Parent: None
-        // Field count: 1
+        // Field count: 3
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets_Attack {
             public const nint bonus_attack_speed = 0x1B18; // float32
+            public const nint bonus_move_speed = 0x1B1C; // float32
+            public const nint bonus_proc_chance_pct = 0x1B20; // float32
         }
         // Parent: None
         // Field count: 0
@@ -6060,20 +6062,16 @@ namespace Source2Dumper.Schemas {
             public const nint armor_change = 0x1B18; // float32
         }
         // Parent: None
-        // Field count: 12
+        // Field count: 8
         public static class CDOTA_Modifier_Illusion {
-            public const nint outgoing_damage = 0x1B18; // int32
-            public const nint outgoing_damage_structure = 0x1B1C; // int32
-            public const nint outgoing_damage_roshan = 0x1B20; // int32
-            public const nint incoming_damage = 0x1B24; // int32
-            public const nint illusion_effectiveness = 0x1B28; // float32
-            public const nint bounty_base = 0x1B2C; // int32
-            public const nint bounty_growth = 0x1B30; // int32
-            public const nint fixed_day_vision = 0x1B34; // int32
-            public const nint fixed_night_vision = 0x1B38; // int32
-            public const nint m_strIllusionType = 0x1B40; // CUtlString
-            public const nint m_szIllusionLabel = 0x1B48; // char[64]
-            public const nint m_bHidden = 0x1B88; // bool
+            public const nint incoming_damage = 0x1B18; // int32
+            public const nint bounty_base = 0x1B1C; // int32
+            public const nint bounty_growth = 0x1B20; // int32
+            public const nint fixed_day_vision = 0x1B24; // int32
+            public const nint fixed_night_vision = 0x1B28; // int32
+            public const nint m_strIllusionType = 0x1B30; // CUtlString
+            public const nint m_szIllusionLabel = 0x1B38; // char[64]
+            public const nint m_bHidden = 0x1B78; // bool
         }
         // Parent: None
         // Field count: 0
@@ -21537,10 +21535,11 @@ namespace Source2Dumper.Schemas {
             public const nint int_bonus_pct = 0x1B7C; // float32
         }
         // Parent: None
-        // Field count: 2
+        // Field count: 3
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope {
             public const nint spell_amp_per_captain = 0x1B18; // float32
-            public const nint max_spell_amp_per_round = 0x1B1C; // float32
+            public const nint max_captains_per_round = 0x1B1C; // int32
+            public const nint manacost_reduction_pct = 0x1B20; // float32
         }
         // Parent: None
         // Field count: 0
@@ -31011,9 +31010,10 @@ namespace Source2Dumper.Schemas {
             public const nint m_bExploded = 0x1B1C; // bool
         }
         // Parent: None
-        // Field count: 1
+        // Field count: 2
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps {
             public const nint duration = 0x1B18; // float32
+            public const nint strength_pct = 0x1B1C; // float32
         }
         // Parent: None
         // Field count: 4
@@ -34873,10 +34873,11 @@ namespace Source2Dumper.Schemas {
             public const nint whoopee_arc_height = 0x1B18; // float32
         }
         // Parent: None
-        // Field count: 2
+        // Field count: 3
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_AetherEchoes {
             public const nint remnant_duration = 0x1B18; // float32
             public const nint remnant_effectiveness_pct = 0x1B1C; // float32
+            public const nint teleport_distance = 0x1B20; // float32
         }
         // Parent: None
         // Field count: 0
@@ -41956,9 +41957,10 @@ namespace Source2Dumper.Schemas {
         public static class C_DOTA_Ability_DarkCarnival_MorphlingAutomaton_SniperShrapnel {
         }
         // Parent: None
-        // Field count: 1
+        // Field count: 2
         public static class CDOTA_Ability_CrystalMaiden_Frostbite_DC {
             public const nint m_hProjectileTarget = 0x6A8; // CHandle<C_BaseEntity>
+            public const nint m_bProjectileTargetIsEnemy = 0x6AC; // bool
         }
         // Parent: None
         // Field count: 0
@@ -49704,6 +49706,11 @@ namespace Source2Dumper.Schemas {
         public static class CDOTA_Modifier_DarkCarnival_Shrine {
         }
         // Parent: None
+        // Field count: 1
+        public static class CDOTA_Modifier_DarkCarnival_BossTrueSight {
+            public const nint m_flRadius = 0x1B18; // float32
+        }
+        // Parent: None
         // Field count: 6
         public static class CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery {
             public const nint strength_recovery_per_second = 0x1B18; // float32
@@ -49731,6 +49738,14 @@ namespace Source2Dumper.Schemas {
         // Parent: None
         // Field count: 0
         public static class CDOTA_Modifier_Item_DarkCarnival_Relic_SolarBattery_Active {
+        }
+        // Parent: None
+        // Field count: 4
+        public static class CDOTA_Modifier_Illusion_Damage {
+            public const nint outgoing_damage = 0x1B18; // int32
+            public const nint outgoing_damage_structure = 0x1B1C; // int32
+            public const nint outgoing_damage_roshan = 0x1B20; // int32
+            public const nint illusion_effectiveness = 0x1B24; // float32
         }
         // Parent: None
         // Field count: 0
@@ -54282,6 +54297,15 @@ namespace Source2Dumper.Schemas {
         public static class CSurvivorsAttackParticleInfo {
             public const nint unParticleID = 0x0; // SurvivorsParticleID_t
             public const nint flTimeLeft = 0x4; // float32
+        }
+        // Parent: None
+        // Field count: 2
+        //
+        // Metadata:
+        // MGetKV3ClassDefaults
+        public static class CSurvivorsAttributeValue {
+            public const nint m_eType = 0x0; // SurvivorsAttributeType_t
+            public const nint m_flValue = 0x4; // float32
         }
         // Parent: None
         // Field count: 4

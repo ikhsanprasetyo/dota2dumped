@@ -1,16 +1,16 @@
 {
   "client.dll": {
-    "dwEntityList": 119928192,
-    "dwGameEntitySystem": 119928192,
+    "dwEntityList": 119940928,
+    "dwGameEntitySystem": 119940928,
     "dwGameEntitySystem_highestEntityIndex": 8384,
-    "dwGlobalVars": 107399248,
-    "dwLocalPlayerPawn": 116159304,
-    "dwPrediction": 116159072,
-    "dwViewRender": 116188056
+    "dwGlobalVars": 107411368,
+    "dwLocalPlayerPawn": 116171928,
+    "dwPrediction": 116171696,
+    "dwViewRender": 116200696
   },
   "engine2.dll": {
     "dwBuildNumber": 6432892,
-    "dwNetworkGameClient": 9544672,
+    "dwNetworkGameClient": 9544704,
     "dwNetworkGameClient_clientTickCount": 928,
     "dwNetworkGameClient_deltaTick": 596,
     "dwNetworkGameClient_isBackgroundMap": 2888775,
@@ -18,8 +18,8 @@
     "dwNetworkGameClient_maxClients": 576,
     "dwNetworkGameClient_serverTickCount": 596,
     "dwNetworkGameClient_signOnState": 568,
-    "dwWindowHeight": 9563012,
-    "dwWindowWidth": 9563008
+    "dwWindowHeight": 9563036,
+    "dwWindowWidth": 9563032
   },
   "inputsystem.dll": {
     "dwInputSystem": 290128

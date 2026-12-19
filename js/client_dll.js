@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-13 09:56:08.943644 +07:00
+// 2026-12-19 11:19:01.468566100 +07:00
 
 export const Schemas = {
     client_dll: {
@@ -1716,12 +1716,6 @@ export const Schemas = {
             DOTA_CUSTOM_UI_TYPE_END_SCREEN: 0x7,
             DOTA_CUSTOM_UI_TYPE_COUNT: 0x8,
             DOTA_CUSTOM_UI_TYPE_INVALID: 0xFFFFFFFFFFFFFFFF,
-        },
-        H____WH___H__H_ڹ_: {
-        },
-        DOTAInternational2025PredictionMainEvent: {
-        },
-        International2026PopupPredictionsHelp: {
         },
         CDOTA_Unit_DarkCarnival_CosmicJelly: {
             m_hAcidPool: 0x1B80, // CHandle<C_DOTA_BaseNPC>
@@ -4181,6 +4175,8 @@ export const Schemas = {
         },
         CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets_Attack: {
             bonus_attack_speed: 0x1B18, // float32
+            bonus_move_speed: 0x1B1C, // float32
+            bonus_proc_chance_pct: 0x1B20, // float32
         },
         CDOTA_Modifier_DarkCarnival_TightRope_Ready: {
         },
@@ -4436,18 +4432,14 @@ export const Schemas = {
             armor_change: 0x1B18, // float32
         },
         CDOTA_Modifier_Illusion: {
-            outgoing_damage: 0x1B18, // int32
-            outgoing_damage_structure: 0x1B1C, // int32
-            outgoing_damage_roshan: 0x1B20, // int32
-            incoming_damage: 0x1B24, // int32
-            illusion_effectiveness: 0x1B28, // float32
-            bounty_base: 0x1B2C, // int32
-            bounty_growth: 0x1B30, // int32
-            fixed_day_vision: 0x1B34, // int32
-            fixed_night_vision: 0x1B38, // int32
-            m_strIllusionType: 0x1B40, // CUtlString
-            m_szIllusionLabel: 0x1B48, // char[64]
-            m_bHidden: 0x1B88, // bool
+            incoming_damage: 0x1B18, // int32
+            bounty_base: 0x1B1C, // int32
+            bounty_growth: 0x1B20, // int32
+            fixed_day_vision: 0x1B24, // int32
+            fixed_night_vision: 0x1B28, // int32
+            m_strIllusionType: 0x1B30, // CUtlString
+            m_szIllusionLabel: 0x1B38, // char[64]
+            m_bHidden: 0x1B78, // bool
         },
         CDOTA_Unit_Falconers_Glove_Hawk: {
         },
@@ -14546,7 +14538,8 @@ export const Schemas = {
         },
         CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope: {
             spell_amp_per_captain: 0x1B18, // float32
-            max_spell_amp_per_round: 0x1B1C, // float32
+            max_captains_per_round: 0x1B1C, // int32
+            manacost_reduction_pct: 0x1B20, // float32
         },
         CDOTA_Unit_Elder_Titan_AncestralSpirit: {
         },
@@ -21028,6 +21021,7 @@ export const Schemas = {
         },
         CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps: {
             duration: 0x1B18, // float32
+            strength_pct: 0x1B1C, // float32
         },
         CDOTA_Modifier_Oracle_DivinersDeck_TheTower_DC: {
             barrier_amount: 0x1B18, // float32
@@ -23644,6 +23638,7 @@ export const Schemas = {
         CDOTA_Modifier_Item_DarkCarnival_Relic_AetherEchoes: {
             remnant_duration: 0x1B18, // float32
             remnant_effectiveness_pct: 0x1B1C, // float32
+            teleport_distance: 0x1B20, // float32
         },
         CDOTA_Modifier_Oracle_FortunesEndChannelTarget_DC: {
         },
@@ -28319,6 +28314,7 @@ export const Schemas = {
         },
         CDOTA_Ability_CrystalMaiden_Frostbite_DC: {
             m_hProjectileTarget: 0x6A8, // CHandle<C_BaseEntity>
+            m_bProjectileTargetIsEnemy: 0x6AC, // bool
         },
         CDOTA_Item_DarkCarnival_Relic_HolyPersuasion: {
         },
@@ -33387,6 +33383,9 @@ export const Schemas = {
         },
         CDOTA_Modifier_DarkCarnival_Shrine: {
         },
+        CDOTA_Modifier_DarkCarnival_BossTrueSight: {
+            m_flRadius: 0x1B18, // float32
+        },
         CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery: {
             strength_recovery_per_second: 0x1B18, // float32
             min_strength_pct: 0x1B1C, // float32
@@ -33405,6 +33404,12 @@ export const Schemas = {
             spell_amp_per_round: 0x1B18, // float32
         },
         CDOTA_Modifier_Item_DarkCarnival_Relic_SolarBattery_Active: {
+        },
+        CDOTA_Modifier_Illusion_Damage: {
+            outgoing_damage: 0x1B18, // int32
+            outgoing_damage_structure: 0x1B1C, // int32
+            outgoing_damage_roshan: 0x1B20, // int32
+            illusion_effectiveness: 0x1B24, // float32
         },
         C_DOTA_Unit_Hero_FacelessVoid: {
         },
@@ -36420,6 +36425,10 @@ export const Schemas = {
         CSurvivorsAttackParticleInfo: {
             unParticleID: 0x0, // SurvivorsParticleID_t
             flTimeLeft: 0x4, // float32
+        },
+        CSurvivorsAttributeValue: {
+            m_eType: 0x0, // SurvivorsAttributeType_t
+            m_flValue: 0x4, // float32
         },
         CrownfallCreditsAABB_t: {
             x: 0x0, // int32

@@ -1,5 +1,5 @@
 // Generated using https://github.com/ikhsanprasetyo/source2-dumper
-// 2026-12-13 09:56:08.943644 +07:00
+// 2026-12-19 11:19:01.468566100 +07:00
 
 #pragma once
 
@@ -10,18 +10,18 @@ namespace source2_dumper {
     namespace offsets {
         // Module: client.dll
         namespace client_dll {
-            constexpr std::ptrdiff_t dwEntityList = 0x725F580;
-            constexpr std::ptrdiff_t dwGameEntitySystem = 0x725F580;
+            constexpr std::ptrdiff_t dwEntityList = 0x7262740;
+            constexpr std::ptrdiff_t dwGameEntitySystem = 0x7262740;
             constexpr std::ptrdiff_t dwGameEntitySystem_highestEntityIndex = 0x20C0;
-            constexpr std::ptrdiff_t dwGlobalVars = 0x666C850;
-            constexpr std::ptrdiff_t dwLocalPlayerPawn = 0x6EC7348;
-            constexpr std::ptrdiff_t dwPrediction = 0x6EC7260;
-            constexpr std::ptrdiff_t dwViewRender = 0x6ECE398;
+            constexpr std::ptrdiff_t dwGlobalVars = 0x666F7A8;
+            constexpr std::ptrdiff_t dwLocalPlayerPawn = 0x6ECA498;
+            constexpr std::ptrdiff_t dwPrediction = 0x6ECA3B0;
+            constexpr std::ptrdiff_t dwViewRender = 0x6ED14F8;
         }
         // Module: engine2.dll
         namespace engine2_dll {
             constexpr std::ptrdiff_t dwBuildNumber = 0x62287C;
-            constexpr std::ptrdiff_t dwNetworkGameClient = 0x91A3E0;
+            constexpr std::ptrdiff_t dwNetworkGameClient = 0x91A400;
             constexpr std::ptrdiff_t dwNetworkGameClient_clientTickCount = 0x3A0;
             constexpr std::ptrdiff_t dwNetworkGameClient_deltaTick = 0x254;
             constexpr std::ptrdiff_t dwNetworkGameClient_isBackgroundMap = 0x2C1447;
@@ -29,8 +29,8 @@ namespace source2_dumper {
             constexpr std::ptrdiff_t dwNetworkGameClient_maxClients = 0x240;
             constexpr std::ptrdiff_t dwNetworkGameClient_serverTickCount = 0x254;
             constexpr std::ptrdiff_t dwNetworkGameClient_signOnState = 0x238;
-            constexpr std::ptrdiff_t dwWindowHeight = 0x91EB84;
-            constexpr std::ptrdiff_t dwWindowWidth = 0x91EB80;
+            constexpr std::ptrdiff_t dwWindowHeight = 0x91EB9C;
+            constexpr std::ptrdiff_t dwWindowWidth = 0x91EB98;
         }
         // Module: inputsystem.dll
         namespace inputsystem_dll {

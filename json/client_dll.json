@@ -1159,6 +1159,7 @@
       },
       "CDOTA_Ability_CrystalMaiden_Frostbite_DC": {
         "fields": {
+          "m_bProjectileTargetIsEnemy": 1708,
           "m_hProjectileTarget": 1704
         },
         "metadata": [],
@@ -12165,6 +12166,13 @@
         "metadata": [],
         "parent": null
       },
+      "CDOTA_Modifier_DarkCarnival_BossTrueSight": {
+        "fields": {
+          "m_flRadius": 6936
+        },
+        "metadata": [],
+        "parent": null
+      },
       "CDOTA_Modifier_DarkCarnival_Broodmother_Egg": {
         "fields": {
           "spiderlings_per_egg": 6936
@@ -19557,15 +19565,21 @@
       },
       "CDOTA_Modifier_Illusion": {
         "fields": {
-          "bounty_base": 6956,
-          "bounty_growth": 6960,
-          "fixed_day_vision": 6964,
-          "fixed_night_vision": 6968,
-          "illusion_effectiveness": 6952,
-          "incoming_damage": 6948,
-          "m_bHidden": 7048,
-          "m_strIllusionType": 6976,
-          "m_szIllusionLabel": 6984,
+          "bounty_base": 6940,
+          "bounty_growth": 6944,
+          "fixed_day_vision": 6948,
+          "fixed_night_vision": 6952,
+          "incoming_damage": 6936,
+          "m_bHidden": 7032,
+          "m_strIllusionType": 6960,
+          "m_szIllusionLabel": 6968
+        },
+        "metadata": [],
+        "parent": null
+      },
+      "CDOTA_Modifier_Illusion_Damage": {
+        "fields": {
+          "illusion_effectiveness": 6948,
           "outgoing_damage": 6936,
           "outgoing_damage_roshan": 6944,
           "outgoing_damage_structure": 6940
@@ -22040,7 +22054,8 @@
       "CDOTA_Modifier_Item_DarkCarnival_Relic_AetherEchoes": {
         "fields": {
           "remnant_duration": 6936,
-          "remnant_effectiveness_pct": 6940
+          "remnant_effectiveness_pct": 6940,
+          "teleport_distance": 6944
         },
         "metadata": [],
         "parent": null
@@ -23483,7 +23498,9 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets_Attack": {
         "fields": {
-          "bonus_attack_speed": 6936
+          "bonus_attack_speed": 6936,
+          "bonus_move_speed": 6940,
+          "bonus_proc_chance_pct": 6944
         },
         "metadata": [],
         "parent": null
@@ -24101,7 +24118,8 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope": {
         "fields": {
-          "max_spell_amp_per_round": 6940,
+          "manacost_reduction_pct": 6944,
+          "max_captains_per_round": 6940,
           "spell_amp_per_captain": 6936
         },
         "metadata": [],
@@ -24166,7 +24184,8 @@
       },
       "CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps": {
         "fields": {
-          "duration": 6936
+          "duration": 6936,
+          "strength_pct": 6940
         },
         "metadata": [],
         "parent": null
@@ -46127,6 +46146,19 @@
         "metadata": [],
         "parent": null
       },
+      "CSurvivorsAttributeValue": {
+        "fields": {
+          "m_eType": 0,
+          "m_flValue": 4
+        },
+        "metadata": [
+          {
+            "name": "MGetKV3ClassDefaults",
+            "type": "Unknown"
+          }
+        ],
+        "parent": null
+      },
       "CSurvivorsEnemy": {
         "fields": {
           "m_activity": 384,
@@ -66102,11 +66134,6 @@
         },
         "type": "uint32"
       },
-      "DOTAInternational2025PredictionMainEvent": {
-        "alignment": 18,
-        "members": {},
-        "type": "unknown"
-      },
       "DOTAKeybindCommand_t": {
         "alignment": 4,
         "members": {
@@ -67802,16 +67829,6 @@
           "k_EWeekendTourneyRichPresenceEvent_WonMatch": 2
         },
         "type": "uint32"
-      },
-      "H____WH___H__H_ڹ_": {
-        "alignment": 245,
-        "members": {},
-        "type": "unknown"
-      },
-      "International2026PopupPredictionsHelp": {
-        "alignment": 18,
-        "members": {},
-        "type": "unknown"
       },
       "NeutralCampStackPullAlarmType_t": {
         "alignment": 4,
